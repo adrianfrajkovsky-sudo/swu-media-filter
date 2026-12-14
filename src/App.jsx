@@ -1110,7 +1110,7 @@ export default function App() {
             {/* Community Coverage Progress Bar */}
             <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-4 text-left space-y-2">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-300">MediaSource Coverage</span>
+                <span className="font-semibold text-slate-300">Media Source Coverage</span>
                 <span className="text-amber-400 font-bold">
                   {assignedCount} / {cards.length} cards tagged ({coveragePercent}%)
                 </span>
