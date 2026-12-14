@@ -141,6 +141,7 @@ export default function App() {
   const [copiedSwudb, setCopiedSwudb] = useState(false);
   const [copiedCardLink, setCopiedCardLink] = useState(false);
   const [showPrivacyModal, setShowPrivacyModal] = useState(false);
+  const [showTermsModal, setShowTermsModal] = useState(false);
 
   // Nickname & comments state
   const [nickname, setNickname] = useState(() => {
@@ -2146,7 +2147,77 @@ export default function App() {
           </div>
         </div>
       )}
+{showTermsModal && (
+  <div
+    className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+    onClick={() => setShowTermsModal(false)}
+  >
+    <div
+      className="relative max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-700 bg-slate-900 p-6 text-left text-slate-300 shadow-2xl"
+      onClick={(e) => e.stopPropagation()}
+    >
+      <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
+        <h2 className="text-xl font-bold text-amber-400">Terms of Use</h2>
+        <button
+          type="button"
+          onClick={() => setShowTermsModal(false)}
+          className="rounded-lg px-2.5 py-1 text-slate-400 hover:bg-slate-800 hover:text-white cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
 
+      <div className="space-y-4 text-sm leading-relaxed">
+        <p className="text-xs text-slate-400">Last updated: December 2026</p>
+
+        <section>
+          <h3 className="font-semibold text-white">1. Unofficial Fan Project</h3>
+          <p>
+            SWU Media Filter is a free, non-commercial fan-made tool created for the Star Wars: Unlimited community. It is not affiliated with, endorsed, sponsored, or approved by Lucasfilm Ltd., The Walt Disney Company, Fantasy Flight Games, or Asmodee. All card names, artwork references, and related trademarks belong to their respective owners.
+          </p>
+        </section>
+
+        <section>
+          <h3 className="font-semibold text-white">2. Informational Purpose &amp; Data Accuracy</h3>
+          <p>
+            Media source tags, episode references, and story classifications are provided &ldquo;as is&rdquo; for informational and entertainment purposes only. Initial classifications include AI-assisted tags supplemented by community votes, and we make no guarantees regarding completeness or accuracy.
+          </p>
+        </section>
+
+        <section>
+          <h3 className="font-semibold text-white">3. Community Contributions &amp; Moderation</h3>
+          <p>
+            By submitting votes or comments, you agree not to post spam, offensive or unlawful content, spoilers intended to harass, or personal information. We reserve the right to remove any comments, reset manipulated votes, or restrict access at our discretion without prior notice.
+          </p>
+        </section>
+
+        <section>
+          <h3 className="font-semibold text-white">4. Acceptable Use</h3>
+          <p>
+            You may use this website for personal, non-commercial browsing and deck-building research. Automated scraping, bulk data harvesting, vote manipulation, or attempting to disrupt the database and hosting infrastructure is strictly prohibited.
+          </p>
+        </section>
+
+        <section>
+          <h3 className="font-semibold text-white">5. Changes &amp; Availability</h3>
+          <p>
+            Because this is an independent hobby project, features, data, or site availability may change or be discontinued at any time without liability. Continued use of the site constitutes acceptance of these terms.
+          </p>
+        </section>
+      </div>
+
+      <div className="mt-6 flex justify-end border-t border-slate-800 pt-4">
+        <button
+          type="button"
+          onClick={() => setShowTermsModal(false)}
+          className="rounded-xl bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-amber-400 cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+)}
       {/* Legal Disclaimer & Privacy Footer */}
       <footer className="mt-12 py-6 px-4 border-t border-slate-800/80 text-center text-xs text-slate-500 leading-relaxed space-y-2.5">
         <p className="max-w-3xl mx-auto">
@@ -2155,15 +2226,23 @@ export default function App() {
           website is an unofficial, non-commercial fan project and is not affiliated with, endorsed,
           sponsored, or specifically approved by Fantasy Flight Games, Lucasfilm Ltd., or Disney.
         </p>
-        <div>
-          <button
-            type="button"
-            onClick={() => setShowPrivacyModal(true)}
-            className="text-slate-400 hover:text-amber-400 underline underline-offset-4 transition cursor-pointer"
-          >
-            Privacy Policy
-          </button>
-        </div>
+        <div className="flex items-center justify-center gap-3">
+  <button
+    type="button"
+    onClick={() => setShowPrivacyModal(true)}
+    className="text-slate-400 hover:text-amber-400 underline underline-offset-4 transition cursor-pointer"
+  >
+    Privacy Policy
+  </button>
+  <span className="text-slate-600">•</span>
+  <button
+    type="button"
+    onClick={() => setShowTermsModal(true)}
+    className="text-slate-400 hover:text-amber-400 underline underline-offset-4 transition cursor-pointer"
+  >
+    Terms of Use
+  </button>
+</div>
       </footer>
     </div>
   );
