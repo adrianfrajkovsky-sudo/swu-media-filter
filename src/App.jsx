@@ -1086,7 +1086,7 @@ export default function App() {
                 SWU Media Filter
               </h1>
               <p className="text-sm sm:text-base text-slate-400">
-                Search Star Wars: Unlimited cards by media &amp; discuss their exact episode or story origins with the community
+                Search Star Wars: Unlimited cards by Star Wars media & discuss their exact episode or story origins with the community
               </p>
             </div>
 
@@ -1110,7 +1110,7 @@ export default function App() {
             {/* Community Coverage Progress Bar */}
             <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-4 text-left space-y-2">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-300">Canon Source Coverage</span>
+                <span className="font-semibold text-slate-300">MediaSource Coverage</span>
                 <span className="text-amber-400 font-bold">
                   {assignedCount} / {cards.length} cards tagged ({coveragePercent}%)
                 </span>
@@ -1245,7 +1245,7 @@ export default function App() {
                 Star Wars Media Encyclopedia
               </h1>
               <p className="text-sm text-slate-400 mt-1">
-                Browse all {sourcesData.length}  titles and inspect how many SWU cards represent each story.
+                Browse all {sourcesData.length} Star Wars titles and inspect how many SWU cards represent each story.
               </p>
             </div>
 
