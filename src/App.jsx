@@ -1086,6 +1086,7 @@ export default function App() {
                 SWU Media Filter
               </h1>
               <p className="text-sm sm:text-base text-slate-400">
+                Search Star Wars: Unlimited cards by media &amp; discuss their exact episode or story origins with the community
               </p>
             </div>
 
@@ -1244,6 +1245,7 @@ export default function App() {
                 Star Wars Media Encyclopedia
               </h1>
               <p className="text-sm text-slate-400 mt-1">
+                Browse all {sourcesData.length}  titles and inspect how many SWU cards represent each story.
               </p>
             </div>
 
