@@ -1,0 +1,750 @@
+SEC-189|SEC|Unit|Lurking Snub Fighter||UNDERWORLD, VEHICLE, FIGHTER
+SEC-190|SEC|Unit|Soulless One|Swift and Agile|SEPARATIST, VEHICLE, FIGHTER
+SEC-191|SEC|Unit|Trade Federation Delegates||REPUBLIC, OFFICIAL
+SEC-192|SEC|Unit|Grand Moff Tarkin|Taking Krennic's Achievement|IMPERIAL, OFFICIAL
+SEC-193|SEC|Unit|Grand Admiral Thrawn|Grand Schemer|IMPERIAL, OFFICIAL
+SEC-194|SEC|Event|Fully Armed and Operational||TRICK
+SEC-195|SEC|Event|Arrest||LAW
+SEC-196|SEC|Event|No One Ever Knew||TRICK
+SEC-197|SEC|Unit|Furtive Handmaiden||NABOO
+SEC-198|SEC|Unit|Bail Organa|Responding to Catastrophe|REPUBLIC, OFFICIAL
+SEC-199|SEC|Unit|Bravo Squadron Fighter||NABOO, VEHICLE, FIGHTER
+SEC-200|SEC|Unit|Junior Senator||REPUBLIC, OFFICIAL
+SEC-201|SEC|Unit|Anakin Skywalker|Secret Husband|FORCE, JEDI, REPUBLIC
+SEC-202|SEC|Unit|Rebel Propagandist||REBEL, OFFICIAL
+SEC-203|SEC|Unit|Tala Durith|I Can Get You Inside|IMPERIAL, REBEL
+SEC-204|SEC|Unit|Blue Ace|Colorful Racer|RESISTANCE, VEHICLE, FIGHTER
+SEC-205|SEC|Unit|Obi-Wan Kenobi|Finding What Doesn't Exist|FORCE, JEDI, REPUBLIC
+SEC-206|SEC|Unit|Emissaries from Ryloth||REPUBLIC, TWI'LEK, OFFICIAL
+SEC-207|SEC|Unit|Lightmaker|I Have An Idea|REBEL, VEHICLE, CAPITAL SHIP
+SEC-208|SEC|Unit|Hunter|Extraordinary Tracker|FRINGE, CLONE
+SEC-209|SEC|Unit|The Mandalorian|Cleaning Up Nevarro|MANDALORIAN, BOUNTY HUNTER
+SEC-210|SEC|Upgrade|Stolen Starpath Unit||ITEM, MODIFICATION
+SEC-211|SEC|Event|Faith in Your Friends||GAMBIT
+SEC-212|SEC|Unit|Libertine|Under New Ownership|UNDERWORLD, VEHICLE, TRANSPORT
+SEC-213|SEC|Unit|A-Wing||VEHICLE, FIGHTER
+SEC-214|SEC|Unit|Skyhopper Canyon Runner||FRINGE, VEHICLE, SPEEDER
+SEC-215|SEC|Unit|Emissary's Sheathipede||SEPARATIST, VEHICLE, TRANSPORT
+SEC-216|SEC|Unit|Regulations Bureaucrat||IMPERIAL, OFFICIAL
+SEC-217|SEC|Unit|Zenuas Shadow Fighter||SEPARATIST, VEHICLE, FIGHTER
+SEC-218|SEC|Unit|Cikatro Vizago|Business is What Matters|UNDERWORLD
+SEC-219|SEC|Unit|Ebon Hawk|Cause and Effect|FRINGE, VEHICLE, TRANSPORT
+SEC-220|SEC|Unit|Hired Slicer||FRINGE
+SEC-221|SEC|Unit|Unruly Astromech||DROID
+SEC-222|SEC|Unit|Loan Shark||OFFICIAL
+SEC-223|SEC|Unit|Duchess's Investigators||MANDALORIAN
+SEC-224|SEC|Unit|Vel Sartha|One Path, One Choice|REBEL
+SEC-225|SEC|Unit|Synara San|Harboring a Secret|UNDERWORLD
+SEC-226|SEC|Upgrade|Sneaking Suspicion||INNATE
+SEC-227|SEC|Upgrade|Special Modifications||MODIFICATION
+SEC-228|SEC|Event|Accelerate Our Plans||PLAN
+SEC-229|SEC|Event|Catch Unawares||TACTIC
+SEC-230|SEC|Event|Charged with Espionage||LAW
+SEC-231|SEC|Event|Implicate||TRICK
+SEC-232|SEC|Event|Kreia's Whispers||FORCE, LEARNED
+SEC-233|SEC|Event|Beguile||TRICK
+SEC-234|SEC|Event|Bog Down in Procedure||LAW
+SEC-235|SEC|Event|The Wrong Ride||DISASTER
+SEC-236|SEC|Event|Undercover Operation||TACTIC
+SEC-237|SEC|Unit|Supreme Council Aide||FIRST ORDER, OFFICIAL
+SEC-238|SEC|Unit|Sith Assassin||FORCE, SITH
+SEC-239|SEC|Unit|Viper Probe Droid||IMPERIAL, DROID
+SEC-240|SEC|Unit|Hutt Cartel Starfighter||UNDERWORLD, VEHICLE, FIGHTER
+SEC-241|SEC|Unit|Political Bully||REPUBLIC, OFFICIAL
+SEC-242|SEC|Unit|Elia Kane|False Convert|IMPERIAL, NEW REPUBLIC
+SEC-243|SEC|Unit|FN Trooper Corps||FIRST ORDER, TROOPER
+SEC-244|SEC|Unit|Darth Nihilus|Lord of Hunger|FORCE, SITH
+SEC-245|SEC|Event|When Has Become Now||TRICK
+SEC-246|SEC|Event|Contempt for Culture||INNATE
+SEC-247|SEC|Event|Evil is Everywhere||DISASTER
+SEC-248|SEC|Unit|B2EM0|That's Two Lies|FRINGE, DROID
+SEC-249|SEC|Unit|High Command Councilor||REBEL, OFFICIAL
+SEC-250|SEC|Unit|Rebel Pathfinder||REBEL, TROOPER
+SEC-251|SEC|Unit|Crait Veteran||RESISTANCE, TROOPER
+SEC-252|SEC|Unit|Maarva Andor|We've Been Sleeping|REBEL
+SEC-253|SEC|Unit|Covert Operative||REBEL
+SEC-254|SEC|Unit|Heroic ARC-170||REPUBLIC, VEHICLE, FIGHTER
+SEC-255|SEC|Unit|Remote Escort Tank||REPUBLIC, VEHICLE, TANK
+SEC-256|SEC|Upgrade|Moral Authority||INNATE
+SEC-257|SEC|Event|Restore Freedom||GAMBIT
+SEC-258|SEC|Event|Grassroots Resistance||TACTIC
+SEC-259|SEC|Unit|ASP Laborer||DROID
+SEC-260|SEC|Unit|Inspector's Shuttle||REPUBLIC, VEHICLE, TRANSPORT
+SEC-261|SEC|Unit|Inspiring Senator||REPUBLIC, OFFICIAL
+SEC-262|SEC|Unit|Ando Commission||SEPARATIST, OFFICIAL
+SEC-263|SEC|Unit|Assassin Probe||SEPARATIST, DROID
+SEC-264|SEC|Upgrade|Clandestine Connections||SUPPLY
+LAW-T01|LAW|Credit Token|Credit||SUPPLY
+LAW-001|LAW|Leader|Saw Gerrera|Bring Down the Empire|REBEL
+LAW-T02|LAW|Token Upgrade|Experience||LEARNED
+LAW-002|LAW|Leader|Tobias Beckett|People are Predictable|UNDERWORLD
+LAW-003|LAW|Leader|Agent Kallus|Reconsider Your Allegiance|IMPERIAL, TROOPER
+LAW-T03|LAW|Token Upgrade|Shield||ARMOR
+LAW-004|LAW|Leader|Aurra Sing|Assassin|UNDERWORLD, BOUNTY HUNTER
+LAW-005|LAW|Leader|Jyn Erso|Time to Fight|REBEL
+LAW-006|LAW|Leader|Vel Sartha|Aldhani Insurgent|REBEL
+LAW-007|LAW|Leader|Boba Fett|Krayt's Claw Commander|UNDERWORLD, BOUNTY HUNTER
+LAW-008|LAW|Leader|Director Krennic|Amidst My Achievement|IMPERIAL, OFFICIAL
+LAW-009|LAW|Leader|Hera Syndulla|Not Fighting Alone|REBEL, TWI'LEK, SPECTRE
+LAW-010|LAW|Leader|Leia Organa|Someone Who Loves You|REBEL
+LAW-011|LAW|Leader|Darth Vader|Unstoppable|FORCE, IMPERIAL, SITH
+LAW-012|LAW|Leader|Sebulba|Especially Dangerous Dug|FRINGE
+LAW-013|LAW|Leader|Chewbacca|Hero of Kessel|UNDERWORLD, WOOKIEE
+LAW-014|LAW|Leader|Enfy Nest|Until We Can Go No Higher|UNDERWORLD
+LAW-015|LAW|Leader|Jabba the Hutt|Crime Boss|UNDERWORLD, HUTT
+LAW-016|LAW|Leader|The Client|Please Lower Your Blaster|IMPERIAL, OFFICIAL
+LAW-017|LAW|Leader|Han Solo|I Got a Really Good Feeling|UNDERWORLD
+LAW-018|LAW|Leader|Lando Calrissian|Full Sabacc|UNDERWORLD
+LAW-019|LAW|Base|Alliance Outpost|Lowick|
+LAW-020|LAW|Base|Daimyo's Palace|Tatooine|
+LAW-021|LAW|Base|Coaxium Mine|Kessel|
+LAW-022|LAW|Base|Aldhani Garrison|Aldhani|
+LAW-023|LAW|Base|Great Pit of Carkoon|Tatooine|
+LAW-024|LAW|Base|Imperial Command Complex|Lothal|
+LAW-025|LAW|Base|Contested Caverns|Quarzite|
+LAW-026|LAW|Base|Shipbreaking Yard|Bracca|
+LAW-027|LAW|Base|Stygeon Spire|Stygeon Prime|
+LAW-028|LAW|Base|Canto Bight|Cantonica|
+LAW-029|LAW|Base|Citadel Research Center|Scarif|
+LAW-030|LAW|Base|Partisan Hideout|Segra Milo|
+LAW-031|LAW|Unit|Bossk|Join Our Merry Band|UNDERWORLD, BOUNTY HUNTER
+LAW-032|LAW|Unit|Cad Bane|Now it's My Turn|UNDERWORLD, BOUNTY HUNTER
+LAW-033|LAW|Unit|Hound's Tooth|Hunters' Approach|UNDERWORLD, VEHICLE, TRANSPORT
+LAW-034|LAW|Unit|Chewbacca|Mighty Rescuer|REBEL, WOOKIEE
+LAW-035|LAW|Unit|Ezra Bridger|Spectre Six|FORCE, REBEL, SPECTRE
+LAW-036|LAW|Unit|Obi-Wan Kenobi|Protector of Felucia|FORCE, JEDI, REPUBLIC
+LAW-037|LAW|Unit|Han Solo|Hibernation Sick|REBEL
+LAW-038|LAW|Unit|Lepi Lookout||UNDERWORLD
+LAW-039|LAW|Unit|Latts Razzi|Deadly Whipmaster|UNDERWORLD, BOUNTY HUNTER
+LAW-040|LAW|Unit|Taramyn Barcona|Eyes Front!|REBEL, TROOPER
+LAW-041|LAW|Event|Nothing Left to Fear||INNATE
+LAW-042|LAW|Unit|IG-88|Programmed to Kill|UNDERWORLD, DROID, BOUNTY HUNTER
+LAW-043|LAW|Event|Shadow Cloaking||TACTIC
+LAW-044|LAW|Event|Single Reactor Ignition||DISASTER, TACTIC
+LAW-045|LAW|Unit|Zeb Orellios|Spectre Four|REBEL, SPECTRE
+LAW-046|LAW|Unit|Chirrut Îmwe|I Don't Need Luck|FORCE, REBEL
+LAW-047|LAW|Unit|Baze Malbus|Good Luck|REBEL
+LAW-048|LAW|Unit|Chio Fain|Four-Armed Slicer|UNDERWORLD, BOUNTY HUNTER
+LAW-049|LAW|Unit|Bith Brute||UNDERWORLD
+LAW-050|LAW|Unit|Honnah|Oink! Squee!|UNDERWORLD, BOUNTY HUNTER
+LAW-051|LAW|Unit|Beilert Valance|Target: Vader|UNDERWORLD, BOUNTY HUNTER
+LAW-052|LAW|Unit|The Mandalorian|Let's See the Puck|MANDALORIAN, BOUNTY HUNTER
+LAW-053|LAW|Unit|Dengar|Take Your Shot|UNDERWORLD, BOUNTY HUNTER
+LAW-054|LAW|Unit|Maul|Master of the Shadow Collective|FORCE, UNDERWORLD
+LAW-055|LAW|Unit|Chopper|Spectre Three|REBEL, DROID, SPECTRE
+LAW-056|LAW|Unit|Cassian Andor|Everything for the Rebellion|REBEL
+LAW-057|LAW|Unit|Benthic "Two Tubes"|The War Has Just Begun|UNDERWORLD, TROOPER
+LAW-058|LAW|Unit|Honor-Bound Partisan||REBEL, TWI'LEK
+LAW-059|LAW|Unit|Highsinger|Deadly Droid|UNDERWORLD, DROID, BOUNTY HUNTER
+LAW-060|LAW|Unit|Quarren Contractor||UNDERWORLD
+LAW-061|LAW|Unit|Asajj Ventress|Reluctant Hunter|FORCE, UNDERWORLD, BOUNTY HUNTER
+LAW-062|LAW|Unit|Defiant Hammerhead||REBEL, VEHICLE, CAPITAL SHIP
+LAW-063|LAW|Unit|L3-37|Radical Instigator|UNDERWORLD, DROID
+LAW-064|LAW|Unit|Zuckuss|Dangerous|UNDERWORLD, BOUNTY HUNTER
+LAW-065|LAW|Unit|4-LOM|Devious|UNDERWORLD, DROID, BOUNTY HUNTER
+LAW-066|LAW|Event|Tear This Ship Apart||TACTIC
+LAW-067|LAW|Unit|Jyn Erso|Take the Next Chance|REBEL
+LAW-068|LAW|Unit|Millennium Falcon|Dodging Patrols|REBEL, VEHICLE, TRANSPORT
+LAW-069|LAW|Unit|The Ghost|Home of the Spectres|REBEL, VEHICLE, TRANSPORT, SPECTRE
+LAW-070|LAW|Unit|Devaronian Doorbuster||UNDERWORLD
+LAW-071|LAW|Unit|The Max Rebo Band|Jatz-Wailers|UNDERWORLD, MUSICIAN
+LAW-072|LAW|Unit|Max Rebo|Encore!|UNDERWORLD, MUSICIAN
+LAW-073|LAW|Unit|Patient Hunter||BOUNTY HUNTER
+LAW-074|LAW|Unit|Maz Kanata|Where's My Boyfriend?|UNDERWORLD
+LAW-075|LAW|Unit|Interrogation Droid||IMPERIAL, DROID
+LAW-076|LAW|Unit|Vult Skerris's Defender|Secret Project|IMPERIAL, VEHICLE, FIGHTER
+LAW-077|LAW|Upgrade|Shadow of Stygeon Prime||CONDITION
+LAW-078|LAW|Unit|Sabine Wren|Spectre Five|MANDALORIAN, REBEL, SPECTRE
+LAW-079|LAW|Unit|K-2S0|Locking the Vault|REBEL, DROID
+LAW-080|LAW|Unit|Luke Skywalker|Profit or be Destroyed|FORCE, JEDI, REBEL
+LAW-081|LAW|Unit|Sullustan Sapper||UNDERWORLD
+LAW-082|LAW|Unit|Urrr'k|Elite Sharpshooter|REBEL, TUSKEN, BOUNTY HUNTER
+LAW-083|LAW|Unit|Broken Horn|Vizago's Pride|UNDERWORLD, VEHICLE, TRANSPORT
+LAW-084|LAW|Unit|Krrsantan|Hit and Run|UNDERWORLD, WOOKIEE, BOUNTY HUNTER
+LAW-085|LAW|Event|You Hold This||TRICK
+LAW-086|LAW|Unit|The Stranger|No Survivors|FORCE, SITH
+LAW-087|LAW|Unit|Jango Fett|Wily Mercenary|UNDERWORLD, BOUNTY HUNTER
+LAW-088|LAW|Unit|Anakin Skywalker|Prescient Podracer|FORCE
+LAW-089|LAW|Unit|Kanan Jarrus|Spectre One|FORCE, JEDI, REBEL, SPECTRE
+LAW-090|LAW|Unit|Toydarian Technician||UNDERWORLD
+LAW-091|LAW|Unit|Val|It's Been a Ride, Babe|UNDERWORLD
+LAW-092|LAW|Unit|Two-Faced Troig||UNDERWORLD
+LAW-093|LAW|Unit|Rio Durant|Beckett's Right Hands|UNDERWORLD
+LAW-094|LAW|Unit|Hondo Ohnaka|Plays By His Own Rules|UNDERWORLD
+LAW-095|LAW|Unit|Finn|Looking Closer|RESISTANCE
+LAW-096|LAW|Event|Rhydonium Detonation||TACTIC
+LAW-097|LAW|Unit|Imperial Door Technician||IMPERIAL, TROOPER
+LAW-098|LAW|Unit|Vandor Range Troopers||IMPERIAL, TROOPER
+LAW-099|LAW|Unit|Governor's Shuttle||IMPERIAL, VEHICLE, TRANSPORT
+LAW-100|LAW|Unit|IGV-55 Listener||IMPERIAL, VEHICLE, CAPITAL SHIP
+LAW-101|LAW|Unit|Lawbringer|Shadow Over Lothal|IMPERIAL, VEHICLE, CAPITAL SHIP
+LAW-102|LAW|Event|Choke on Aspirations||FORCE
+LAW-103|LAW|Event|Display Piece||SUPPLY
+LAW-104|LAW|Unit|Bodhi Rook|Creating a Diversion|REBEL
+LAW-105|LAW|Unit|Cinta Kaz|Stone Cold and Fearless|REBEL
+LAW-106|LAW|Unit|Defiant Scrapper||FRINGE
+LAW-107|LAW|Unit|Swoop Bike Marauder||UNDERWORLD
+LAW-108|LAW|Unit|Lando Calrissian|Eyes Open|REBEL, UNDERWORLD
+LAW-109|LAW|Unit|Tantive IV|Carrying Hope|REBEL, VEHICLE, CAPITAL SHIP
+LAW-110|LAW|Unit|Phoenix Squadron Fighters||REBEL, VEHICLE, FIGHTER
+LAW-111|LAW|Upgrade|Leia's Disguise||ITEM, ARMOR
+LAW-112|LAW|Unit|Boonta Eve Flagbearer||FRINGE
+LAW-113|LAW|Unit|Shield Drive Outfitter||UNDERWORLD
+LAW-114|LAW|Unit|Alkenzi Patroller||IMPERIAL, VEHICLE, FIGHTER
+LAW-115|LAW|Unit|Rickety Quadjumper||FRINGE, VEHICLE, TRANSPORT
+LAW-116|LAW|Unit|Rodian Bondsman||BOUNTY HUNTER
+LAW-117|LAW|Unit|Conveyex Security Captain||IMPERIAL, TROOPER
+LAW-118|LAW|Unit|Droid Laser Turret||DROID
+LAW-119|LAW|Unit|Rogue One|At Any Cost|REBEL, VEHICLE, TRANSPORT
+LAW-120|LAW|Unit|Vigilant Scouts||UNDERWORLD, BOUNTY HUNTER
+LAW-121|LAW|Unit|Canto Bight Security||FRINGE
+LAW-122|LAW|Unit|Shielded Hauler||UNDERWORLD, VEHICLE, TRANSPORT
+LAW-123|LAW|Unit|Syndicate Security||UNDERWORLD, TROOPER
+LAW-124|LAW|Unit|Industrious Team||UNDERWORLD, BOUNTY HUNTER
+LAW-125|LAW|Upgrade|Watchful||LEARNED
+LAW-126|LAW|Upgrade|Adventurer Sniper Rifle||ITEM, WEAPON
+LAW-127|LAW|Upgrade|Kill Switch||CONDITION
+LAW-128|LAW|Upgrade|Veiled Strength||INNATE
+LAW-129|LAW|Upgrade|Mastery||LEARNED
+LAW-130|LAW|Event|Betrayed Trust||TRICK
+LAW-131|LAW|Event|Incapacitate||TACTIC
+LAW-132|LAW|Event|The Tree Remembers||TACTIC
+LAW-133|LAW|Event|Lost and Forgotten||INNATE
+LAW-134|LAW|Unit|Bib Fortuna|Die Wanna Wanga?|UNDERWORLD, TWI'LEK
+LAW-135|LAW|Unit|Pirate Snub Fighter||UNDERWORLD, VEHICLE, FIGHTER
+LAW-136|LAW|Unit|Syndicate Spice Runner||UNDERWORLD
+LAW-137|LAW|Unit|Ruthless Duo||UNDERWORLD, BOUNTY HUNTER
+LAW-138|LAW|Unit|Undercity Hunting Team||UNDERWORLD, BOUNTY HUNTER
+LAW-139|LAW|Unit|Admiral Motti|Chain of Command|IMPERIAL, OFFICIAL
+LAW-140|LAW|Unit|Intimidator|Citadel Overwatch|IMPERIAL, VEHICLE, CAPITAL SHIP
+LAW-141|LAW|Upgrade|Targeted For Removal||CONDITION
+LAW-142|LAW|Unit|Scarif Lieutenant||REBEL, TROOPER
+LAW-143|LAW|Unit|Liberated Wookiee||WOOKIEE
+LAW-144|LAW|Unit|Phantom|Spectre Shuttle|REBEL, VEHICLE, TRANSPORT, SPECTRE
+LAW-145|LAW|Unit|R2-D2|Part of the Plan|REBEL, DROID
+LAW-146|LAW|Unit|Massassi Group Marines||REBEL, TROOPER
+LAW-147|LAW|Unit|Jaunty Light Freighter||VEHICLE, TRANSPORT
+LAW-148|LAW|Unit|Smuggler's YT-2400||UNDERWORLD, VEHICLE, TRANSPORT
+LAW-149|LAW|Unit|Rey|Skywalker|FORCE, JEDI, RESISTANCE
+LAW-150|LAW|Upgrade|Fulcrum||REBEL
+LAW-151|LAW|Unit|Profiteering Hunter||UNDERWORLD, BOUNTY HUNTER
+LAW-152|LAW|Unit|C-3P0|Translation Protocol|REBEL, UNDERWORLD, DROID
+LAW-153|LAW|Unit|Follower of the Code||DROID, BOUNTY HUNTER
+LAW-154|LAW|Unit|Partisan Infantry||REBEL, TROOPER
+LAW-155|LAW|Unit|Getaway Freighter||VEHICLE, TRANSPORT
+LAW-156|LAW|Unit|Hunter For Hire||UNDERWORLD, BOUNTY HUNTER
+LAW-157|LAW|Unit|Target Tagger||BOUNTY HUNTER
+LAW-158|LAW|Unit|Khetanna|Upon the Dune Sea|UNDERWORLD, VEHICLE, SPEEDER
+LAW-159|LAW|Unit|Expendable Mercenary||UNDERWORLD, BOUNTY HUNTER
+LAW-160|LAW|Unit|Hidden Hunters||BOUNTY HUNTER
+LAW-161|LAW|Unit|Partisan U-Wing||REBEL, VEHICLE, TRANSPORT
+LAW-162|LAW|Unit|Beach Patrol AT-ACT||IMPERIAL, VEHICLE, WALKER
+LAW-163|LAW|Unit|The Sarlacc of Carkoon|Horror of the Dune Sea|CREATURE
+LAW-164|LAW|Unit|Mercenary Fleet||UNDERWORLD, VEHICLE, FIGHTER, TRANSPORT
+LAW-165|LAW|Event|Combat Exercise||LEARNED
+LAW-166|LAW|Event|Putting a Team Together||PLAN
+LAW-167|LAW|Event|Common Cause||INNATE
+LAW-168|LAW|Event|Haymaker||TACTIC
+LAW-169|LAW|Event|Payroll Heist||PLAN
+LAW-170|LAW|Event|Double-Cross||TRICK
+LAW-171|LAW|Event|Stockpile||SUPPLY
+LAW-172|LAW|Unit|Storm Raider||UNDERWORLD, NIHIL
+LAW-173|LAW|Unit|BT-1|Blastomech|UNDERWORLD, DROID
+LAW-174|LAW|Unit|0-0-0|Translation and Torture|UNDERWORLD, DROID
+LAW-175|LAW|Unit|Prototype TIE Advanced||IMPERIAL, VEHICLE, FIGHTER
+LAW-176|LAW|Unit|Sebulba's Podracer|Taking the Lead|VEHICLE, SPEEDER
+LAW-177|LAW|Unit|Son-tuul Berserkers||UNDERWORLD, TROOPER
+LAW-178|LAW|Unit|Persecutor|Fire Over Scarif|IMPERIAL, VEHICLE, CAPITAL SHIP
+LAW-179|LAW|Event|Fear and Dead Men||TACTIC
+LAW-180|LAW|Unit|Inspired Recruit||REBEL, TROOPER
+LAW-181|LAW|Unit|Cloud-Rider Veteran||UNDERWORLD
+LAW-182|LAW|Unit|Weazel|Fighting Back|UNDERWORLD
+LAW-183|LAW|Unit|B-Wing Skirmisher||REBEL, VEHICLE, FIGHTER
+LAW-184|LAW|Unit|Aerie|Cloud-Rider Dropship|UNDERWORLD, VEHICLE, TRANSPORT
+LAW-185|LAW|Unit|Ben Solo|Facing the Light|FORCE
+LAW-186|LAW|Upgrade|Enfys Nest's Helmet||ITEM, ARMOR
+LAW-187|LAW|Upgrade|"Staccato Lightning" Repeater||ITEM, WEAPON
+LAW-188|LAW|Unit|Savareen Survivor||FRINGE
+LAW-189|LAW|Unit|Cavern Angels X-Wing||REBEL, VEHICLE, FIGHTER
+LAW-190|LAW|Unit|Haxion Aggressor||UNDERWORLD, BOUNTY HUNTER
+LAW-191|LAW|Unit|Arvel Skeen|Win and Walk Away|REBEL
+LAW-192|LAW|Unit|Bracca Shipbreaker||FRINGE
+LAW-193|LAW|Unit|Mid Rim Sharpshooter||UNDERWORLD
+LAW-194|LAW|Unit|Doctor Aphra|Digging For Answers|UNDERWORLD
+LAW-195|LAW|Unit|Overcharged Transport||VEHICLE, TRANSPORT
+LAW-196|LAW|Unit|Relentless Hunters||BOUNTY HUNTER
+LAW-197|LAW|Unit|Shifty Suspects||UNDERWORLD, BOUNTY HUNTER
+LAW-198|LAW|Unit|Dogged Pursuers||UNDERWORLD, BOUNTY HUNTER
+LAW-199|LAW|Unit|Ohnaka Gang Bandits||UNDERWORLD
+LAW-200|LAW|Upgrade|Salvaged Blaster||ITEM, WEAPON
+LAW-201|LAW|Upgrade|Thermal Detonator||ITEM, WEAPON
+LAW-202|LAW|Event|Commence the Festivities||PLAN
+LAW-203|LAW|Event|Daring Delve||GAMBIT
+LAW-204|LAW|Event|Every Day, More Lies||INNATE
+LAW-205|LAW|Event|Flash the Vents||GAMBIT
+LAW-206|LAW|Event|That's a Rock||GAMBIT
+LAW-207|LAW|Event|Attack From All Sides||TACTIC
+LAW-208|LAW|Event|Collateral Damage||DISASTER
+LAW-209|LAW|Unit|Nihil Stormsower||UNDERWORLD, NIHIL
+LAW-210|LAW|Unit|Salacious Crumb|Cackling Companion|UNDERWORLD, CREATURE
+LAW-211|LAW|Unit|Black Sun Patroller||UNDERWORLD, VEHICLE, FIGHTER
+LAW-212|LAW|Unit|Malakili|Keeper of the Menagerie|UNDERWORLD
+LAW-213|LAW|Unit|Cutthroat Podracer||VEHICLE, SPEEDER
+LAW-214|LAW|Unit|Boba Fett|For a Price|UNDERWORLD, BOUNTY HUNTER
+LAW-215|LAW|Unit|Vermillion|Qi'ra's Auction House|UNDERWORLD, VEHICLE, CAPITAL SHIP
+LAW-216|LAW|Unit|Jabba's Rancor|Snack Time!|UNDERWORLD, CREATURE
+LAW-217|LAW|Event|Hold For Questioning||LAW
+LAW-218|LAW|Unit|Artful Pickpocket||UNDERWORLD
+LAW-219|LAW|Unit|Anakin's Podracer|So Wizard!|VEHICLE, SPEEDER
+LAW-220|LAW|Unit|Wookiee Guerilla||WOOKIEE, TROOPER
+LAW-221|LAW|Unit|Lieutenant Gorn|I Deserve Worse|IMPERIAL, REBEL
+LAW-222|LAW|Unit|Rebel Blockade Runner||REBEL, VEHICLE, TRANSPORT
+LAW-223|LAW|Unit|Rose Tico|Now it's Worth It|RESISTANCE
+LAW-224|LAW|Unit|Liberty|Draw Their Fire!|REBEL, VEHICLE, CAPITAL SHIP
+LAW-225|LAW|Upgrade|Han's Golden Dice||ITEM
+LAW-226|LAW|Event|Secret Battle of Pretend||TRICK
+LAW-227|LAW|Unit|Rookie Rocket-jumper||UNDERWORLD, TWI'LEK
+LAW-228|LAW|Unit|Canyon Frontrunner||VEHICLE, SPEEDER
+LAW-229|LAW|Unit|The Master Codebreaker|High Stakes|UNDERWORLD
+LAW-230|LAW|Unit|Ohnaka Gang Starhopper||UNDERWORLD, VEHICLE, FIGHTER
+LAW-231|LAW|Unit|Weequay Pirate||UNDERWORLD
+LAW-232|LAW|Unit|Champion's KT9 Podracer||VEHICLE, SPEEDER
+LAW-233|LAW|Unit|Galen Erso|Destroying His Creation|IMPERIAL
+LAW-234|LAW|Unit|Kage Elite||FRINGE
+LAW-235|LAW|Unit|Lady Proxima|Where's the Money?|UNDERWORLD
+LAW-236|LAW|Unit|Bix Caleen|Selling Scrap|FRINGE
+LAW-237|LAW|Unit|Qui-Gon Jinn|Influencing Chance|FORCE, JEDI, REPUBLIC
+LAW-238|LAW|Unit|Scavenging Sandcrawler||VEHICLE, TRANSPORT
+LAW-239|LAW|Unit|Guild Ambush Team||BOUNTY HUNTER
+LAW-240|LAW|Unit|Milodon Rider||FRINGE, CREATURE
+LAW-241|LAW|Unit|The Blade Wing|The Secret of Shantipole|REBEL, VEHICLE, FIGHTER
+LAW-242|LAW|Event|Improvise||GAMBIT
+LAW-243|LAW|Event|Transmission Jamming||TACTIC
+LAW-244|LAW|Event|Unmarked Credits||SUPPLY
+LAW-245|LAW|Event|Salvaged Materials||SUPPLY
+LAW-246|LAW|Event|The Axe Forgets||GAMBIT
+LAW-247|LAW|Event|Backed by the Hutts||SUPPLY
+LAW-248|LAW|Event|Windfall||SUPPLY
+LAW-249|LAW|Unit|Black Sun Cabalist||UNDERWORLD
+LAW-250|LAW|Unit|Callous Bounty Hunter||UNDERWORLD, BOUNTY HUNTER
+LAW-251|LAW|Unit|Night Wind Assailants||UNDERWORLD
+LAW-252|LAW|Unit|Fett's Firespray|In Pursuit|UNDERWORLD, VEHICLE, TRANSPORT
+LAW-253|LAW|Unit|Alliance X-Wing||REBEL, VEHICLE, FIGHTER
+LAW-254|LAW|Unit|Stalwart Fleet Trooper||REBEL, TROOPER
+LAW-255|LAW|Unit|Circuit Challenger||VEHICLE, SPEEDER
+LAW-256|LAW|Event|Fire Across the Galaxy||SPECTRE
+LAW-257|LAW|Unit|Hidden Hand Supplier||UNDERWORLD
+LAW-258|LAW|Unit|Criminal Contact||UNDERWORLD
+LAW-259|LAW|Unit|Cartel Heavy Fighter||UNDERWORLD, VEHICLE, FIGHTER
+LAW-260|LAW|Unit|Seasoned Tracker||BOUNTY HUNTER
+LAW-261|LAW|Unit|Street Gang Recruiter||UNDERWORLD
+LAW-262|LAW|Unit|Bank Job Fugitives||UNDERWORLD
+LAW-263|LAW|Unit|Kessel Hulk||UNDERWORLD, VEHICLE, TRANSPORT
+LAW-264|LAW|Event|From a Certain Point of View||LEARNED
+ASH-T01|ASH|Token Unit|Mandalorian||MANDALORIAN
+ASH-001|ASH|Leader|The Armorer|Steel Shapes Us|MANDALORIAN
+ASH-T02|ASH|Token Upgrade|Advantage||INNATE
+ASH-002|ASH|Leader|Fennec Shand|Ready for War|UNDERWORLD
+ASH-003|ASH|Leader|Baylan Skoll|Power Beyond Dream|FORCE
+ASH-T03|ASH|Token Upgrade|Shield||ARMOR
+ASH-004|ASH|Leader|Grand Admiral Thrawn|Victory is Mine|IMPERIAL, OFFICIAL
+ASH-005|ASH|Leader|Luke Skywalker|I Can Save Him|FORCE, JEDI, REBEL
+ASH-006|ASH|Leader|Sabine Wren|Bargaining on Belief|JEDI, MANDALORIAN, SPECTRE
+ASH-007|ASH|Leader|Grand Admiral Sloane|Holding the Empire Together|IMPERIAL, OFFICIAL
+ASH-008|ASH|Leader|Moff Gideon|Indomitable Warlord|IMPERIAL, OFFICIAL
+ASH-009|ASH|Leader|Ahsoka Tano|Trust in the Force|FORCE, JEDI
+ASH-010|ASH|Leader|Bo-Katan Kryze|Reclaiming Mandalore|MANDALORIAN
+ASH-011|ASH|Leader|Cad Bane|Still Faster Than You|UNDERWORLD, BOUNTY HUNTER
+ASH-012|ASH|Leader|Vane|Quarrelsome Pirate|UNDERWORLD
+ASH-013|ASH|Leader|Ezra Bridger|It's Now or Never|FORCE, JEDI, REBEL, SPECTRE
+ASH-014|ASH|Leader|The Mandalorian|We Can't Keep Running|MANDALORIAN
+ASH-015|ASH|Leader|Emperor Palpatine|According to My Design|FORCE, IMPERIAL, SITH, OFFICIAL
+ASH-016|ASH|Leader|Shin Hati|Eager Adversary|FORCE
+ASH-017|ASH|Leader|Greef Karga|Gracious Magistrate|OFFICIAL
+ASH-018|ASH|Leader|Grogu|Charming Companion|FORCE
+ASH-019|ASH|Base|Fortress of the Great Mothers|Peridea|
+ASH-020|ASH|Base|Nevarro City, Restored|Nevarro|
+ASH-021|ASH|Base|Emperor's Throne Room|Death Star|
+ASH-022|ASH|Base|Kryze Castle|Kalevala|
+ASH-023|ASH|Base|Ancient Henge|Seatos|
+ASH-024|ASH|Base|Dragonsnake Bog|Dagobah|
+ASH-025|ASH|Base|Emperor's Observatory|Pillio|
+ASH-026|ASH|Base|Freetown|Tatooine|
+ASH-027|ASH|Unit|Enoch|Solemn Servant|IMPERIAL, TROOPER
+ASH-028|ASH|Unit|Paz Vizsla|For a Brighter Future|MANDALORIAN
+ASH-029|ASH|Unit|Scorpenek Annihilator Droid||UNDERWORLD, DROID
+ASH-030|ASH|Unit|Marrok|Mysterious Warrior|FORCE, INQUISITOR
+ASH-031|ASH|Unit|Hera Syndulla|Renegade General|NEW REPUBLIC, TWI'LEK, SPECTRE
+ASH-032|ASH|Unit|Rancor Keeper||UNDERWORLD
+ASH-033|ASH|Unit|Grand Admiral Thrawn|Orchestrating His Return|IMPERIAL, OFFICIAL
+ASH-034|ASH|Unit|Wicket|Yub Nub!|EWOK
+ASH-035|ASH|Unit|Tatooine Repulsor Train||UNDERWORLD, VEHICLE, SPEEDER
+ASH-036|ASH|Unit|Rukh|From the Shadows|IMPERIAL
+ASH-037|ASH|Unit|Red Leader|Strike the Reactor|REBEL, VEHICLE, FIGHTER
+ASH-038|ASH|Unit|Purrgil Ultra||CREATURE
+ASH-039|ASH|Unit|Baylan Skoll|Fallen Jedi|FORCE
+ASH-040|ASH|Unit|Poe Dameron|I'll Come Back For You|RESISTANCE
+ASH-041|ASH|Unit|Outcast|Mercenary Starship|UNDERWORLD, VEHICLE, TRANSPORT
+ASH-042|ASH|Unit|Jabba the Hutt|Eminence of Tatooine|UNDERWORLD, HUTT
+ASH-043|ASH|Unit|Corona Four|Justice for Alderaan|REBEL, VEHICLE, FIGHTER
+ASH-044|ASH|Unit|Barriss Offee|Redeeming Herself|FORCE, FRINGE
+ASH-045|ASH|Unit|Reanimated Night Trooper||IMPERIAL, NIGHT, UNDEAD, TROOPER
+ASH-046|ASH|Unit|Scion Shuttle|At Morgan's Bidding|IMPERIAL, VEHICLE, TRANSPORT
+ASH-047|ASH|Unit|Gar Saxon|Coveting Power|MANDALORIAN, TROOPER
+ASH-048|ASH|Unit|Imperial Armored Commando||IMPERIAL, TROOPER
+ASH-049|ASH|Unit|Shin Hati|Going Somewhere?|FORCE
+ASH-050|ASH|Unit|Morgan Elsbeth|Life Abandoned|FORCE, NIGHT
+ASH-051|ASH|Unit|Reinforcing Light Cruiser||IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-052|ASH|Unit|Chimaera|A Frightening Reality|IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-053|ASH|Unit|Pre Vizsla|Strong-Willed Ruler|MANDALORIAN, OFFICIAL
+ASH-054|ASH|Upgrade|Pointless to Resist||CONDITION
+ASH-055|ASH|Upgrade|Blade of Talzin|A Gift of Shadows|NIGHT, ITEM, WEAPON
+ASH-056|ASH|Unit|Huyang|Your Aptitude Falls Short|JEDI, DROID
+ASH-057|ASH|Unit|Lothal E-Wing||NEW REPUBLIC, VEHICLE, FIGHTER
+ASH-058|ASH|Unit|Duchess's Protector||MANDALORIAN
+ASH-059|ASH|Unit|Leia Organa|Vigilant for Danger|REBEL, OFFICIAL
+ASH-060|ASH|Unit|Cobb Vanth|Let Me Handle This|OFFICIAL
+ASH-061|ASH|Unit|Strike Team Vanguard||REBEL, TROOPER
+ASH-062|ASH|Unit|The Mandalorian|Devoted Rescuer|MANDALORIAN
+ASH-063|ASH|Unit|Bo-Katan's Gauntlet|Reinforce from Above|MANDALORIAN, VEHICLE, TRANSPORT
+ASH-064|ASH|Unit|The Armorer|Secrecy is Our Survival|MANDALORIAN
+ASH-065|ASH|Unit|Home One|Heart of the Fleet|REBEL, VEHICLE, CAPITAL SHIP
+ASH-066|ASH|Upgrade|Luke's Jedi Lightsaber|Constructed by Hand|ITEM, WEAPON, LIGHTSABER
+ASH-067|ASH|Event|Get Lost||TACTIC
+ASH-068|ASH|Unit|Domesticated Loth-Cat||CREATURE
+ASH-069|ASH|Unit|Noti Nomad||FRINGE
+ASH-070|ASH|Unit|At Attin Safety Droid||REPUBLIC, DROID
+ASH-071|ASH|Unit|Battered Haulcraft||VEHICLE, TRANSPORT
+ASH-072|ASH|Unit|Doctor Pershing|Dedicated to Research|NEW REPUBLIC
+ASH-073|ASH|Unit|Palace Chef Droid||UNDERWORLD, DROID
+ASH-074|ASH|Unit|Mos Eisley Modifier||FRINGE
+ASH-075|ASH|Unit|Pit Droid Team||DROID
+ASH-076|ASH|Unit|Remnant Official||IMPERIAL, OFFICIAL
+ASH-077|ASH|Unit|Ryder Azadi|Restored Governor|NEW REPUBLIC, OFFICIAL
+ASH-078|ASH|Unit|B-Wing Rearguard||REBEL, VEHICLE, FIGHTER
+ASH-079|ASH|Unit|Koska Reeves|Warrior of Mandalore|MANDALORIAN
+ASH-080|ASH|Unit|Covert Believers||MANDALORIAN
+ASH-081|ASH|Unit|Nebulon-C Frigate||NEW REPUBLIC, VEHICLE, CAPITAL SHIP
+ASH-082|ASH|Unit|Trexler Armored Marauder||IMPERIAL, VEHICLE, TANK
+ASH-083|ASH|Unit|Summa-verminoth||CREATURE
+ASH-084|ASH|Upgrade|Arcana Star Map|Path to Peridea|ITEM
+ASH-085|ASH|Upgrade|Grav Charge||CONDITION, ITEM, WEAPON
+ASH-086|ASH|Upgrade|Durasteel Plating||ARMOR
+ASH-087|ASH|Upgrade|Cybernetic Enhancements||MODIFICATION
+ASH-088|ASH|Upgrade|The Conflict Within||CONDITION
+ASH-089|ASH|Event|Perserverance||INNATE
+ASH-090|ASH|Event|Reforge||SUPPLY
+ASH-091|ASH|Event|Buy Time||TACTIC
+ASH-092|ASH|Event|Foundling Rescue||PLAN
+ASH-093|ASH|Unit|Captain Pellaeon|Plotting from the Shadows|IMPERIAL, OFFICIAL
+ASH-094|ASH|Unit|Moff Jerjerrod|We Shall Redouble Our Efforts|IMPERIAL, OFFICIAL
+ASH-095|ASH|Unit|Remnant Interceptor||IMPERIAL, VEHICLE, FIGHTER
+ASH-096|ASH|Unit|Forest Patroller||IMPERIAL, TROOPER
+ASH-097|ASH|Unit|Moff Gideon|Remnant Commander|IMPERIAL, OFFICIAL
+ASH-098|ASH|Unit|AT-ST Raider||VEHICLE, WALKER
+ASH-099|ASH|Unit|Gozanti Assault Carrier||IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-100|ASH|Unit|Gallius Rax|Counselor to the Empire|IMPERIAL, OFFICIAL
+ASH-101|ASH|Unit|The Great Mothers|With Strange Magicks|FORCE, NIGHT
+ASH-102|ASH|Unit|Ravager|Final Imperial Command|IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-103|ASH|Event|Long Live the Empire||IMPERIAL
+ASH-104|ASH|Event|Dathomiri Magicks||FORCE
+ASH-105|ASH|Unit|Bo-Katan Kryze|For All of Mandalore|MANDALORIAN
+ASH-106|ASH|Unit|Pathfinder Sergeant||REBEL, TROOPER
+ASH-107|ASH|Unit|Clan Wren Loyalist||MANDALORIAN, TROOPER
+ASH-108|ASH|Unit|Crix Madine|Strike Team Strategist|REBEL, OFFICIAL
+ASH-109|ASH|Unit|T-6 Shuttle 1974|With a Mentor's Dedication|JEDI, VEHICLE, TRANSPORT
+ASH-110|ASH|Unit|Admiral Ackbar|Assume Attack Coordinates|REBEL, OFFICIAL
+ASH-111|ASH|Unit|Children of the Watch||MANDALORIAN
+ASH-112|ASH|Unit|Luke Skywalker|Answering the Call|FORCE, JEDI
+ASH-113|ASH|Unit|Mandalorian Flagship|Captured from the Empire|MANDALORIAN, VEHICLE, CAPITAL SHIP
+ASH-114|ASH|Upgrade|Sabine's Lightsaber|Not Alone|ITEM, WEAPON, LIGHTSABER
+ASH-115|ASH|Event|The Student Guides the Master||LEARNED
+ASH-116|ASH|Unit|Ant Droid||DROID
+ASH-117|ASH|Unit|Outland Protector||IMPERIAL, VEHICLE, FIGHTER
+ASH-118|ASH|Unit|8D8|Daimyo's Majordomo|UNDERWORLD, DROID
+ASH-119|ASH|Unit|Greef Karga|Introductions are in Order|OFFICIAL
+ASH-120|ASH|Unit|Warrior of Clan Kryze||MANDALORIAN, TROOPER
+ASH-121|ASH|Unit|Blurrg||CREATURE
+ASH-122|ASH|Unit|Consortium StarViper||FRINGE, VEHICLE, FIGHTER
+ASH-123|ASH|Unit|Lang|Arrogant Mercenary|FRINGE
+ASH-124|ASH|Unit|Protectorate Fighter||MANDALORIAN, VEHICLE, FIGHTER
+ASH-125|ASH|Unit|Stolen Eta Shuttle||VEHICLE, TRANSPORT
+ASH-126|ASH|Unit|Survivors' Langskib||MANDALORIAN, VEHICLE, SPEEDER
+ASH-127|ASH|Unit|The Twins|We Don't Want War|UNDERWORLD, HUTT
+ASH-128|ASH|Unit|Bothan-5|New Republic Prison Ship|NEW REPUBLIC, VEHICLE, TRANSPORT
+ASH-129|ASH|Unit|Defenders of the Forest||EWOK
+ASH-130|ASH|Unit|Fang Fighter Squadron||MANDALORIAN, VEHICLE, TRANSPORT
+ASH-131|ASH|Unit|Dinosaur Turtle||CREATURE
+ASH-132|ASH|Unit|Queen Soruna|Willing to Fight|NABOO, OFFICIAL
+ASH-133|ASH|Unit|Trask Walker||VEHICLE, WALKER
+ASH-134|ASH|Upgrade|Warrior's Legacy||LEARNED
+ASH-135|ASH|Upgrade|The Darksaber|Icon of Leadership|MANDALORIAN, ITEM, WEAPON
+ASH-136|ASH|Event|Display of Strength||TACTIC
+ASH-137|ASH|Event|Wipe Them Out||TACTIC
+ASH-138|ASH|Event|Turning the Tide||TACTIC
+ASH-139|ASH|Event|Hold Them Off||TACTIC
+ASH-140|ASH|Event|Stronger Together||LEARNED
+ASH-141|ASH|Unit|TIE Striker||IMPERIAL, VEHICLE, FIGHTER
+ASH-142|ASH|Unit|Mortar Trooper||IMPERIAL, TROOPER
+ASH-143|ASH|Unit|Tempest Lieutenant||IMPERIAL, TROOPER
+ASH-144|ASH|Unit|Vane's Snub Fighter|Brash and Proud|UNDERWORLD, VEHICLE, FIGHTER
+ASH-145|ASH|Unit|Praetorian Elite||IMPERIAL
+ASH-146|ASH|Unit|Justifier|Relentless|UNDERWORLD, VEHICLE, TRANSPORT
+ASH-147|ASH|Unit|The Cyborg Mech|Mysterious Threat|FRINGE
+ASH-148|ASH|Unit|Ninth Sister|Hulking Inquisitor|FORCE, IMPERIAL, INQUISITOR
+ASH-149|ASH|Unit|Eviscerator|Burn Them Away|IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-150|ASH|Upgrade|Deadly Vulnerability||CONDITION
+ASH-151|ASH|Event|Operation Cinder||DISASTER, PLAN
+ASH-152|ASH|Unit|Inspired Recruit||REBEL, TROOPER
+ASH-153|ASH|Unit|Green Leader|Crynyd's Sacrifice|REBEL, VEHICLE, FIGHTER
+ASH-154|ASH|Unit|Honorable Nite Owl||MANDALORIAN, TROOPER
+ASH-155|ASH|Unit|Grogu|Yes. Yes. Yes.|FORCE, DROID
+ASH-156|ASH|Unit|R5-D4|Built for Adventure|DROID
+ASH-157|ASH|Unit|Danger Squadron Wingmen||REBEL, VEHICLE, FIGHTER
+ASH-158|ASH|Unit|Han Solo|It'll Work|REBEL, OFFICIAL
+ASH-159|ASH|Unit|Alphabet Squadron U-Wing|Quiet Devotion|REBEL, VEHICLE, TRANSPORT
+ASH-160|ASH|Unit|Kachirho Militia||WOOKIEE, TROOPER
+ASH-161|ASH|Unit|Zeb Orrelios|Fists Work Every Time|REBEL, SPECTRE
+ASH-162|ASH|Event|Rash Action||TACTIC
+ASH-163|ASH|Event|Reckless Sacrifice||GAMBIT
+ASH-164|ASH|Unit|Alamite Hunter||FRINGE
+ASH-165|ASH|Unit|Clan Vizsla Soldier||MANDALORIAN, TROOPER
+ASH-166|ASH|Unit|Ewok Warrior||EWOK
+ASH-167|ASH|Unit|Flarestar Attack Shuttle||UNDERWORLD, VEHICLE, FIGHTER
+ASH-168|ASH|Unit|Migs Mayfeld|How About a Toast?|FRINGE
+ASH-169|ASH|Unit|Axe Woves|Undaunted|MANDALORIAN
+ASH-170|ASH|Unit|Desert Sharpshooter||TWI'LEK, BOUNTY HUNTER
+ASH-171|ASH|Unit|Pegasus Tri-Wing||VEHICLE, FIGHTER
+ASH-172|ASH|Unit|Razor Crest|Outfitted Armament|MANDALORIAN, VEHICLE, TRANSPORT
+ASH-173|ASH|Unit|Shydopp Pirate Skiff||UNDERWORLD, VEHICLE, TRANSPORT
+ASH-174|ASH|Unit|StarFortress Heavy Bomber||RESISTANCE, VEHICLE, TRANSPORT
+ASH-175|ASH|Unit|Wookiee Chieftain||WOOKIEE
+ASH-176|ASH|Unit|Imposing Scout Walker||IMPERIAL, VEHICLE, WALKER
+ASH-177|ASH|Unit|Onyx Cinder||VEHICLE, TRANSPORT
+ASH-178|ASH|Unit|Knobby White Ice Spider||CREATURE
+ASH-179|ASH|Unit|Boba Fett's Rancor|Emotionally Complex Creature|UNDERWORLD, CREATURE
+ASH-180|ASH|Upgrade|Bokken Saber||ITEM, WEAPON
+ASH-181|ASH|Upgrade|Mark My Words||LEARNED
+ASH-182|ASH|Upgrade|Unfettered Ambition||INNATE
+ASH-183|ASH|Upgrade|Whistling Birds||ITEM, WEAPON
+ASH-184|ASH|Event|Follow Me||TACTIC
+ASH-185|ASH|Event|Intimidation||INNATE
+ASH-186|ASH|Event|Treacherous Minefield||PLAN
+ASH-187|ASH|Event|Reckoning||PLAN
+ASH-188|ASH|Event|Galvanized Leap||FORCE
+ASH-189|ASH|Unit|Emperor's Messenger||IMPERIAL, DROID
+ASH-190|ASH|Unit|Peridea Bandit||FRINGE
+ASH-191|ASH|Unit|Shin Hati's Fiend Fighter|Compact and Agile|VEHICLE, FIGHTER
+ASH-192|ASH|Unit|Fennec Shand|The Galaxy is Dangerous|UNDERWORLD, BOUNTY HUNTER
+ASH-193|ASH|Unit|Emperor's Champion||IMPERIAL
+ASH-194|ASH|Unit|Snub Fighter Squadron||UNDERWORLD, VEHICLE, FIGHTER
+ASH-195|ASH|Unit|Helgait|Dooku was a Visionary|SEPARATIST
+ASH-196|ASH|Unit|Gorian Shard's Corsair|Pirate Warship|UNDERWORLD, VEHICLE, CAPITAL SHIP
+ASH-197|ASH|Unit|Executor|Final Destruction of the Alliance|IMPERIAL, VEHICLE, CAPITAL SHIP
+ASH-198|ASH|Upgrade|Nowhere to Hide||CONDITION
+ASH-199|ASH|Upgrade|There Is No Conflict||INNATE
+ASH-200|ASH|Event|Rehabilitation||LEARNED
+ASH-201|ASH|Unit|Open Circle Ace||REPUBLIC, VEHICLE, FIGHTER
+ASH-202|ASH|Unit|Carson Teva|There's Something Going On|NEW REPUBLIC
+ASH-203|ASH|Unit|Mando's N-1 Starfighter|Faster than a Fathier|MANDALORIAN, VEHICLE, FIGHTER
+ASH-204|ASH|Unit|Blade Three|Bane of the Devastator|REBEL, VEHICLE, FIGHTER
+ASH-205|ASH|Unit|Inspiring Veteran||RESISTANCE, TROOPER
+ASH-206|ASH|Unit|Kelleran Beq|Where are the Others?|FORCE, JEDI
+ASH-207|ASH|Unit|Heroic Purrgil||CREATURE
+ASH-208|ASH|Unit|Sabine Wren|I Learned the Hard Way|JEDI, MANDALORIAN, SPECTRE
+ASH-209|ASH|Unit|Ezra Bridger|The Force is All I Need|FORCE, JEDI, SPECTRE
+ASH-210|ASH|Upgrade|DDC Defender||ITEM, WEAPON
+ASH-211|ASH|Event|Fateful Goodbye||INNATE
+ASH-212|ASH|Unit|Peli Motto|You Bring the Cash?|FRINGE
+ASH-213|ASH|Unit|Womp Rat||CREATURE
+ASH-214|ASH|Unit|Amnesty Officer||NEW REPUBLIC, OFFICIAL
+ASH-215|ASH|Unit|Flanking TIE Interceptor||IMPERIAL, VEHICLE, FIGHTER
+ASH-216|ASH|Unit|Mandalorian Scout||MANDALORIAN
+ASH-217|ASH|Unit|Mayor's Majordomo|No Problem Groveling|OFFICIAL
+ASH-218|ASH|Unit|Ferry Droid||DROID
+ASH-219|ASH|Unit|Jod Na Nawood|We Don't Want War|FORCE, UNDERWORLD
+ASH-220|ASH|Unit|Remnant Lookouts||IMPERIAL, TROOPER
+ASH-221|ASH|Unit|Helix Starfighter||UNDERWORLD, VEHICLE, FIGHTER
+ASH-222|ASH|Unit|Unsanctioned Patrol||RESISTANCE, VEHICLE, FIGHTER
+ASH-223|ASH|Unit|Halo|Not According to Plan|UNDERWORLD, VEHICLE, TRANSPORT
+ASH-224|ASH|Unit|Elzar Mann|Haunted by a Vision|FORCE, JEDI
+ASH-225|ASH|Unit|Tatooine Sand Beast||CREATURE
+ASH-226|ASH|Unit|Qi'ra|Master of Teräs Käsi|UNDERWORLD
+ASH-227|ASH|Upgrade|Heightened Awareness||FORCE
+ASH-228|ASH|Upgrade|Preparation||PLAN
+ASH-229|ASH|Upgrade|Camtono||ITEM
+ASH-230|ASH|Upgrade|Improvised Identity||GAMBIT
+ASH-231|ASH|Event|Diplomatic Pageantry||LAW
+ASH-232|ASH|Event|Full of Surprises||TRICK
+ASH-233|ASH|Event|Keep Them Talking||TRICK
+ASH-234|ASH|Event|Masterstroke||TACTIC
+ASH-235|ASH|Event|Sense Through the Force||FORCE
+ASH-236|ASH|Event|Far Far Away||GAMBIT
+ASH-237|ASH|Unit|Mouse Droid||IMPERIAL, DROID
+ASH-238|ASH|Unit|Attendant Navigator||FIRST ORDER
+ASH-239|ASH|Unit|Imperial Loyalist||IMPERIAL
+ASH-240|ASH|Unit|Mandalorian Super Commandos||MANDALORIAN, TROOPER
+ASH-241|ASH|Unit|Marrok's Fiend Fighter|Formidable Pursuer|VEHICLE, FIGHTER
+ASH-242|ASH|Unit|Death Trooper Squad||IMPERIAL, TROOPER
+ASH-243|ASH|Unit|Darth Vader|Meet Your Destiny|FORCE, IMPERIAL, SITH
+ASH-244|ASH|Unit|Remnant Trooper Corps||IMPERIAL, TROOPER
+ASH-245|ASH|Unit|Eye of Sion|Delivered from Exile|IMPERIAL, VEHICLE, TRANSPORT
+ASH-246|ASH|Event|Exploit Advantage||TACTIC
+ASH-247|ASH|Event|One Must Destroy to Create||PLAN
+ASH-248|ASH|Unit|Neel|The Cutest Boy|FRINGE
+ASH-249|ASH|Unit|Covert Veteran||MANDALORIAN
+ASH-250|ASH|Unit|Imperial Defector||IMPERIAL, REBEL
+ASH-251|ASH|Unit|Zealous Soldier||REBEL, TROOPER
+ASH-252|ASH|Unit|N5 Sentry Droid||NEW REPUBLIC, DROID
+ASH-253|ASH|Unit|Yellow Aces Bomber||NEW REPUBLIC, VEHICLE, FIGHTER
+ASH-254|ASH|Unit|Gallofree Transport||REBEL, VEHICLE, TRANSPORT
+ASH-255|ASH|Unit|Anakin Skywalker|You Were Right About Me|FORCE, JEDI
+ASH-256|ASH|Unit|Rebel Infiltrators||REBEL, TROOPER
+ASH-257|ASH|Event|Choose Your Path||FORCE, MANDALORIAN
+ASH-258|ASH|Event|Grassroots Resistance||TACTIC
+ASH-259|ASH|Unit|LEP Ratcatcher||DROID
+ASH-260|ASH|Unit|Mos Espa Watermonger||FRINGE
+ASH-261|ASH|Unit|Noti Mobile Pod||VEHICLE, TRANSPORT
+ASH-262|ASH|Upgrade|Faith in the Empire||IMPERIAL
+ASH-263|ASH|Upgrade|The Way of the Mand'alor||MANDALORIAN
+ASH-264|ASH|Event|A New Order||PLAN
+HMW-001|HMW|Leader|Asajj Ventress|No Time for Regret|FORCE, NIGHT
+HMW-T01|HMW|Token Upgrade|Shield||ARMOR
+HMW-002|HMW|Leader|Maz Kanata|Eclectic Pirate Queen|UNDERWORLD
+HMW-T02|HMW|Token Upgrade|Weakness||CONDITION
+HMW-T03|HMW|Token Unit|Beast||CREATURE
+HMW-003|HMW|Leader|Doctor Hemlock|Emotion Has No Place Here|IMPERIAL, OFFICIAL
+HMW-004|HMW|Leader|Grand Moff Tarkin // The Death Star|Tyrant of the Outer Rim // Icon of Tyranny|IMPERIAL, OFFICIAL, VEHICLE, CAPITAL SHIP
+HMW-005|HMW|Leader|Jar Jar Binks|Bombad General|GUNGAN
+HMW-006|HMW|Leader|Omega|Close Your Eyes and Focus|CLONE
+HMW-007|HMW|Leader|Darth Vader|Might of the Empire|FORCE, IMPERIAL, SITH
+HMW-008|HMW|Leader|General Grievous|Separatist Warlord|SEPARATIST, OFFICIAL
+HMW-009|HMW|Leader|Chewbacca|Relentless Rebel|REBEL, WOOKIEE
+HMW-010|HMW|Leader|Tarfful|Fighting From the Shadowlands|REBEL, WOOKIEE
+HMW-011|HMW|Leader|Darth Sidious|There is no Mercy|FORCE, SITH
+HMW-012|HMW|Leader|Poggle the Lesser|Let the Executions Begin|SEPARATIST, OFFICIAL
+HMW-013|HMW|Leader|Cham Syndulla|Hammer of Ryloth|TWI'LEK
+HMW-014|HMW|Leader|Wicket|Few Greater Battles to Fight|EWOK
+HMW-015|HMW|Leader|Bossk|Cruel Hunter|UNDERWORLD, BOUNTY HUNTER
+HMW-016|HMW|Leader|Maul|Old Master|FORCE, FRINGE
+HMW-017|HMW|Leader|Osha|Haunted by Her Past|FORCE
+HMW-018|HMW|Leader|The Warrior|Deft Duelist|TUSKEN
+HMW-019|HMW|Base|Dune Sea|Tatooine|TATOOINE
+HMW-020|HMW|Base|Great Grass Plains|Naboo|NABOO
+HMW-021|HMW|Base|Kachirho|Kashyyyk|KASHYYYK
+HMW-022|HMW|Base|Shield Generator Complex|Endor|ENDOR
+HMW-023|HMW|Base|Bright Tree Village|Endor|ENDOR
+HMW-024|HMW|Base|Origin Tree|Kashyyyk|KASHYYYK
+HMW-025|HMW|Base|Theed Palace|Naboo|NABOO
+HMW-026|HMW|Base|Tusken Camp|Tatooine|TATOOINE
+HMW-027|HMW|Base|Bioweapons Lab|Naboo|NABOO
+HMW-028|HMW|Base|Jundland Wastes|Tatooine|TATOOINE
+HMW-029|HMW|Base|Dendroid Wilds|Endor|ENDOR
+HMW-030|HMW|Base|Shadowlands|Kashyyyk|KASHYYYK
+HMW-031|HMW|Base|Kyyyalstaad Swamp|Kashyyyk|KASHYYYK
+HMW-032|HMW|Base|Mos Eisley|Tatooine|TATOOINE
+HMW-033|HMW|Base|Otoh Gunga|Naboo|NABOO
+HMW-034|HMW|Base|Research Station 9|Endor|ENDOR
+HMW-035|HMW|Unit|Hunter|Everyone Get to Cover!|CLONE
+HMW-036|HMW|Unit|Kelnacca|Solitary Master|FORCE, JEDI, WOOKIEE
+HMW-037|HMW|Upgrade|Bacta Tank||FORTIFICATION
+HMW-038|HMW|Upgrade|Bestial Bond||INNATE
+HMW-039|HMW|Unit|Mother Talzin|Pledged to the Sisterhood|FORCE, NIGHT
+HMW-040|HMW|Unit|Talzin's Shuttle|Mysterious Arrival|NIGHT, VEHICLE, TRANSPORT
+HMW-041|HMW|Unit|Keeper of Skara Nal|Awoken|DROID, VEHICLE, WALKER
+HMW-042|HMW|Unit|Dooku|Corruption Must Be Eradicated|FORCE, JEDI, REPUBLIC
+HMW-043|HMW|Unit|Darth Vader|Any Methods Necessary|FORCE, IMPERIAL, SITH
+HMW-044|HMW|Unit|Ima-Gun Di|Holding out for Resupply|FORCE, JEDI, REPUBLIC
+HMW-045|HMW|Unit|Logray|Bright Tree Shaman|EWOK
+HMW-046|HMW|Unit|Krrsantan|Santo|UNDERWORLD, WOOKIEE
+HMW-047|HMW|Unit|Eravana|Hauling Rathtars|UNDERWORLD, VEHICLE, TRANSPORT
+HMW-048|HMW|Unit|Vernestra Rwoh|We Should Handle This Ourselves|FORCE, JEDI
+HMW-049|HMW|Unit|Greater Sarlacc||CREATURE
+HMW-050|HMW|Event|Low Altitude Combat||TACTIC
+HMW-051|HMW|Unit|Third Sister|Cycle of Vengeance|FORCE, IMPERIAL, INQUISITOR
+HMW-052|HMW|Unit|A'Koba|Restless Raider|TUSKEN
+HMW-053|HMW|Unit|Fett's Firespray|Settling the Score|UNDERWORLD, VEHICLE, TRANSPORT
+HMW-054|HMW|Event|Seismic Detonation||TACTIC
+HMW-055|HMW|Unit|Mae|Kill the Dream|FORCE, SITH
+HMW-056|HMW|Unit|Yoda|Trickster in Exile|FORCE, FRINGE, JEDI
+HMW-057|HMW|Unit|Boss Lyonie|Hypnotized|GUNGAN, OFFICIAL
+HMW-058|HMW|Event|Mysterious Disappearance||TRICK
+HMW-059|HMW|Unit|Clone X Assassin||IMPERIAL, CLONE, TROOPER
+HMW-060|HMW|Unit|Vice Admiral Rampart|A New Era of Safety|IMPERIAL, OFFICIAL
+HMW-061|HMW|Unit|Director Krennic|The Work has Stalled|IMPERIAL, OFFICIAL
+HMW-062|HMW|Unit|Nuvo Vindi|Blue Shadow Perfected|SEPARATIST
+HMW-063|HMW|Unit|Rho Medical Shuttle||IMPERIAL, VEHICLE, TRANSPORT
+HMW-064|HMW|Unit|Scorch|Imperial Commando|IMPERIAL, CLONE, TROOPER
+HMW-065|HMW|Unit|Clone of the Zillo Beast|Emperor's Experiment|CLONE, CREATURE
+HMW-066|HMW|Unit|Carrion Spike|Harbinger of Tyranny|IMPERIAL, VEHICLE, CAPITAL SHIP
+HMW-067|HMW|Unit|The Great Progenitor|First of the Drengir|CREATURE
+HMW-068|HMW|Unit|Imperial Commandos||IMPERIAL, CLONE, TROOPER
+HMW-069|HMW|Unit|Imperial Venator||IMPERIAL, VEHICLE, CAPITAL SHIP
+HMW-070|HMW|Upgrade|Dark Sanctum||FORTIFICATION
+HMW-071|HMW|Event|Ravage||DISASTER, TACTIC
+HMW-072|HMW|Unit|Grand Army Marine||GUNGAN, TROOPER
+HMW-073|HMW|Unit|Peppi Bow|Shaak Herder|GUNGAN
+HMW-074|HMW|Unit|Yord Fandar|Devoutly Disciplined|FORCE, JEDI
+HMW-075|HMW|Unit|Wookiee Protector||WOOKIEE
+HMW-076|HMW|Unit|Yanna|Sanctuary Elder|WOOKIEE
+HMW-077|HMW|Unit|Boss Nass|Otoh Gunga Boss|GUNGAN, OFFICIAL
+HMW-078|HMW|Unit|Qui-Gon Jinn|We'll Handle This|FORCE, JEDI, REPUBLIC
+HMW-079|HMW|Unit|Radiant VII|Negotiating for Naboo|REPUBLIC, VEHICLE, TRANSPORT
+HMW-080|HMW|Unit|Fambaa Shield Team||CREATURE, GUNGAN
+HMW-081|HMW|Upgrade|Alliance Shield Generator||FORTIFICATION
+HMW-082|HMW|Unit|Nala Se|Silent Survivor|KAMINOAN
+HMW-083|HMW|Unit|Batcher|Loyal Hound|CREATURE
+HMW-084|HMW|Unit|Gunga City Guard||GUNGAN
+HMW-085|HMW|Unit|Remote Scout||IMPERIAL, TROOPER
+HMW-086|HMW|Unit|N-1 Patroller||NABOO, VEHICLE, FIGHTER
+HMW-087|HMW|Unit|Venomous Wyyyshokk||CREATURE
+HMW-088|HMW|Unit|Numa|Still Fighting|REBEL, TWI'LEK
+HMW-089|HMW|Unit|Territorial Mudhorn||CREATURE
+HMW-090|HMW|Unit|Opee Sea Killer||CREATURE
+HMW-091|HMW|Unit|Pelta Relief Frigate||REPUBLIC, VEHICLE, TRANSPORT
+HMW-092|HMW|Unit|Starlit Purrgil||CREATURE
+HMW-093|HMW|Unit|Coastal Catamarans||VEHICLE, TRANSPORT
+HMW-094|HMW|Unit|Sando Aqua Monster||CREATURE
+HMW-095|HMW|Upgrade|Carbonite Chamber||FORTIFICATION
+HMW-096|HMW|Upgrade|Devotion||INNATE
+HMW-097|HMW|Upgrade|Dire Prowess||LEARNED
+HMW-098|HMW|Event|Resonate||INNATE
+HMW-099|HMW|Event|Always a Bigger Fish||INNATE
+HMW-100|HMW|Event|Torrent||DISASTER
+HMW-101|HMW|Event|Trust Yourself||INNATE
+HMW-102|HMW|Event|Dragon's Might||INNATE
+HMW-103|HMW|Unit|Disposable B1||SEPARATIST, DROID, TROOPER
+HMW-104|HMW|Unit|Garnac|Let the Hunt Begin!|UNDERWORLD
+HMW-105|HMW|Unit|Nute Gunray|Perfectly Legal|SEPARATIST, OFFICIAL
+HMW-106|HMW|Unit|Secessionist Convert||SEPARATIST, OFFICIAL
+HMW-107|HMW|Unit|Stormtrooper Patrol||IMPERIAL, TROOPER
+HMW-108|HMW|Unit|The First Legion|Vader's Fist|IMPERIAL, TROOPER
+HMW-109|HMW|Unit|Tireless Magnaguard||SEPARATIST, DROID
+HMW-110|HMW|Unit|Emperor Palpatine|Consolidating Power|FORCE, IMPERIAL, SITH, OFFICIAL
+HMW-111|HMW|Unit|Invasion Lander||SEPARATIST, VEHICLE, TRANSPORT
+HMW-112|HMW|Upgrade|Military Academy||FORTIFICATION
+HMW-113|HMW|Upgrade|Sinister War Memorial||FORTIFICATION
+HMW-114|HMW|Event|Breach||TACTIC
+HMW-115|HMW|Unit|Leia Organa|These are My Friends|REBEL, OFFICIAL
+HMW-116|HMW|Unit|Ewok Brigade||EWOK
+HMW-117|HMW|Unit|Chewbacca|Resourceful Wookiee|WOOKIEE
+HMW-118|HMW|Unit|Ryyk Blademaster||WOOKIEE
+HMW-119|HMW|Unit|Saw Gerrera|Shadowlands Insurgent|REBEL
+HMW-120|HMW|Unit|Auzituck Avenger||VEHICLE, FIGHTER
+HMW-121|HMW|Unit|Hijacked AT-ST||REBEL, VEHICLE, WALKER
+HMW-122|HMW|Unit|Boga|Loyal Varactyl|CREATURE
+HMW-123|HMW|Unit|King Grakchawwaa|King of Kashyyyk|WOOKIEE, OFFICIAL
+HMW-124|HMW|Unit|Luminara Unduli|Besieged General|FORCE, JEDI, REPUBLIC
+HMW-125|HMW|Unit|The Marauder|A New Home|VEHICLE, TRANSPORT
+HMW-126|HMW|Upgrade|Verdant Fortress||FORTIFICATION
+HMW-127|HMW|Upgrade|Chewbacca's Bowcaster|Handcrafted Tradition|ITEM, WEAPON
+HMW-128|HMW|Unit|Mace Windu|Austere Centrist|FORCE, JEDI
+HMW-129|HMW|Unit|Child of Dathomir||NIGHT
+HMW-130|HMW|Unit|Emerie Karr|For Your Own Good|IMPERIAL, CLONE
+HMW-131|HMW|Unit|Soaring Can-Cell||CREATURE
+HMW-132|HMW|Unit|Tibidee Mate||CREATURE
+HMW-133|HMW|Unit|Wroshyr Rebel||REBEL, WOOKIEE
+HMW-134|HMW|Unit|Zam Wesell|Not What She Seems|UNDERWORLD, BOUNTY HUNTER
+HMW-135|HMW|Unit|Arena Reek|Fixture of Ceremony|CREATURE
+HMW-136|HMW|Unit|Lifetree Caravan||EWOK
+HMW-137|HMW|Unit|V-19 Skirmisher||REPUBLIC, VEHICLE, FIGHTER

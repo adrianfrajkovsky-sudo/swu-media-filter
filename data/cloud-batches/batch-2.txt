@@ -1,0 +1,750 @@
+TWI-231|TWI|Unit|Dwarf Spider Droid||SEPARATIST, DROID
+TWI-232|TWI|Unit|Patrolling AAT||SEPARATIST, VEHICLE, TANK
+TWI-233|TWI|Unit|Hailfire Tank||SEPARATIST, DROID, VEHICLE, TANK
+TWI-234|TWI|Unit|The Invisible Hand|Imposing Flagship|SEPARATIST, VEHICLE, CAPITAL SHIP
+TWI-235|TWI|Unit|Battle Droid Legion||SEPARATIST, DROID, TROOPER
+TWI-236|TWI|Upgrade|Grievous's Wheel Bike||VEHICLE
+TWI-237|TWI|Event|Droid Deployment||SUPPLY
+TWI-238|TWI|Event|Merciless Contest||TACTIC
+TWI-239|TWI|Event|Execute Order 66||PLAN
+TWI-240|TWI|Unit|332nd Stalwart||REPUBLIC, CLONE, TROOPER
+TWI-241|TWI|Unit|Phase I Clone Trooper||REPUBLIC, CLONE, TROOPER
+TWI-242|TWI|Unit|Phase II Clone Trooper||REPUBLIC, CLONE, TROOPER
+TWI-243|TWI|Unit|Republic Commando||REPUBLIC, CLONE, TROOPER
+TWI-244|TWI|Unit|Eta-2 Light Interceptor||REPUBLIC, VEHICLE, FIGHTER
+TWI-245|TWI|Unit|Armored Saber Tank||REPUBLIC, VEHICLE, TANK
+TWI-246|TWI|Unit|Tranquility|Inspiring Flagship|REPUBLIC, VEHICLE, CAPITAL SHIP
+TWI-247|TWI|Unit|AT-TE Vanguard||REPUBLIC, VEHICLE, WALKER
+TWI-248|TWI|Upgrade|Ahsoka's Padawan Lightsaber||ITEM, WEAPON, LIGHTSABER
+TWI-249|TWI|Event|Heroes on Both Sides||REPUBLIC, SEPARATIST
+TWI-250|TWI|Event|Sword and Shield Maneuver||JEDI, REPUBLIC, TACTIC
+TWI-251|TWI|Event|Drop In||SUPPLY
+TWI-252|TWI|Unit|Aggrieved Parliamentarian||SEPARATIST, OFFICIAL
+TWI-253|TWI|Unit|Headhunter Squadron||REPUBLIC, VEHICLE, FIGHTER
+TWI-254|TWI|Unit|Volunteer Soldier||TROOPER
+TWI-255|TWI|Unit|Brain Invaders||FRINGE
+TWI-256|TWI|Upgrade|Hold-Out Blaster||ITEM, WEAPON
+TWI-257|TWI|Event|Private Manufacturing||SUPPLY
+JTL-001|JTL|Leader|Asajj Ventress|I Work Alone|FORCE, NIGHT, BOUNTY HUNTER, PILOT
+JTL-T01|JTL|Token Unit|TIE Fighter||VEHICLE, FIGHTER
+JTL-002|JTL|Leader|Grand Admiral Thrawn|...How Unfortunate|IMPERIAL, OFFICIAL
+JTL-T02|JTL|Token Unit|X-Wing||VEHICLE, FIGHTER
+JTL-T03|JTL|Token Upgrade|Experience||LEARNED
+JTL-003|JTL|Leader|Lando Calrissian|Buying Time|REBEL, OFFICIAL, PILOT
+JTL-004|JTL|Leader|Rose Tico|Saving What We Love|RESISTANCE
+JTL-T04|JTL|Token Upgrade|Shield||ARMOR
+JTL-005|JTL|Leader|Admiral Piett|Commanding the Armada|IMPERIAL, OFFICIAL
+JTL-006|JTL|Leader|Darth Vader|Victor Squadron Leader|FORCE, IMPERIAL, SITH, PILOT
+JTL-007|JTL|Leader|Admiral Holdo|We're Not Alone|RESISTANCE, OFFICIAL
+JTL-008|JTL|Leader|Wedge Antilles|Leader of Red Squadron|REBEL, PILOT
+JTL-009|JTL|Leader|Boba Fett|Any Methods Necessary|UNDERWORLD, BOUNTY HUNTER, PILOT
+JTL-010|JTL|Leader|Captain Phasma|Chrome Dome|FIRST ORDER, TROOPER
+JTL-011|JTL|Leader|Major Vonreg|Red Baron|FIRST ORDER, PILOT
+JTL-012|JTL|Leader|Luke Skywalker|Hero of Yavin|FORCE, REBEL, PILOT
+JTL-013|JTL|Leader|Poe Dameron|I Can Fly Anything|RESISTANCE, PILOT
+JTL-014|JTL|Leader|Admiral Trench|chk-chk-chk-chk|SEPARATIST, OFFICIAL
+JTL-015|JTL|Leader|Rio Durant|Wisecracking Wheelman|UNDERWORLD, PILOT
+JTL-016|JTL|Leader|Admiral Ackbar|It's A Trap!|REBEL, OFFICIAL
+JTL-017|JTL|Leader|Han Solo|Never Tell Me the Odds|REBEL, PILOT
+JTL-018|JTL|Leader|Kazuda Xiono|Best Pilot in the Galaxy|RESISTANCE, PILOT
+JTL-019|JTL|Base|City in the Clouds|Cloud City|
+JTL-020|JTL|Base|Shield Generator Complex|Endor|
+JTL-021|JTL|Base|Colossus|Castilon|
+JTL-022|JTL|Base|Resistance Headquarters|D'Qar|
+JTL-023|JTL|Base|Theed Palace|Naboo|
+JTL-024|JTL|Base|Data Vault|Scarif|
+JTL-025|JTL|Base|Thermal Oscillator|Starkiller Base|
+JTL-026|JTL|Base|Massassi Temple|Yavin 4|
+JTL-027|JTL|Base|Nadiri Dockyards|Nadiri|
+JTL-028|JTL|Base|Nabat Village|Ryloth|
+JTL-029|JTL|Base|Chopper Base|Atollon|
+JTL-030|JTL|Base|Mos Eisley|Tatooine|
+JTL-031|JTL|Base|Lake Country|Naboo|
+JTL-032|JTL|Unit|Director Krennic|On the Verge Of Greatness|IMPERIAL, OFFICIAL
+JTL-033|JTL|Unit|Onyx Squadron Brute||IMPERIAL, VEHICLE, FIGHTER
+JTL-034|JTL|Unit|Interceptor Ace||IMPERIAL, PILOT
+JTL-035|JTL|Unit|Tam Ryvora||FIRST ORDER, PILOT
+JTL-036|JTL|Unit|Iden Versio|Adapt or Die|IMPERIAL, PILOT
+JTL-037|JTL|Unit|Banshee|Crippling Command|SEPARATIST, VEHICLE, FIGHTER
+JTL-038|JTL|Unit|Corvus|Inferno Squadron Raider|IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-039|JTL|Unit|Chimaera|Reinforcing the Center|IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-040|JTL|Unit|Fleet Interdictor||IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-041|JTL|Unit|Annihilator|Tagge's Flagship|IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-042|JTL|Event|Power from Pain||TACTIC
+JTL-043|JTL|Event|No Glory, Only Results||TACTIC
+JTL-044|JTL|Unit|Echo Base Engineer||REBEL
+JTL-045|JTL|Unit|Hera Syndulla|We've Lost Enough|REBEL, TWI'LEK, SPECTRE, PILOT
+JTL-046|JTL|Unit|Paige Tico|Dropping the Hammer|RESISTANCE, PILOT
+JTL-047|JTL|Unit|Admiral Yularen|Fleet Coordinator|REPUBLIC, OFFICIAL
+JTL-048|JTL|Unit|Cassian Andor|Threading the Eye|REBEL, PILOT
+JTL-049|JTL|Unit|L3-37|Get Out of My Seat|UNDERWORLD, DROID, PILOT
+JTL-050|JTL|Unit|Phantom II|Modified to Dock|REBEL, VEHICLE, TRANSPORT, SPECTRE
+JTL-051|JTL|Unit|Red Squadron X-Wing||REBEL, VEHICLE, FIGHTER
+JTL-052|JTL|Unit|D'Qar Cargo Frigate||RESISTANCE, VEHICLE, CAPITAL SHIP
+JTL-053|JTL|Unit|The Ghost|Heart of the Family|REBEL, VEHICLE, TRANSPORT, SPECTRE
+JTL-054|JTL|Unit|Gold Leader|Fastest Ship in the Fleet|REBEL, VEHICLE, TRANSPORT
+JTL-055|JTL|Event|You're All Clear, Kid||GAMBIT
+JTL-056|JTL|Unit|Hondo Ohnaka|Superfluous Swindler|UNDERWORLD
+JTL-057|JTL|Unit|Astromech Pilot||DROID, PILOT
+JTL-058|JTL|Unit|Academy Graduate||IMPERIAL, PILOT
+JTL-059|JTL|Unit|Corporate Defense Shuttle||SEPARATIST, VEHICLE, TRANSPORT
+JTL-060|JTL|Unit|Desperate Commando||RESISTANCE, TROOPER
+JTL-061|JTL|Unit|Royal Security Fighter||NABOO, VEHICLE, FIGHTER
+JTL-062|JTL|Unit|Silver Angel|Trace's Hope|FRINGE, VEHICLE, TRANSPORT
+JTL-063|JTL|Unit|Landing Shuttle||IMPERIAL, VEHICLE, TRANSPORT
+JTL-064|JTL|Unit|Omicron Strike Craft||REPUBLIC, VEHICLE, TRANSPORT
+JTL-065|JTL|Unit|Outer Rim Outlaws||UNDERWORLD, BOUNTY HUNTER
+JTL-066|JTL|Unit|Trace Martez|Trusting Sister|FRINGE, PILOT
+JTL-067|JTL|Unit|Cloaked StarViper||UNDERWORLD, VEHICLE, FIGHTER
+JTL-068|JTL|Unit|Perimeter AT-RT||REPUBLIC, VEHICLE, WALKER
+JTL-069|JTL|Unit|Munificent Frigate||SEPARATIST, VEHICLE, CAPITAL SHIP
+JTL-070|JTL|Unit|U-Wing Lander||REBEL, VEHICLE, TRANSPORT
+JTL-071|JTL|Unit|CR90 Relief Runner||REBEL, VEHICLE, CAPITAL SHIP
+JTL-072|JTL|Unit|Wing Guard Security Team||FRINGE, TROOPER
+JTL-073|JTL|Upgrade|Grim Valor||INNATE
+JTL-074|JTL|Event|Close the Shield Gate||TACTIC
+JTL-075|JTL|Event|Repair||SUPPLY
+JTL-076|JTL|Event|Covering the Wing||TACTIC
+JTL-077|JTL|Event|In the Heat of Battle||DISASTER
+JTL-078|JTL|Event|Direct Hit||TACTIC
+JTL-079|JTL|Event|Out the Airlock||TACTIC
+JTL-080|JTL|Event|Nebula Ignition||DISASTER
+JTL-081|JTL|Unit|First Order TIE Fighter||FIRST ORDER, VEHICLE, FIGHTER
+JTL-082|JTL|Unit|Kijimi Patrollers||FIRST ORDER, VEHICLE, FIGHTER
+JTL-083|JTL|Unit|Pantoran Starship Thief||UNDERWORLD, PILOT
+JTL-084|JTL|Unit|Wingman Victor Two|Mauler Mithel|IMPERIAL, PILOT
+JTL-085|JTL|Unit|Victor Leader|Leading From the Front|IMPERIAL, VEHICLE, FIGHTER
+JTL-086|JTL|Unit|Wingman Victor Three|Backstabber|IMPERIAL, PILOT
+JTL-087|JTL|Unit|TIE Ambush Squadron||IMPERIAL, VEHICLE, FIGHTER
+JTL-088|JTL|Unit|Captain Phasma|On My Command|FIRST ORDER, TROOPER
+JTL-089|JTL|Unit|The Invisible Hand|Crawling With Vultures|SEPARATIST, VEHICLE, CAPITAL SHIP
+JTL-090|JTL|Unit|Executor|Might of the Empire|IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-091|JTL|Event|Apology Accepted||TACTIC
+JTL-092|JTL|Event|Scramble Fighters||SUPPLY
+JTL-093|JTL|Unit|Nien Nunb|Loyal Co-Pilot|REBEL, PILOT
+JTL-094|JTL|Unit|Luke Skywalker|You Still With Me?|FORCE, REBEL, PILOT
+JTL-095|JTL|Unit|Phoenix Squadron A-Wing||REBEL, VEHICLE, FIGHTER
+JTL-096|JTL|Unit|Blue Leader|Scarif Air Support|REBEL, VEHICLE, FIGHTER
+JTL-097|JTL|Unit|Leia Organa|Pilots, To Your Stations|REBEL, OFFICIAL
+JTL-098|JTL|Unit|Snap Wexley|Resistance Recon Flier|RESISTANCE, PILOT
+JTL-099|JTL|Unit|Veteran Fleet Officer||RESISTANCE
+JTL-100|JTL|Unit|Poe Dameron|One Hell of a a Pilot|RESISTANCE, PILOT
+JTL-101|JTL|Unit|Red Leader|Form Up|REBEL, VEHICLE, FIGHTER
+JTL-102|JTL|Unit|Resistance Blue Squadron||RESISTANCE, VEHICLE, FIGHTER
+JTL-103|JTL|Unit|Chewbacca|Faithful First Mate|REBEL, WOOKIEE, PILOT
+JTL-104|JTL|Unit|Raddus|Holdo's Final Command|RESISTANCE, VEHICLE, CAPITAL SHIP
+JTL-105|JTL|Unit|The Starhawk|Prototype Battleship|NEW REPUBLIC, VEHICLE, CAPITAL SHIP
+JTL-106|JTL|Event|Unity of Purpose||PLAN
+JTL-107|JTL|Unit|Bunker Defender||IMPERIAL, TROOPER
+JTL-108|JTL|Unit|Clone Pilot||REPUBLIC, CLONE, PILOT
+JTL-109|JTL|Unit|Jarek Yeager|Coordinating With The Resistance|RESISTANCE, PILOT
+JTL-110|JTL|Unit|Scouting Headhunter||FRINGE, VEHICLE, FIGHTER
+JTL-111|JTL|Unit|Seasoned Fleet Admiral||REBEL, TWI'LEK, OFFICIAL
+JTL-112|JTL|Unit|Eager Escort Fighter||NEW REPUBLIC, VEHICLE, FIGHTER
+JTL-113|JTL|Unit|Homestead Militia||FRINGE, TROOPER
+JTL-114|JTL|Unit|Adept ARC-170||REPUBLIC, VEHICLE, FIGHTER
+JTL-115|JTL|Unit|Clone Combat Squadron||REPUBLIC, VEHICLE, FIGHTER
+JTL-116|JTL|Unit|Dornean Gunship||REBEL, VEHICLE, CAPITAL SHIP
+JTL-117|JTL|Unit|General Draven|Doing What Must Be Done|REBEL, OFFICIAL
+JTL-118|JTL|Unit|MC30 Assault Frigate||REBEL, VEHICLE, CAPITAL SHIP
+JTL-119|JTL|Unit|Resupply Carrier||IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-120|JTL|Upgrade|Dorsal Turret||MODIFICATION, WEAPON
+JTL-121|JTL|Event|Salvage||SUPPLY
+JTL-122|JTL|Event|All Wings Report In||PLAN
+JTL-123|JTL|Event|Dogfight||TACTIC
+JTL-124|JTL|Event|Tandem Assault||TACTIC
+JTL-125|JTL|Event|Air Superiority||TACTIC
+JTL-126|JTL|Event|Eject||GAMBIT
+JTL-127|JTL|Event|Lightspeed Assault||GAMBIT
+JTL-128|JTL|Event|Prepare For Takeoff||PLAN
+JTL-129|JTL|Event|Focus Fire||TACTIC
+JTL-130|JTL|Event|Timely Reinforcements||TACTIC
+JTL-131|JTL|Event|Turbolaser Salvo||TACTIC
+JTL-132|JTL|Unit|First Order Stormtrooper||FIRST ORDER, TROOPER
+JTL-133|JTL|Unit|Allegiant General Pryde|Ruthless and Loyal|FIRST ORDER, OFFICIAL
+JTL-134|JTL|Unit|General Hux|No Terms, No Surrender|FIRST ORDER, OFFICIAL
+JTL-135|JTL|Unit|Special Forces TIE Fighter||FIRST ORDER, VEHICLE, FIGHTER
+JTL-136|JTL|Unit|Prototype TIE Advanced||IMPERIAL, VEHICLE, FIGHTER
+JTL-137|JTL|Unit|Vonreg's TIE Interceptor|Ace of the First Order|FIRST ORDER, VEHICLE, FIGHTER
+JTL-138|JTL|Unit|Decimator of Dissidents||IMPERIAL, VEHICLE, TRANSPORT
+JTL-139|JTL|Unit|Dengar|Crude and Slovenly|UNDERWORLD, BOUNTY HUNTER, PILOT
+JTL-140|JTL|Unit|IG-2000|Assassin's Aggressor|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-141|JTL|Unit|IG-88|Murderous Phlutdroid|UNDERWORLD, DROID, BOUNTY HUNTER, PILOT
+JTL-142|JTL|Unit|Darth Vader|Scourge of Squadrons|FORCE, IMPERIAL, SITH, PILOT
+JTL-143|JTL|Unit|Devastator|Hunting the Rebellion|IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-144|JTL|Event|No Disintegrations||PLAN
+JTL-145|JTL|Unit|BB-8|Happy Beeps|RESISTANCE, DROID, PILOT
+JTL-146|JTL|Unit|Massassi Tactical Officer||REBEL
+JTL-147|JTL|Unit|Black One|Straight At Them|RESISTANCE, VEHICLE, FIGHTER
+JTL-148|JTL|Unit|Frisk|Vanguard Loudmouth|NEW REPUBLIC, PILOT
+JTL-149|JTL|Unit|Red Squadron Y-Wing||REBEL, VEHICLE, FIGHTER
+JTL-150|JTL|Unit|Biggs Darklighter|They'll Never Stop Us|REBEL, PILOT
+JTL-151|JTL|Unit|Red Five|Running the Trench|REBEL, VEHICLE, FIGHTER
+JTL-152|JTL|Unit|Tactical Heavy Bomber||RESISTANCE, VEHICLE, TRANSPORT
+JTL-153|JTL|Unit|Rebellious Hammerhead||REBEL, VEHICLE, CAPITAL SHIP
+JTL-154|JTL|Unit|Profundity|We Fight!|REBEL, VEHICLE, CAPITAL SHIP
+JTL-155|JTL|Event|They Hate That Ship||INNATE
+JTL-156|JTL|Event|Trench Run||GAMBIT
+JTL-157|JTL|Unit|Relentless Firespray||UNDERWORLD, VEHICLE, TRANSPORT
+JTL-158|JTL|Unit|Crackshot V-Wing||REPUBLIC, VEHICLE, FIGHTER
+JTL-159|JTL|Unit|Determined Recruit||RESISTANCE, PILOT
+JTL-160|JTL|Unit|Supporting Eta-2||REPUBLIC, VEHICLE, FIGHTER
+JTL-161|JTL|Unit|Captain Tarkin|Full Forward Assault|REPUBLIC, OFFICIAL
+JTL-162|JTL|Unit|Droid Missile Platform||SEPARATIST, DROID, VEHICLE, TRANSPORT
+JTL-163|JTL|Unit|AT-DP Occupier||IMPERIAL, VEHICLE, WALKER
+JTL-164|JTL|Unit|Cham Syndulla|Rallying Ryloth|REBEL, TWI'LEK
+JTL-165|JTL|Unit|Hunting Aggressor||UNDERWORLD, VEHICLE, TRANSPORT
+JTL-166|JTL|Unit|Orbiting K-Wing||VEHICLE, FIGHTER
+JTL-167|JTL|Unit|Occupier Siege Tank||IMPERIAL, VEHICLE, TANK
+JTL-168|JTL|Unit|Insurgent Saboteurs||REBEL, TROOPER
+JTL-169|JTL|Unit|Shadow Caster|Just Business|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-170|JTL|Unit|War Juggernaut||REPUBLIC, VEHICLE, TANK
+JTL-171|JTL|Upgrade|Targeting Computer||ITEM, MODIFICATION
+JTL-172|JTL|Upgrade|Twin Laser Turret||MODIFICATION, WEAPON
+JTL-173|JTL|Event|Fight Fire With Fire||GAMBIT
+JTL-174|JTL|Event|Hotshot Maneuver||TACTIC
+JTL-175|JTL|Event|System Shock||TACTIC
+JTL-176|JTL|Event|Shoot Down||TACTIC
+JTL-177|JTL|Event|Stay on Target||TACTIC
+JTL-178|JTL|Event|Face Off||TACTIC
+JTL-179|JTL|Event|Koiogran Turn||TACTIC
+JTL-180|JTL|Event|Piercing Shot||TACTIC
+JTL-181|JTL|Event|Planetary Bombardment||TACTIC
+JTL-182|JTL|Unit|Rampart|Enjoy the Exit|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-183|JTL|Unit|Zygerrian Starhopper||UNDERWORLD, VEHICLE, FIGHTER
+JTL-184|JTL|Unit|Contracted Jumpmaster||UNDERWORLD, VEHICLE, TRANSPORT
+JTL-185|JTL|Unit|Hound's Tooth|Reliable and Deadly|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-186|JTL|Unit|Mist Hunter|The Findsman's Pursuit|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-187|JTL|Unit|Bossk|Hunt By Instinct|UNDERWORLD, BOUNTY HUNTER, PILOT
+JTL-188|JTL|Unit|Moff Gideon|I Know Everything|IMPERIAL, OFFICIAL
+JTL-189|JTL|Unit|Boba Fett|Feared Bounty Hunter|UNDERWORLD, BOUNTY HUNTER, PILOT
+JTL-190|JTL|Unit|Techno Union Transport||SEPARATIST, VEHICLE, TRANSPORT
+JTL-191|JTL|Unit|Invincible|Naval Adversary|SEPARATIST, VEHICLE, CAPITAL SHIP
+JTL-192|JTL|Upgrade|In Debt to Crimson Dawn||CONDITION
+JTL-193|JTL|Event|I Have You Now||TACTIC
+JTL-194|JTL|Event|Heartless Tactics||TACTIC
+JTL-195|JTL|Event|Cat and Mouse||TACTIC
+JTL-196|JTL|Unit|Dagger Squadron Pilot||REBEL, PILOT
+JTL-197|JTL|Unit|Anakin Skywalker|I'll Try Spinning|FORCE, FRINGE, PILOT
+JTL-198|JTL|Unit|Fireball|An Explosion With Wings|RESISTANCE, VEHICLE, FIGHTER
+JTL-199|JTL|Unit|Blade Squadron B-Wing||REBEL, VEHICLE, FIGHTER
+JTL-200|JTL|Unit|Shuttle Tydirium|Fly Casual|REBEL, VEHICLE, TRANSPORT
+JTL-201|JTL|Unit|Ahsoka Tano|Chasing Whispers|FRINGE, FORCE
+JTL-202|JTL|Unit|Black Squadron Scout Wing||RESISTANCE, VEHICLE, FIGHTER
+JTL-203|JTL|Unit|Han Solo|Has His Moments|REBEL, PILOT
+JTL-204|JTL|Unit|Home One|On My Mark|REBEL, VEHICLE, CAPITAL SHIP
+JTL-205|JTL|Event|Commence Patrol||TACTIC
+JTL-206|JTL|Event|Fly Casual||TRICK
+JTL-207|JTL|Event|Jam Communications||TRICK
+JTL-208|JTL|Event|Never Tell Me the Odds||GAMBIT
+JTL-209|JTL|Event|It's a Trap||GAMBIT
+JTL-210|JTL|Unit|The Mandalorian|Weathered Pilot|MANDALORIAN, BOUNTY HUNTER, PILOT
+JTL-211|JTL|Unit|Independent Smuggler||UNDERWORLD, PILOT
+JTL-212|JTL|Unit|Republic Y-Wing||REPUBLIC, VEHICLE, FIGHTER
+JTL-213|JTL|Unit|Sidon Ithano|The Crimson Corsair|UNDERWORLD, PILOT
+JTL-214|JTL|Unit|X-34 Landspeeder||FRINGE, VEHICLE, SPEEDER
+JTL-215|JTL|Unit|BoShek|Charismatic Smuggler|FRINGE, PILOT
+JTL-216|JTL|Unit|Contracted Hunter||UNDERWORLD, BOUNTY HUNTER
+JTL-217|JTL|Unit|Death Space Skirmisher||UNDERWORLD, VEHICLE, FIGHTER
+JTL-218|JTL|Unit|Guerilla Soldier||FRINGE, TWI'LEK, TROOPER
+JTL-219|JTL|Unit|Rafa Martez|Shrewd Sister|UNDERWORLD
+JTL-220|JTL|Unit|Skyway Cloud Car||FRINGE, VEHICLE, FIGHTER
+JTL-221|JTL|Unit|Stolen AT-Hauler||UNDERWORLD, VEHICLE, TRANSPORT
+JTL-222|JTL|Unit|Kimoglia Heavy Fighter||UNDERWORLD, VEHICLE, FIGHTER
+JTL-223|JTL|Unit|Razor Crest|Ride For Hire|MANDALORIAN, VEHICLE, TRANSPORT
+JTL-224|JTL|Unit|Shadowed Hover Tank||FRINGE, VEHICLE, TANK
+JTL-225|JTL|Unit|Corporate Light Cruiser||FRINGE, VEHICLE, CAPITAL SHIP
+JTL-226|JTL|Unit|Radiant VII|Ambassadors' Arrival|REPUBLIC, VEHICLE, CAPITAL SHIP
+JTL-227|JTL|Upgrade|Superheavy Ion Cannon||MODIFICATION, WEAPON
+JTL-228|JTL|Event|Barrel Roll||TACTIC
+JTL-229|JTL|Event|Diversion||GAMBIT
+JTL-230|JTL|Event|Electromagnetic Pulse||TACTIC
+JTL-231|JTL|Event|Punch It||TACTIC
+JTL-232|JTL|Event|Jump to Lightspeed||GAMBIT
+JTL-233|JTL|Event|Sweep the Area||TACTIC
+JTL-234|JTL|Event|Torpedo Barrage||TACTIC
+JTL-235|JTL|Event|Commandeer||TRICK
+JTL-236|JTL|Unit|indoctrinated Conscript||FIRST ORDER, PILOT
+JTL-237|JTL|Unit|TIE Bomber||IMPERIAL, VEHICLE, FIGHTER
+JTL-238|JTL|Unit|Sith Trooper||FIRST ORDER, SITH, TROOPER
+JTL-239|JTL|Unit|TIE Dagger Vanguard||FIRST ORDER, SITH, VEHICLE, FIGHTER
+JTL-240|JTL|Unit|Fett's Firespray|Feared Silhouette|UNDERWORLD, VEHICLE, TRANSPORT
+JTL-241|JTL|Unit|Rogue-class Starfighter||SEPARATIST, VEHICLE, FIGHTER
+JTL-242|JTL|Unit|Shuttle ST-149|Under Krennic's Authority|IMPERIAL, VEHICLE, TRANSPORT
+JTL-243|JTL|Unit|Quasar TIE Carrier||IMPERIAL, VEHICLE, CAPITAL SHIP
+JTL-244|JTL|Event|There Is No Escape||TACTIC
+JTL-245|JTL|Unit|R2-D2|Artooooooooo!|REBEL, DROID, PILOT
+JTL-246|JTL|Unit|Hopeful Volunteer||REBEL, PILOT
+JTL-247|JTL|Unit|Resistance X-Wing||RESISTANCE, VEHICLE, FIGHTER
+JTL-248|JTL|Unit|Dilapidated Ski Speeder||RESISTANCE, VEHICLE, SPEEDER
+JTL-249|JTL|Unit|Millennium Falcon|Get Out And Push|REBEL, VEHICLE, TRANSPORT
+JTL-250|JTL|Unit|Sabine's Masterpiece|Crazy Colorful|REBEL, VEHICLE, FIGHTER, SPECTRE
+JTL-251|JTL|Unit|Jedi Light Cruiser||JEDI, REPUBLIC, VEHICLE, CAPITAL SHIP
+JTL-252|JTL|Unit|Tantive IV|Fleeing the Empire|REBEL, VEHICLE, CAPITAL SHIP
+JTL-253|JTL|Event|Coordinated Front||PLAN
+JTL-254|JTL|Event|Dedicated Wingmen||SUPPLY
+JTL-255|JTL|Unit|Sullustan Spacer||FRINGE, PILOT
+JTL-256|JTL|Unit|Swarming Vulture Droid||SEPARATIST, DROID, VEHICLE, FIGHTER
+JTL-257|JTL|Unit|Flanking Fang Fighter||MANDALORIAN, VEHICLE, FIGHTER
+JTL-258|JTL|Unit|Corellian Freighter||VEHICLE, TRANSPORT
+JTL-259|JTL|Unit|Retrofitted Airspeeder||VEHICLE, SPEEDER
+JTL-260|JTL|Upgrade|Death Star Plans||ITEM
+JTL-261|JTL|Event|Attack Run||TACTIC
+JTL-262|JTL|Event|Evasive Maneuver||TRICK
+LOF-T01|LOF|Token Upgrade|Experience||LEARNED
+LOF-001|LOF|Leader|Kylo Ren|We're Not Done Yet|FORCE, FIRST ORDER
+LOF-002|LOF|Leader|Mother Talzin|Power Through Magick|FORCE, NIGHT
+LOF-T02|LOF|Token Upgrade|Shield||ARMOR
+LOF-003|LOF|Leader|Ahsoka Tano|Fighting For Peace|FORCE, FRINGE
+LOF-T03|LOF|Force Token|The Force||
+LOF-004|LOF|Leader|Kanan Jarrus|Help Us Survive|FORCE, JEDI, REBEL, SPECTRE
+LOF-005|LOF|Leader|Morgan Elsbeth|Following the Call|FORCE, IMPERIAL, NIGHT
+LOF-006|LOF|Leader|Supreme Leader Snoke|In the Seat of Power|FORCE, FIRST ORDER, OFFICIAL
+LOF-007|LOF|Leader|Avar Kriss|Marshal of Starlight|FORCE, JEDI, REPUBLIC
+LOF-008|LOF|Leader|Obi-Wan Kenobi|Courage Makes Heroes|FORCE, JEDI, REPUBLIC
+LOF-009|LOF|Leader|Darth Maul|Sith Revealed|FORCE, SITH
+LOF-010|LOF|Leader|Third Sister|Seething With Ambition|FORCE, IMPERIAL, INQUISITOR
+LOF-011|LOF|Leader|Kit Fisto|Focused Jedi Master|FORCE, JEDI, REPUBLIC
+LOF-012|LOF|Leader|Rey|Nobody|FORCE, RESISTANCE
+LOF-013|LOF|Leader|Barriss Offee|We Have Become Villains|FORCE, JEDI, REPUBLIC
+LOF-014|LOF|Leader|Grand Inquisitor|Stories Travel Quickly|FORCE, IMPERIAL, INQUISITOR
+LOF-015|LOF|Leader|Cal Kestis|I Can't Keep Hiding|FORCE, FRINGE
+LOF-016|LOF|Leader|Qui-Gon Jinn|Student of the Living Force|FORCE, JEDI, REPUBLIC
+LOF-017|LOF|Leader|Darth Revan|Scourge of the Old Republic|FORCE, SITH
+LOF-018|LOF|Leader|Anakin Skywalker|Tempted by the Dark Side|FORCE, JEDI, REPUBLIC
+LOF-019|LOF|Base|Vergence Temple|Lothal|
+LOF-020|LOF|Base|Nightsister Lair|Dathomir|
+LOF-021|LOF|Base|Shadowed Undercity|Coruscant|
+LOF-022|LOF|Base|Mystic Monastery|Mortis|
+LOF-023|LOF|Base|Jedi Temple|Coruscant|
+LOF-024|LOF|Base|Starlight Temple|Starlight Beacon|
+LOF-025|LOF|Base|Temple of Destruction|Malachor|
+LOF-026|LOF|Base|Fortress Vader|Mustafar|
+LOF-027|LOF|Base|Strangled Cliffs|Dathomir|
+LOF-028|LOF|Base|Tomb of Eilram|Zeffo|
+LOF-029|LOF|Base|Crystal Caves|Ilum|
+LOF-030|LOF|Base|The Holy City|Jedha|
+LOF-031|LOF|Unit|Karis|We Don't Like Strangers|FORCE, NIGHT
+LOF-032|LOF|Unit|Magistrate's Scout||IMPERIAL, TROOPER
+LOF-033|LOF|Unit|Nameless Terror||CREATURE
+LOF-034|LOF|Unit|Supremacy TIE/sf||FIRST ORDER, VEHICLE, FIGHTER
+LOF-035|LOF|Unit|Talzin's Assassin||FORCE, NIGHT
+LOF-036|LOF|Unit|Old Daka|Oldest and Wisest|FORCE, NIGHT
+LOF-037|LOF|Unit|Darth Vader|Twilight of the Apprentice|FORCE, IMPERIAL, SITH
+LOF-038|LOF|Unit|Pong Krell|It's Treason, Then|FORCE, JEDI, REPUBLIC
+LOF-039|LOF|Unit|Darth Sidious|The Phantom Menace|FORCE, SEPARATIST, SITH
+LOF-040|LOF|Upgrade|Kylo Ren's Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-041|LOF|Event|Drain Essence||FORCE
+LOF-042|LOF|Event|Always Two||SITH
+LOF-043|LOF|Event|The Tragedy of Plagueis||LEARNED
+LOF-044|LOF|Unit|Loth-Wolf||CREATURE
+LOF-045|LOF|Unit|Yaddle|A Chance to Make Things Right|FORCE, JEDI, REPUBLIC
+LOF-046|LOF|Unit|Ezra Bridger|Attuned With Life|FORCE, JEDI, REBEL, SPECTRE
+LOF-047|LOF|Unit|T-6 Shuttle 1974|Stay Close|FRINGE, VEHICLE, TRANSPORT
+LOF-048|LOF|Unit|Itinerant Warrior||FORCE, JEDI
+LOF-049|LOF|Unit|Jedi Guardian||FORCE, JEDI
+LOF-050|LOF|Unit|Plo Koon|I Don't Believe in Chance|FORCE, JEDI, REPUBLIC
+LOF-051|LOF|Upgrade|Jedi Holocron||JEDI, ITEM
+LOF-052|LOF|Upgrade|Jedi Trials||JEDI, LEARNED
+LOF-053|LOF|Upgrade|Heirloom Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-054|LOF|Event|Calm in the Storm||FORCE
+LOF-055|LOF|Unit|Dume|Redeem the Future|FORCE, CREATURE
+LOF-056|LOF|Upgrade|Size Matters Not||FORCE
+LOF-057|LOF|Unit|Owen Lars|Devoted Uncle|FRINGE
+LOF-058|LOF|Unit|Guardian of the Whills||FORCE, FRINGE
+LOF-059|LOF|Unit|Nightsister Warrior||FORCE, NIGHT
+LOF-060|LOF|Unit|Padawan Starfighter||JEDI, REPUBLIC, VEHICLE, FIGHTER
+LOF-061|LOF|Unit|Secretive Sage||FORCE, FRINGE
+LOF-062|LOF|Unit|Axe Woves|Accomplished Warrior|MANDALORIAN, TROOPER
+LOF-063|LOF|Unit|Oggdo Bogdo|Bogano Brute|CREATURE
+LOF-064|LOF|Unit|Tauntaun||CREATURE
+LOF-065|LOF|Unit|Watto||FRINGE
+LOF-066|LOF|Unit|Awakened Specters||NIGHT, UNDEAD
+LOF-067|LOF|Unit|Chirrut Îmwe|Blind, but not Deaf|FORCE, FRINGE
+LOF-068|LOF|Unit|Luthen Rael|Masquerading Antiquarian|REBEL
+LOF-069|LOF|Unit|Graceful Purrgil||CREATURE
+LOF-070|LOF|Unit|Anakin Skywalker|Champion of Mortis|FORCE, JEDI, REPUBLIC
+LOF-071|LOF|Unit|Grappling Guardian||CREATURE
+LOF-072|LOF|Unit|Priestesses of the Force|Eternal|FORCE
+LOF-073|LOF|Unit|Mythosaur|Folklore Awakened|MANDALORIAN, CREATURE
+LOF-074|LOF|Upgrade|Bolstered Endurance||FORCE
+LOF-075|LOF|Event|Cure Wounds||FORCE
+LOF-076|LOF|Event|Soresu Stance||LEARNED
+LOF-077|LOF|Event|Crushing Blow||TACTIC
+LOF-078|LOF|Event|Whirlwind of Power||FORCE
+LOF-079|LOF|Event|Shatterpoint||FORCE
+LOF-080|LOF|Unit|Exegol Patroller||FIRST ORDER, SITH, VEHICLE, FIGHTER
+LOF-081|LOF|Unit|Sith Legionnaire||SITH, TROOPER
+LOF-082|LOF|Unit|Vaneé|I Live to Serve|IMPERIAL, SITH, OFFICIAL
+LOF-083|LOF|Unit|Captain Enoch|Captain of the Guard|IMPERIAL, TROOPER
+LOF-084|LOF|Unit|Knight of Ren||FIRST ORDER
+LOF-085|LOF|Unit|Praetorian Guard||FIRST ORDER
+LOF-086|LOF|Unit|Drengir Spawn||CREATURE
+LOF-087|LOF|Unit|Eighth Brother|Hunt Together|FORCE, IMPERIAL, INQUISITOR
+LOF-088|LOF|Unit|Eye of Sion|To Peridea|IMPERIAL, VEHICLE, TRANSPORT
+LOF-089|LOF|Unit|Supremacy|Of Unimaginable Size|FIRST ORDER, VEHICLE, CAPITAL SHIP
+LOF-090|LOF|Upgrade|Inquisitor's Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-091|LOF|Upgrade|Craving Power||INNATE
+LOF-092|LOF|Unit|Point Rain Reclaimer||REPUBLIC, CLONE, TROOPER
+LOF-093|LOF|Unit|Gungi|Finding Himself|FORCE, JEDI, WOOKIEE
+LOF-094|LOF|Unit|Jedi Consular||FORCE, JEDI
+LOF-095|LOF|Unit|Lor San Tekka|Secret Keeper|RESISTANCE
+LOF-096|LOF|Unit|Obi-Wan Kenobi|Protective Padawan|FORCE, JEDI, REPUBLIC
+LOF-097|LOF|Unit|Eeth Koth|Spiritual Warrior|FORCE, JEDI, REPUBLIC
+LOF-098|LOF|Unit|Leia Organa|Extraordinary|FORCE, RESISTANCE, OFFICIAL
+LOF-099|LOF|Unit|Paladin Training Corvette||JEDI, REPUBLIC, VEHICLE, CAPITAL SHIP
+LOF-100|LOF|Unit|Kelleran Beq|The Sabered Hand|FORCE, JEDI, REPUBLIC
+LOF-101|LOF|Unit|Yoda|My Ally is the Force|FORCE, JEDI, REPUBLIC
+LOF-102|LOF|Upgrade|Yoda's Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-103|LOF|Event|Following the Path||PLAN
+LOF-104|LOF|Event|Luminous Beings||FORCE
+LOF-105|LOF|Unit|Oppo Rancisis|Ancient Councilor|FORCE, JEDI, REPUBLIC
+LOF-106|LOF|Unit|Acclamator Assault Ship||REPUBLIC, VEHICLE, CAPITAL SHIP
+LOF-107|LOF|Unit|Village Tender||EWOK
+LOF-108|LOF|Unit|Malakili|Loving Rancor Keeper|UNDERWORLD
+LOF-109|LOF|Unit|Mynock||CREATURE
+LOF-110|LOF|Unit|Hive Defense Wing||SEPARATIST, VEHICLE, FIGHTER
+LOF-111|LOF|Unit|Maz Kanata|The Light Guides|UNDERWORLD
+LOF-112|LOF|Unit|Outer Rim Mystic||FORCE, FRINGE
+LOF-113|LOF|Unit|Jedi Temple Guards||FORCE, JEDI
+LOF-114|LOF|Unit|Kaadu||CREATURE
+LOF-115|LOF|Unit|Dagoyan Master||FORCE
+LOF-116|LOF|Unit|Relic Scavenger||FRINGE
+LOF-117|LOF|Unit|Sifo-Dyas||FORCE, JEDI, REPUBLIC
+LOF-118|LOF|Unit|Terentatek||CREATURE
+LOF-119|LOF|Unit|Hyperspace Wayfarer||CREATURE
+LOF-120|LOF|Unit|Trident Assault Ship||SEPARATIST, VEHICLE, TRANSPORT
+LOF-121|LOF|Unit|The Purrgil King|Leading the Journey|CREATURE
+LOF-122|LOF|Upgrade|Pillio Star Compass||ITEM
+LOF-123|LOF|Event|Directed by the Force||FORCE
+LOF-124|LOF|Event|Niman Strike||LEARNED
+LOF-125|LOF|Event|The Burden of Masters||LEARNED
+LOF-126|LOF|Event|Overpower||INNATE
+LOF-127|LOF|Event|Rampage||INNATE
+LOF-128|LOF|Event|Protect the Pod||TACTIC
+LOF-129|LOF|Unit|Acolyte of the Beyond||SITH
+LOF-130|LOF|Unit|HK-47|Exclamation: Die, Meatbag!|SITH, DROID
+LOF-131|LOF|Unit|Strikeship||UNDERWORLD, VEHICLE, FIGHTER, NIHIL
+LOF-132|LOF|Unit|Grand Inquisitor|You're Right to Be Afraid|FORCE, IMPERIAL, INQUISITOR
+LOF-133|LOF|Unit|Purge Trooper||IMPERIAL, TROOPER
+LOF-134|LOF|Unit|Heavy Missile Gunship||SEPARATIST, DROID, VEHICLE, TRANSPORT
+LOF-135|LOF|Unit|Scythe|Intimidating Silhouette|IMPERIAL, VEHICLE, TRANSPORT, INQUISITOR
+LOF-136|LOF|Unit|Thralls of the Coven||NIGHT
+LOF-137|LOF|Unit|Savage Opress|Imbued With Hate|FORCE, NIGHT
+LOF-138|LOF|Upgrade|Sith Holocron||SITH, ITEM
+LOF-139|LOF|Upgrade|Battle Fury||INNATE
+LOF-140|LOF|Upgrade|Darth Maul's Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-141|LOF|Event|Death Field||FORCE
+LOF-142|LOF|Unit|Adi Gallia|Stern and Focused|FORCE, JEDI, REPUBLIC
+LOF-143|LOF|Unit|Attuned Fyrnock||CREATURE
+LOF-144|LOF|Unit|Jedi Starfighter||JEDI, REPUBLIC, VEHICLE, FIGHTER
+LOF-145|LOF|Unit|Jedi Knight||FORCE, JEDI
+LOF-146|LOF|Unit|Ki-Adi-Mundi|We Must Push On|FORCE, JEDI, REPUBLIC
+LOF-147|LOF|Unit|Kit Fisto's Aethersprite|Good Hunting|JEDI, REPUBLIC, VEHICLE, FIGHTER
+LOF-148|LOF|Unit|Rey|With Palpatine's Power|FORCE, JEDI, RESISTANCE
+LOF-149|LOF|Unit|Mace Windu|Leaping into Action|FORCE, JEDI, REPUBLIC
+LOF-150|LOF|Unit|Cin Drallig|Esteemed Blademaster|FORCE, JEDI, REPUBLIC
+LOF-151|LOF|Upgrade|Knight's Saber||ITEM, WEAPON, LIGHTSABER
+LOF-152|LOF|Event|Focus Determines Reality||FORCE
+LOF-153|LOF|Unit|Paz Vizsla|Unyielding Warrior|MANDALORIAN
+LOF-154|LOF|Unit|Witch of the Mist||FORCE, NIGHT
+LOF-155|LOF|Unit|DRK-1 Probe Droid||DROID
+LOF-156|LOF|Unit|Infused Brawler||FORCE, NIGHT
+LOF-157|LOF|Unit|Cartel Interceptor||UNDERWORLD, VEHICLE, FIGHTER
+LOF-158|LOF|Unit|Hyena Bomber||SEPARATIST, DROID, VEHICLE, FIGHTER
+LOF-159|LOF|Unit|Jedi In Hiding||FORCE, JEDI
+LOF-160|LOF|Unit|Merrin|Alone with the Dead|FORCE, NIGHT
+LOF-161|LOF|Unit|Tuk'ata||CREATURE
+LOF-162|LOF|Unit|Hunting Nexu||CREATURE
+LOF-163|LOF|Unit|Quinlan Vos|Dark Disciple|FORCE, JEDI, REPUBLIC
+LOF-164|LOF|Unit|Wampa||CREATURE
+LOF-165|LOF|Unit|Asajj Ventress|Harden Your Heart|FORCE, NIGHT, BOUNTY HUNTER
+LOF-166|LOF|Unit|Blockade Runner||REBEL, VEHICLE, CAPITAL SHIP
+LOF-167|LOF|Unit|Saesee Tiin|Courageous Warrior|FORCE, JEDI, REPUBLIC
+LOF-168|LOF|Unit|Ravenous Rathtar||CREATURE
+LOF-169|LOF|Unit|Invasion Control Ship||SEPARATIST, VEHICLE, CAPITAL SHIP
+LOF-170|LOF|Unit|Bendu|Do You Fear the Storm?|FORCE, CREATURE
+LOF-171|LOF|Upgrade|Heavy Blaster Cannon||ITEM, WEAPON
+LOF-172|LOF|Event|Sorcerous Blast||FORCE
+LOF-173|LOF|Event|Unleash Rage||FORCE
+LOF-174|LOF|Event|Ataru Onslaught||LEARNED
+LOF-175|LOF|Event|Do or Do Not||FORCE
+LOF-176|LOF|Event|Lightsaber Throw||TACTIC
+LOF-177|LOF|Event|Time of Crisis||DISASTER
+LOF-178|LOF|Unit|Adept of Anger||FORCE, FRINGE
+LOF-179|LOF|Unit|Aurra Sing|Patient and Deadly|UNDERWORLD, BOUNTY HUNTER
+LOF-180|LOF|Unit|Deceptive Shade||SITH, UNDEAD
+LOF-181|LOF|Unit|Banking Clan Shuttle||SEPARATIST, VEHICLE, TRANSPORT
+LOF-182|LOF|Unit|Nihil Marauder||UNDERWORLD, TROOPER, NIHIL
+LOF-183|LOF|Unit|Shin Hati|Overeager Apprentice|FORCE, FRINGE
+LOF-184|LOF|Unit|Second Sister|Seeking the Holocron|FORCE, IMPERIAL, INQUISITOR
+LOF-185|LOF|Unit|Baylan Skoll|Enigmatic Master|FORCE, FRINGE
+LOF-186|LOF|Unit|Marchion Ro|Eye of the Nihil|UNDERWORLD, NIHIL
+LOF-187|LOF|Upgrade|Corrupted Saber||ITEM, WEAPON, LIGHTSABER
+LOF-188|LOF|Event|As I Have Foreseen||FORCE
+LOF-189|LOF|Event|Liberated by Darkness||FORCE
+LOF-190|LOF|Unit|Anakin Skywalker|Force Prodigy|FORCE, FRINGE
+LOF-191|LOF|Unit|BD-1|Beep Boo Boo Bweep|FRINGE, DROID
+LOF-192|LOF|Unit|N-1 Starfighter||NABOO, VEHICLE, FIGHTER
+LOF-193|LOF|Unit|Youngling Padawan||FORCE, JEDI
+LOF-194|LOF|Unit|J-Type Nubian Starship||NABOO, VEHICLE, TRANSPORT
+LOF-195|LOF|Unit|Vernestra Rwoh|Precocious Knight|FORCE, JEDI
+LOF-196|LOF|Unit|Jedi Sentinel||FORCE, JEDI
+LOF-197|LOF|Unit|Qui-Gon Jinn's Aethersprite|Guided by the Force|JEDI, REPUBLIC, VEHICLE, FIGHTER
+LOF-198|LOF|Unit|Stinger Mantis|Where Are We Going?|FRINGE, VEHICLE, TRANSPORT
+LOF-199|LOF|Unit|Depa Billaba|A Higher Purpose|FORCE, JEDI, REPUBLIC
+LOF-200|LOF|Unit|Qui-Gon Jinn|The Negotiations will be Short|FORCE, JEDI, REPUBLIC
+LOF-201|LOF|Upgrade|Qui-Gon Jinn's Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-202|LOF|Event|Mind Trick||FORCE, TRICK
+LOF-203|LOF|Event|Premonition of Doom||FORCE
+LOF-204|LOF|Unit|Zuckuss|The Findsman|FORCE, BOUNTY HUNTER
+LOF-205|LOF|Event|Force Speed||FORCE
+LOF-206|LOF|Unit|Babu Frik|Heyyy!|UNDERWORLD
+LOF-207|LOF|Unit|Loth-Cat||CREATURE
+LOF-208|LOF|Unit|Mysterious Hermit||FORCE, FRINGE
+LOF-209|LOF|Unit|Tusken Tracker||TUSKEN
+LOF-210|LOF|Unit|Charging Phillak||CREATURE
+LOF-211|LOF|Unit|Dooku|It is Too Late|FORCE, JEDI
+LOF-212|LOF|Unit|Life Wind Sage||FORCE
+LOF-213|LOF|Unit|The Legacy Run|Doomed Debris|REPUBLIC, VEHICLE, TRANSPORT
+LOF-214|LOF|Unit|Sorcerers of Tund||FORCE, FRINGE
+LOF-215|LOF|Upgrade|Ascension Cable||ITEM
+LOF-216|LOF|Event|Disturbance in the Force||FORCE
+LOF-217|LOF|Event|Force Slow||FORCE
+LOF-218|LOF|Event|Impossible Escape||FORCE
+LOF-219|LOF|Event|Psychometry||FORCE
+LOF-220|LOF|Event|Shien Flurry||LEARNED
+LOF-221|LOF|Event|Trust Your Instincts||FORCE
+LOF-222|LOF|Event|A Precarious Predicament||TRICK
+LOF-223|LOF|Event|Force Illusion||FORCE, TRICK
+LOF-224|LOF|Event|Pounce||TRICK
+LOF-225|LOF|Event|Three Lessons||LEARNED
+LOF-226|LOF|Event|Tip the Scale||FORCE, TRICK
+LOF-227|LOF|Event|The Will of the Force||FORCE
+LOF-228|LOF|Unit|Forged Starfighter||SITH, VEHICLE, FIGHTER
+LOF-229|LOF|Unit|Kylo Ren|I Know Your Story|FORCE, FIRST ORDER
+LOF-230|LOF|Unit|Fallen Jedi||FORCE, JEDI
+LOF-231|LOF|Unit|Darth Tyranus|Servant of Sidious|FORCE, SEPARATIST, SITH
+LOF-232|LOF|Unit|Sandtrooper Cavalry||IMPERIAL, CREATURE, TROOPER
+LOF-233|LOF|Unit|Scimitar|Sith Infiltrator|SITH, VEHICLE, TRANSPORT
+LOF-234|LOF|Unit|Darth Malak|Covetous Apprentice|FORCE, SITH
+LOF-235|LOF|Unit|HK-87 Assassin Droid||IMPERIAL, DROID
+LOF-236|LOF|Unit|Army of the Dead||NIGHT, UNDEAD
+LOF-237|LOF|Unit|The Son|Embodiment of Darkness|FORCE
+LOF-238|LOF|Upgrade|Darth Revan's Lightsabers||ITEM, WEAPON, LIGHTSABER
+LOF-239|LOF|Event|Consumed by the Dark Side||FORCE
+LOF-240|LOF|Event|Flight of the Inquisitor||TACTIC
+LOF-241|LOF|Event|In the Shadows||PLAN
+LOF-242|LOF|Unit|Refugee of The Path||FORCE, FRINGE
+LOF-243|LOF|Unit|Caretaker Matron||FRINGE
+LOF-244|LOF|Unit|Jedi Vector||JEDI, VEHICLE, FIGHTER
+LOF-245|LOF|Unit|Vulptex||CREATURE
+LOF-246|LOF|Unit|Grogu|Mysterious Child|FORCE
+LOF-247|LOF|Unit|Gungan Warrior||GUNGAN, TROOPER
+LOF-248|LOF|Unit|Jocasta Nu|The Gift of Knowledge|FORCE, JEDI, REPUBLIC
+LOF-249|LOF|Unit|Luke Skywalker|A Hero's Beginning|FORCE, FRINGE
+LOF-250|LOF|Unit|Medical Frigate||REPUBLIC, VEHICLE, CAPITAL SHIP
+LOF-251|LOF|Unit|Blue Squadron Assault Wing||REPUBLIC, VEHICLE, FIGHTER
+LOF-252|LOF|Unit|The Daughter|Embodiment of Light|FORCE
+LOF-253|LOF|Unit|Longbeam Cruiser||REPUBLIC, VEHICLE, CAPITAL SHIP
+LOF-254|LOF|Unit|Porg||CREATURE
+LOF-255|LOF|Unit|Curious Flock||CREATURE
+LOF-256|LOF|Unit|Gifted Urchin||FORCE, FRINGE
+LOF-257|LOF|Unit|Kowakian Monkey-Lizard||CREATURE
+LOF-258|LOF|Unit|Peli Motto|I Should Charge You More|FRINGE
+LOF-259|LOF|Unit|Ravening Gundark||CREATURE
+LOF-260|LOF|Unit|The Father|Maintaining Balance|FORCE
+LOF-261|LOF|Upgrade|Constructed Lightsaber||ITEM, WEAPON, LIGHTSABER
+LOF-262|LOF|Event|Go Into Hiding||LEARNED
+LOF-263|LOF|Event|Last Words||LEARNED
+LOF-264|LOF|Event|It's Worse||TRICK
+SEC-001|SEC|Leader|Chancellor Palpatine|How Liberty Dies|REPUBLIC, OFFICIAL
+SEC-T01|SEC|Token Unit|Spy||OFFICIAL
+SEC-T02|SEC|Token Upgrade|Experience||LEARNED
+SEC-002|SEC|Leader|Jabba the Hutt|Wonderful Human Being|UNDERWORLD, HUTT
+SEC-003|SEC|Leader|Lama Su|We Modified Their Genetics|KAMINOAN, OFFICIAL
+SEC-004|SEC|Leader|Leia Organa|Of A Secret Bloodline|NEW REPUBLIC, OFFICIAL
+SEC-005|SEC|Leader|Satine Kryze|Standing on Principles|MANDALORIAN, OFFICIAL
+SEC-006|SEC|Leader|Colonel Yularen|This is Why We Plan|IMPERIAL, OFFICIAL
+SEC-007|SEC|Leader|Dryden Vos|I Never Ask Twice|UNDERWORLD
+SEC-008|SEC|Leader|Bail Organa|Doing Everything He Can|REPUBLIC, OFFICIAL
+SEC-009|SEC|Leader|Mon Mothma|Forming a Coalition|REPUBLIC, OFFICIAL
+SEC-010|SEC|Leader|Dedra Meero|Not Wasting Time|IMPERIAL, OFFICIAL
+SEC-011|SEC|Leader|Governor Pryce|Tyrant of Lothal|IMPERIAL, OFFICIAL
+SEC-012|SEC|Leader|Cassian Andor|Climb!|REBEL
+SEC-013|SEC|Leader|Luthen Rael|Don't You Want to Fight For Real?|REBEL
+SEC-014|SEC|Leader|Sly Moore|Cipher in the Dark|FORCE, IMPERIAL, OFFICIAL
+SEC-015|SEC|Leader|C-3P0|Human-Cyborg Relations|REBEL, DROID
+SEC-016|SEC|Leader|Padmé Amidala|What Do You Have to Hide?|NABOO, REPUBLIC, OFFICIAL
+SEC-017|SEC|Leader|Sabé|Queen's Shadow|NABOO
+SEC-018|SEC|Leader|DJ|Need a Lift?|UNDERWORLD
+SEC-019|SEC|Base|Rix Road|Ferrix|
+SEC-020|SEC|Base|Uscru Entertainment District|Coruscant|
+SEC-021|SEC|Base|Republic City|Hosnian Prime|
+SEC-022|SEC|Base|Senate Rotunda|Coruscant|
+SEC-023|SEC|Base|Imperial Prison Complex|Narkina 5|
+SEC-024|SEC|Base|Naval Intelligence HQ|Coruscant|
+SEC-025|SEC|Base|Amnesty Housing|Coruscant|
+SEC-026|SEC|Base|Mount Tantiss|Wayland|
+SEC-027|SEC|Unit|The Chancellor's Shuttle|Grim Harbinger|REPUBLIC, VEHICLE, TRANSPORT
+SEC-028|SEC|Unit|Trayus Acolyte||FORCE, SITH
+SEC-029|SEC|Unit|Zam Wesell|Inconspicuous Assassin|UNDERWORLD, BOUNTY HUNTER
+SEC-030|SEC|Unit|Death Trooper||IMPERIAL, TROOPER
+SEC-031|SEC|Unit|Nute Gunray|Escaping Justice|SEPARATIST, OFFICIAL
+SEC-032|SEC|Unit|Kylo Ren's Command Shuttle|Icon of Authority|FIRST ORDER, VEHICLE, TRANSPORT
+SEC-033|SEC|Unit|Sly Moore|Witness to Power|REPUBLIC, OFFICIAL
+SEC-034|SEC|Unit|Cad Bane|Impressed Now?|UNDERWORLD, BOUNTY HUNTER
+SEC-035|SEC|Unit|Darth Sion|Lord of Pain|FORCE, SITH
+SEC-036|SEC|Unit|Dogmatic Shock Squad||REPUBLIC, CLONE, TROOPER
+SEC-037|SEC|Unit|Cantwell Arrestor Cruiser||IMPERIAL, VEHICLE, CAPITAL SHIP
+SEC-038|SEC|Upgrade|Condemn||CONDITION
+SEC-039|SEC|Upgrade|Creditor's Claim||SUPPLY
+SEC-040|SEC|Event|Emergency Powers||LAW
+SEC-041|SEC|Unit|Populist Advisor||NEW REPUBLIC, OFFICIAL
+SEC-042|SEC|Unit|Cassian Andor|Lay Low|FRINGE
+SEC-043|SEC|Unit|Chandrilan Sponsor||OFFICIAL
+SEC-044|SEC|Unit|Populist Champion||NEW REPUBLIC, OFFICIAL
+SEC-045|SEC|Unit|Senator Chuchi|Voice for the Voiceless|REPUBLIC, OFFICIAL
+SEC-046|SEC|Unit|Galen Erso|You'll Never Win|IMPERIAL
+SEC-047|SEC|Unit|Coronet|Stately Vessel|MANDALORIAN, VEHICLE, TRANSPORT
+SEC-048|SEC|Unit|Captain Rex|Into the Firefight|REPUBLIC, CLONE, TROOPER
+SEC-049|SEC|Unit|Jade Squadron Patrol||RESISTANCE, VEHICLE, FIGHTER
+SEC-050|SEC|Unit|Vigil|Securing the Future|RESISTANCE, VEHICLE, CAPITAL SHIP
+SEC-051|SEC|Unit|Bo-Katan Kryze|Alone|MANDALORIAN
+SEC-052|SEC|Upgrade|Diplomatic Immunity||LAW
+SEC-053|SEC|Event|One in a Million||GAMBIT
+SEC-054|SEC|Upgrade|Exiled from the Force||CONDITION
+SEC-055|SEC|Unit|Dhani Pilgrim||FRINGE
+SEC-056|SEC|Unit|Escape Pod||VEHICLE, TRANSPORT
+SEC-057|SEC|Unit|Lobot|Cloud City Coordinator|FRINGE
+SEC-058|SEC|Unit|Lost Jedi||FORCE, JEDI
+SEC-059|SEC|Unit|Senate Warden||REPUBLIC, TROOPER
+SEC-060|SEC|Unit|Defense Fleet X-Wing||NEW REPUBLIC, VEHICLE, FIGHTER
+SEC-061|SEC|Unit|Willrow Hood|On the Run|FRINGE
+SEC-062|SEC|Unit|Bardottan Ornithopter||FRINGE, VEHICLE, TRANSPORT
+SEC-063|SEC|Unit|Rotunda Senate Guards||REPUBLIC, TROOPER
+SEC-064|SEC|Unit|Congress of Malastare||REPUBLIC, OFFICIAL
+SEC-065|SEC|Unit|Nala Se|Chief Medical Scientist|KAMINOAN
+SEC-066|SEC|Unit|Alderaanian Envoys||REPUBLIC, OFFICIAL
+SEC-067|SEC|Unit|Umbaran Mobile Cannon||FRINGE, VEHICLE, WALKER
+SEC-068|SEC|Unit|Lando Calrissian|Trust Me|FRINGE, OFFICIAL
+SEC-069|SEC|Upgrade|Nimble Prowess||INNATE
+SEC-070|SEC|Upgrade|Armor of Fortune||ITEM, ARMOR
+SEC-071|SEC|Upgrade|Disciples' Devotion||INNATE
+SEC-072|SEC|Event|Scour the Archives||LEARNED
+SEC-073|SEC|Event|The Eye of Aldhani||INNATE, TRICK
+SEC-074|SEC|Event|Relief Request||LAW
+SEC-075|SEC|Event|Knowledge and Defense||LEARNED
+SEC-076|SEC|Event|Charged with Murder||LAW
+SEC-077|SEC|Event|Retaliation||TACTIC
+SEC-078|SEC|Event|Hyperspace Disaster||DISASTER
+SEC-079|SEC|Unit|Corrupt Politician||REPUBLIC, OFFICIAL
+SEC-080|SEC|Unit|Imperial Dark Trooper||IMPERIAL, DROID, TROOPER
+SEC-081|SEC|Unit|Major Partagaz|Healthcare Provider|IMPERIAL, OFFICIAL
+SEC-082|SEC|Unit|Chancellor Palpatine|I Am the Senate|REPUBLIC, OFFICIAL
+SEC-083|SEC|Unit|ISB Shuttle||IMPERIAL, VEHICLE, TRANSPORT
+SEC-084|SEC|Unit|Mas Amedda|Accomplice to Power|REPUBLIC, OFFICIAL
+SEC-085|SEC|Unit|Vice Admiral Rampart|On Schedule|IMPERIAL, OFFICIAL
+SEC-086|SEC|Unit|Cruel Commandos||REPUBLIC, CLONE, TROOPER
+SEC-087|SEC|Unit|Dedra Meero|With Verifiable Data|IMPERIAL, OFFICIAL
+SEC-088|SEC|Unit|First Light|Threatening Elegance|UNDERWORLD, VEHICLE, TRANSPORT
+SEC-089|SEC|Unit|PreMor Personnel Carrier||VEHICLE, TRANSPORT
+SEC-090|SEC|Unit|Director Krennic|I Lose Nothing But Time|IMPERIAL, OFFICIAL
+SEC-091|SEC|Event|Corporate Warmongering||PLAN
+SEC-092|SEC|Event|I Am the Senate||LAW
+SEC-093|SEC|Unit|C-3P0|Anything I Might Do?|REPUBLIC, DROID
+SEC-094|SEC|Unit|Mina Bonteri|Stop This War|SEPARATIST, OFFICIAL
+SEC-095|SEC|Unit|Theed Security||NABOO, TROOPER
+SEC-096|SEC|Unit|Ahsoka Tano|I Learned it From You|FORCE, JEDI, REPUBLIC
+SEC-097|SEC|Unit|Beloved Orator||NEW REPUBLIC, OFFICIAL
+SEC-098|SEC|Unit|Captain Typho|All Necessary Precautions|NABOO, REPUBLIC, TROOPER
+SEC-099|SEC|Unit|Naboo Royal Starship|Fit For A Queen|NABOO, VEHICLE, TRANSPORT
+SEC-100|SEC|Unit|Dressellian Commandos||REBEL, TROOPER
+SEC-101|SEC|Unit|Queen Amidala|Championing Her People|NABOO, OFFICIAL
+SEC-102|SEC|Unit|Renowned Dignitaries||NEW REPUBLIC, OFFICIAL
+SEC-103|SEC|Unit|Mon Mothma|Clinging to Hope|REBEL, OFFICIAL
+SEC-104|SEC|Upgrade|Figure of Unity||INNATE
+SEC-105|SEC|Event|Renewed Friendship||INNATE
+SEC-106|SEC|Event|Dismantle the Conspiracy||TACTIC
+SEC-107|SEC|Unit|Chancellor Valorum|Civil Servant|REPUBLIC, OFFICIAL
+SEC-108|SEC|Unit|Senator's Aide||REPUBLIC, OFFICIAL
+SEC-109|SEC|Unit|Diplomatic Envoy||REPUBLIC, VEHICLE, TRANSPORT
+SEC-110|SEC|Unit|GNK Power Droid||DROID
+SEC-111|SEC|Unit|Jar Jar Binks|Mesa Propose|NABOO, REPUBLIC, GUNGAN, OFFICIAL
+SEC-112|SEC|Unit|Orn Free Taa|Political Power Broker|REPUBLIC, TWI'LEK, OFFICIAL
+SEC-113|SEC|Unit|Daro Commando||IMPERIAL, CLONE, TROOPER
+SEC-114|SEC|Unit|Kino Loy|You Answer to Me|FRINGE
+SEC-115|SEC|Unit|Taylander Shuttle||FRINGE, VEHICLE, TRANSPORT
+SEC-116|SEC|Unit|Nubian Star Skiff||NABOO, VEHICLE, TRANSPORT
+SEC-117|SEC|Unit|Consular's Cruiser||REPUBLIC, VEHICLE, TRANSPORT
+SEC-118|SEC|Unit|Raxian Assembly||SEPARATIST, OFFICIAL
+SEC-119|SEC|Unit|Crucible|Centuries of Wisdom|JEDI, VEHICLE, TRANSPORT
+SEC-120|SEC|Unit|Naboo Security Force||NABOO, TROOPER
+SEC-121|SEC|Unit|Shadow Crawler||FRINGE, VEHICLE, WALKER
+SEC-122|SEC|Unit|Vuutun Palaa|Droid Control Ship|SEPARATIST, VEHICLE, CAPITAL SHIP
+SEC-123|SEC|Upgrade|Unveiled Might||INNATE
+SEC-124|SEC|Event|Budget Scheming||LAW
+SEC-125|SEC|Event|Reconnaissance||PLAN
+SEC-126|SEC|Event|Trade Route Taxation||LAW
+SEC-127|SEC|Event|Charged with Corruption||LAW
+SEC-128|SEC|Event|Convene the Senate||LAW
+SEC-129|SEC|Event|With Thunderous Applause||PLAN
+SEC-130|SEC|Event|Ferrix Uprising||TACTIC
+SEC-131|SEC|Event|Let's Talk||TRICK
+SEC-132|SEC|Unit|Imperial Occupier||IMPERIAL, TROOPER
+SEC-133|SEC|Unit|Syril Karn|Where is He?|OFFICIAL
+SEC-134|SEC|Unit|Hunting Assassin Droid||UNDERWORLD, DROID, BOUNTY HUNTER
+SEC-135|SEC|Unit|Muckraker Crab Droid||SEPARATIST, DROID
+SEC-136|SEC|Unit|Arihnda Pryce|On the Road to Power|IMPERIAL
+SEC-137|SEC|Unit|Dryden Vos|I Get All Worked Up|UNDERWORLD
+SEC-138|SEC|Unit|Enforcer Squadron||REPUBLIC, VEHICLE, FIGHTER
+SEC-139|SEC|Unit|Miraj Scintel|The Weak Deserve to Kneel|SEPARATIST, OFFICIAL
+SEC-140|SEC|Unit|Hondo Ohnaka|You Better Hurry|UNDERWORLD
+SEC-141|SEC|Unit|The Galleon|Marauding Pirate Ship|UNDERWORLD, VEHICLE, TRANSPORT
+SEC-142|SEC|Unit|Fulminatrix|Fleet Killer|FIRST ORDER, VEHICLE, CAPITAL SHIP
+SEC-143|SEC|Unit|The Elite Squad|Neutralizing Insurgents|IMPERIAL, TROOPER
+SEC-144|SEC|Event|Tempest Assault||TACTIC
+SEC-145|SEC|Event|Confidence in Victory||GAMBIT
+SEC-146|SEC|Unit|Rebellious Functionary||REBEL, OFFICIAL
+SEC-147|SEC|Unit|Chopper|War Hero|REBEL, DROID, SPECTRE
+SEC-148|SEC|Unit|Karis Nemik|Freedom is a Pure Idea|REBEL
+SEC-149|SEC|Unit|Kaydel Connix|For Our Survival|RESISTANCE
+SEC-150|SEC|Unit|Valiant Commando||REBEL, TROOPER
+SEC-151|SEC|Unit|Kazuda Xiono|I'm Not A Spy|RESISTANCE
+SEC-152|SEC|Unit|Strike Force X-Wing||REBEL, VEHICLE, FIGHTER
+SEC-153|SEC|Unit|Luthen's Haulcraft|Countermeasures Armed|REBEL, VEHICLE, TRANSPORT
+SEC-154|SEC|Unit|Inner Rim Coalition||REPUBLIC, OFFICIAL
+SEC-155|SEC|Unit|Alexsandr Kallus|With New Purpose|REBEL, SPECTRE
+SEC-156|SEC|Upgrade|Nemik's Manifesto||ITEM, REBEL
+SEC-157|SEC|Event|One Way Out||GAMBIT
+SEC-158|SEC|Event|Oppression Breeds Rebellion||PLAN
+SEC-159|SEC|Unit|Chairman Papanoida|Undaunted Diplomat|REPUBLIC, OFFICIAL
+SEC-160|SEC|Unit|Reckless Rebel||REBEL, TWI'LEK
+SEC-161|SEC|Unit|Contraband Starhopper||UNDERWORLD, VEHICLE, FIGHTER
+SEC-162|SEC|Unit|Crosshair|Filled With Doubt|IMPERIAL, CLONE, TROOPER
+SEC-163|SEC|Unit|Outer Rim Constable||FRINGE, OFFICIAL
+SEC-164|SEC|Unit|Warrior of Clan Ordo||MANDALORIAN
+SEC-165|SEC|Unit|Academy Disciplinarian||IMPERIAL, OFFICIAL
+SEC-166|SEC|Unit|Republic Aurek Starfighter||REPUBLIC, VEHICLE, FIGHTER
+SEC-167|SEC|Unit|Coruscant Undercity Police||REPUBLIC, TROOPER
+SEC-168|SEC|Unit|Ziton Moj|Black Sun Bully|UNDERWORLD
+SEC-169|SEC|Unit|AAT Incinerator||IMPERIAL, VEHICLE, TANK
+SEC-170|SEC|Unit|Corellian Hounds||CREATURE
+SEC-171|SEC|Unit|Punishing One|Takes No Prisoners|UNDERWORLD, VEHICLE, TRANSPORT
+SEC-172|SEC|Unit|Cinta Kaz|The Struggle Comes First|REBEL
+SEC-173|SEC|Unit|Republic War Walker||REPUBLIC, VEHICLE, WALKER
+SEC-174|SEC|Unit|Saw Gerrera's U-Wing|Breaking the Rules|REBEL, VEHICLE, FIGHTER
+SEC-175|SEC|Upgrade|Ambition's Reward||LAW
+SEC-176|SEC|Upgrade|Sudden Ferocity||INNATE
+SEC-177|SEC|Event|It's Not Over Yet||INNATE
+SEC-178|SEC|Event|Pursue the Lead||PLAN
+SEC-179|SEC|Event|Aggressive Negotiations||TACTIC
+SEC-180|SEC|Event|Let's Call It War||TACTIC
+SEC-181|SEC|Event|Unauthorized Investigation||PLAN
+SEC-182|SEC|Event|Charged with Treason||LAW
+SEC-183|SEC|Event|Topple the Summit||PLAN
+SEC-184|SEC|Unit|ISB Agent||IMPERIAL
+SEC-185|SEC|Unit|Screeching TIE Fighter||IMPERIAL, VEHICLE, FIGHTER
+SEC-186|SEC|Unit|Garindan|Information Broker|UNDERWORLD
+SEC-187|SEC|Unit|General Grievous|Scuttling to Safety|SEPARATIST, OFFICIAL
+SEC-188|SEC|Unit|Darth Traya|Lord of Betrayal|FORCE, SITH

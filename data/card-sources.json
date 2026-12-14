@@ -1,0 +1,7805 @@
+{
+  "SOR-001": [
+    "rogue-one",
+    "andor"
+  ],
+  "SOR-T01": [],
+  "SOR-002": [
+    "battlefront-2"
+  ],
+  "SOR-T02": [],
+  "SOR-003": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi",
+    "solo"
+  ],
+  "SOR-004": [
+    "rogue-one"
+  ],
+  "SOR-005": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-006": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-007": [
+    "episode-4-a-new-hope",
+    "rogue-one",
+    "rebels"
+  ],
+  "SOR-008": [
+    "rebels",
+    "ahsoka"
+  ],
+  "SOR-009": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-010": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi",
+    "rogue-one"
+  ],
+  "SOR-011": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "SOR-012": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-013": [
+    "rogue-one",
+    "andor"
+  ],
+  "SOR-014": [
+    "rebels",
+    "ahsoka"
+  ],
+  "SOR-015": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-016": [
+    "rebels",
+    "thrawn-canon",
+    "ahsoka"
+  ],
+  "SOR-017": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "solo"
+  ],
+  "SOR-018": [
+    "rogue-one"
+  ],
+  "SOR-019": [
+    "rogue-one"
+  ],
+  "SOR-020": [
+    "rebels"
+  ],
+  "SOR-021": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-022": [
+    "rogue-one"
+  ],
+  "SOR-023": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-024": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-025": [
+    "rebels"
+  ],
+  "SOR-026": [
+    "rogue-one"
+  ],
+  "SOR-027": [
+    "battlefront-2"
+  ],
+  "SOR-028": [
+    "rogue-one"
+  ],
+  "SOR-029": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-030": [
+    "rebels"
+  ],
+  "SOR-031": [
+    "battlefront-2"
+  ],
+  "SOR-032": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-033": [
+    "rogue-one",
+    "andor",
+    "the-mandalorian"
+  ],
+  "SOR-034": [
+    "battlefront-2"
+  ],
+  "SOR-035": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-036": [
+    "battlefront-2"
+  ],
+  "SOR-037": [
+    "rebels"
+  ],
+  "SOR-038": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SOR-039": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-040": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-041": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-042": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-043": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-044": [
+    "rebels",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SOR-045": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-046": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-047": [
+    "rebels"
+  ],
+  "SOR-048": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-049": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-050": [
+    "rebels",
+    "rogue-one",
+    "ahsoka"
+  ],
+  "SOR-051": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-052": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-053": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-054": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SOR-055": [
+    "rogue-one",
+    "episode-4-a-new-hope"
+  ],
+  "SOR-056": [
+    "rebels"
+  ],
+  "SOR-057": [],
+  "SOR-058": [],
+  "SOR-059": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-060": [
+    "rebels"
+  ],
+  "SOR-061": [
+    "rogue-one"
+  ],
+  "SOR-062": [
+    "episode-4-a-new-hope",
+    "rebels"
+  ],
+  "SOR-063": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-064": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-065": [
+    "rogue-one"
+  ],
+  "SOR-066": [
+    "rebels"
+  ],
+  "SOR-067": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-068": [
+    "rogue-one"
+  ],
+  "SOR-069": [],
+  "SOR-070": [],
+  "SOR-071": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars",
+    "rogue-one"
+  ],
+  "SOR-072": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-073": [],
+  "SOR-074": [],
+  "SOR-075": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-076": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-077": [],
+  "SOR-078": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-079": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-080": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-081": [
+    "rogue-one",
+    "andor"
+  ],
+  "SOR-082": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-083": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-084": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-085": [
+    "rebels",
+    "thrawn-canon"
+  ],
+  "SOR-086": [
+    "rebels"
+  ],
+  "SOR-087": [
+    "episode-5-empire-strikes-back",
+    "episode-4-a-new-hope"
+  ],
+  "SOR-088": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-089": [
+    "rebels"
+  ],
+  "SOR-090": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-091": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-092": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-093": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-094": [
+    "rogue-one",
+    "andor",
+    "obi-wan-kenobi"
+  ],
+  "SOR-095": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-096": [
+    "rogue-one",
+    "andor",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-097": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-098": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-099": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-100": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-101": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-102": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-103": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-104": [
+    "rogue-one"
+  ],
+  "SOR-105": [
+    "the-clone-wars"
+  ],
+  "SOR-106": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-107": [],
+  "SOR-108": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-109": [
+    "andor",
+    "rebels",
+    "episode-4-a-new-hope"
+  ],
+  "SOR-110": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-111": [
+    "episode-3-revenge-of-the-sith",
+    "the-bad-batch"
+  ],
+  "SOR-112": [
+    "rebels"
+  ],
+  "SOR-113": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-114": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-115": [
+    "rebels"
+  ],
+  "SOR-116": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-117": [],
+  "SOR-118": [
+    "battlefront-2"
+  ],
+  "SOR-119": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-120": [
+    "rebels"
+  ],
+  "SOR-121": [],
+  "SOR-122": [],
+  "SOR-123": [],
+  "SOR-124": [],
+  "SOR-125": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-126": [],
+  "SOR-127": [],
+  "SOR-128": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-129": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-130": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-131": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "SOR-132": [
+    "episode-6-return-of-the-jedi",
+    "rebels"
+  ],
+  "SOR-133": [
+    "rebels"
+  ],
+  "SOR-134": [
+    "battlefront-2"
+  ],
+  "SOR-135": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-136": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-137": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SOR-138": [
+    "episode-6-return-of-the-jedi",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SOR-139": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-140": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-141": [
+    "episode-6-return-of-the-jedi",
+    "rebels"
+  ],
+  "SOR-142": [
+    "rebels"
+  ],
+  "SOR-143": [
+    "rogue-one"
+  ],
+  "SOR-144": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-145": [
+    "rogue-one",
+    "andor"
+  ],
+  "SOR-146": [
+    "rebels"
+  ],
+  "SOR-147": [
+    "episode-7-force-awakens"
+  ],
+  "SOR-148": [
+    "rebels"
+  ],
+  "SOR-149": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SOR-150": [],
+  "SOR-151": [
+    "rebels"
+  ],
+  "SOR-152": [
+    "rogue-one"
+  ],
+  "SOR-153": [
+    "rogue-one",
+    "andor",
+    "rebels"
+  ],
+  "SOR-154": [],
+  "SOR-155": [],
+  "SOR-156": [
+    "rogue-one",
+    "andor"
+  ],
+  "SOR-157": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-158": [
+    "rogue-one"
+  ],
+  "SOR-159": [
+    "rogue-one"
+  ],
+  "SOR-160": [
+    "rebels",
+    "the-clone-wars"
+  ],
+  "SOR-161": [],
+  "SOR-162": [
+    "rebels",
+    "the-mandalorian"
+  ],
+  "SOR-163": [
+    "rebels"
+  ],
+  "SOR-164": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-165": [
+    "rogue-one"
+  ],
+  "SOR-166": [],
+  "SOR-167": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-168": [],
+  "SOR-169": [],
+  "SOR-170": [],
+  "SOR-171": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-172": [],
+  "SOR-173": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-174": [
+    "battlefront-2"
+  ],
+  "SOR-175": [],
+  "SOR-176": [
+    "andor",
+    "rebels"
+  ],
+  "SOR-177": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "SOR-178": [
+    "solo"
+  ],
+  "SOR-179": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-180": [
+    "rebels"
+  ],
+  "SOR-181": [
+    "episode-6-return-of-the-jedi",
+    "episode-4-a-new-hope"
+  ],
+  "SOR-182": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "SOR-183": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-184": [
+    "episode-5-empire-strikes-back",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SOR-185": [
+    "rebels",
+    "ahsoka",
+    "thrawn-canon"
+  ],
+  "SOR-186": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-187": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-188": [
+    "rebels",
+    "ahsoka"
+  ],
+  "SOR-189": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-190": [
+    "rebels"
+  ],
+  "SOR-191": [
+    "squadrons"
+  ],
+  "SOR-192": [
+    "rebels",
+    "ahsoka"
+  ],
+  "SOR-193": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-194": [
+    "rogue-one"
+  ],
+  "SOR-195": [
+    "rebels"
+  ],
+  "SOR-196": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-197": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-198": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-199": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-200": [
+    "rebels"
+  ],
+  "SOR-201": [
+    "rogue-one"
+  ],
+  "SOR-202": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-203": [],
+  "SOR-204": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-205": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-206": [
+    "rebels"
+  ],
+  "SOR-207": [],
+  "SOR-208": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SOR-209": [
+    "rebels"
+  ],
+  "SOR-210": [
+    "episode-1-phantom-menace",
+    "the-book-of-boba-fett"
+  ],
+  "SOR-211": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-212": [],
+  "SOR-213": [],
+  "SOR-214": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-215": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-216": [],
+  "SOR-217": [
+    "episode-4-a-new-hope",
+    "solo"
+  ],
+  "SOR-218": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-219": [],
+  "SOR-220": [],
+  "SOR-221": [],
+  "SOR-222": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-223": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-224": [],
+  "SOR-225": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-226": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-227": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-228": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-229": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-230": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-231": [
+    "episode-4-a-new-hope",
+    "rebels"
+  ],
+  "SOR-232": [
+    "episode-6-return-of-the-jedi",
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-233": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-234": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-235": [],
+  "SOR-236": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-237": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-238": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-239": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-240": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-241": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SOR-242": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SOR-243": [],
+  "SOR-244": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SOR-245": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-246": [
+    "episode-4-a-new-hope"
+  ],
+  "SOR-247": [],
+  "SOR-248": [],
+  "SOR-249": [
+    "the-clone-wars",
+    "the-mandalorian"
+  ],
+  "SOR-250": [
+    "episode-4-a-new-hope",
+    "solo"
+  ],
+  "SOR-251": [],
+  "SOR-252": [],
+  "SHD-T01": [],
+  "SHD-001": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-002": [
+    "solo",
+    "crimson-climb"
+  ],
+  "SHD-T02": [],
+  "SHD-003": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-004": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-005": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-006": [
+    "episode-6-return-of-the-jedi",
+    "the-clone-wars"
+  ],
+  "SHD-007": [
+    "the-mandalorian"
+  ],
+  "SHD-008": [
+    "the-book-of-boba-fett",
+    "the-mandalorian"
+  ],
+  "SHD-009": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "SHD-010": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "SHD-011": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "SHD-012": [
+    "the-mandalorian",
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-013": [
+    "solo",
+    "episode-4-a-new-hope"
+  ],
+  "SHD-014": [
+    "the-clone-wars",
+    "the-bad-batch",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-015": [
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "SHD-016": [
+    "the-mandalorian",
+    "the-book-of-boba-fett",
+    "the-bad-batch"
+  ],
+  "SHD-017": [
+    "solo",
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-018": [
+    "the-mandalorian"
+  ],
+  "SHD-019": [
+    "the-mandalorian"
+  ],
+  "SHD-020": [
+    "the-mandalorian"
+  ],
+  "SHD-021": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-022": [
+    "the-mandalorian"
+  ],
+  "SHD-023": [
+    "the-clone-wars"
+  ],
+  "SHD-024": [
+    "solo",
+    "the-clone-wars"
+  ],
+  "SHD-025": [
+    "solo"
+  ],
+  "SHD-026": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-027": [
+    "solo"
+  ],
+  "SHD-028": [
+    "the-mandalorian"
+  ],
+  "SHD-029": [
+    "solo",
+    "the-book-of-boba-fett",
+    "the-clone-wars"
+  ],
+  "SHD-030": [
+    "the-mandalorian",
+    "rogue-one",
+    "andor"
+  ],
+  "SHD-031": [
+    "the-mandalorian"
+  ],
+  "SHD-032": [
+    "the-clone-wars"
+  ],
+  "SHD-033": [
+    "resistance"
+  ],
+  "SHD-034": [
+    "rebels",
+    "the-clone-wars"
+  ],
+  "SHD-035": [
+    "rebels"
+  ],
+  "SHD-036": [
+    "solo"
+  ],
+  "SHD-037": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "SHD-038": [],
+  "SHD-039": [],
+  "SHD-040": [
+    "rebels"
+  ],
+  "SHD-041": [
+    "the-mandalorian"
+  ],
+  "SHD-042": [
+    "rebels"
+  ],
+  "SHD-043": [
+    "the-mandalorian"
+  ],
+  "SHD-044": [
+    "the-mandalorian"
+  ],
+  "SHD-045": [
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "SHD-046": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-047": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-048": [
+    "solo"
+  ],
+  "SHD-049": [
+    "the-mandalorian"
+  ],
+  "SHD-050": [
+    "solo"
+  ],
+  "SHD-051": [
+    "episode-8-last-jedi"
+  ],
+  "SHD-052": [
+    "the-clone-wars"
+  ],
+  "SHD-053": [],
+  "SHD-054": [],
+  "SHD-055": [
+    "episode-4-a-new-hope",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-056": [
+    "the-mandalorian"
+  ],
+  "SHD-057": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-058": [
+    "solo"
+  ],
+  "SHD-059": [
+    "the-clone-wars",
+    "aftermath-trilogy"
+  ],
+  "SHD-060": [],
+  "SHD-061": [
+    "episode-3-revenge-of-the-sith",
+    "jedi-fallen-order"
+  ],
+  "SHD-062": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-063": [
+    "rebels"
+  ],
+  "SHD-064": [
+    "the-mandalorian"
+  ],
+  "SHD-065": [],
+  "SHD-066": [
+    "rogue-one"
+  ],
+  "SHD-067": [
+    "rebels"
+  ],
+  "SHD-068": [],
+  "SHD-069": [
+    "the-mandalorian"
+  ],
+  "SHD-070": [],
+  "SHD-071": [],
+  "SHD-072": [],
+  "SHD-073": [
+    "the-mandalorian"
+  ],
+  "SHD-074": [
+    "the-mandalorian"
+  ],
+  "SHD-075": [
+    "the-mandalorian"
+  ],
+  "SHD-076": [],
+  "SHD-077": [],
+  "SHD-078": [],
+  "SHD-079": [
+    "the-clone-wars"
+  ],
+  "SHD-080": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-081": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-082": [
+    "the-mandalorian"
+  ],
+  "SHD-083": [
+    "rogue-one",
+    "andor"
+  ],
+  "SHD-084": [
+    "the-mandalorian"
+  ],
+  "SHD-085": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SHD-086": [
+    "resistance"
+  ],
+  "SHD-087": [
+    "the-bad-batch"
+  ],
+  "SHD-088": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-089": [
+    "the-clone-wars"
+  ],
+  "SHD-090": [
+    "the-clone-wars",
+    "solo"
+  ],
+  "SHD-091": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-092": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "SHD-093": [
+    "the-mandalorian"
+  ],
+  "SHD-094": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "SHD-095": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "SHD-096": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-097": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-098": [
+    "the-clone-wars"
+  ],
+  "SHD-099": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "SHD-100": [
+    "the-book-of-boba-fett"
+  ],
+  "SHD-101": [
+    "the-mandalorian"
+  ],
+  "SHD-102": [
+    "the-bad-batch"
+  ],
+  "SHD-103": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-104": [],
+  "SHD-105": [],
+  "SHD-106": [
+    "the-book-of-boba-fett"
+  ],
+  "SHD-107": [],
+  "SHD-108": [],
+  "SHD-109": [],
+  "SHD-110": [],
+  "SHD-111": [],
+  "SHD-112": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-113": [],
+  "SHD-114": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-115": [
+    "the-mandalorian",
+    "the-book-of-boba-fett",
+    "aftermath-trilogy"
+  ],
+  "SHD-116": [
+    "the-clone-wars"
+  ],
+  "SHD-117": [],
+  "SHD-118": [],
+  "SHD-119": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-120": [],
+  "SHD-121": [],
+  "SHD-122": [
+    "the-mandalorian",
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-123": [],
+  "SHD-124": [],
+  "SHD-125": [],
+  "SHD-126": [
+    "the-mandalorian",
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SHD-127": [],
+  "SHD-128": [],
+  "SHD-129": [],
+  "SHD-130": [],
+  "SHD-131": [],
+  "SHD-132": [],
+  "SHD-133": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "SHD-134": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-135": [
+    "episode-8-last-jedi"
+  ],
+  "SHD-136": [
+    "the-clone-wars",
+    "the-mandalorian"
+  ],
+  "SHD-137": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-138": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SHD-139": [
+    "the-book-of-boba-fett",
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "SHD-140": [
+    "the-clone-wars",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-141": [
+    "episode-8-last-jedi"
+  ],
+  "SHD-142": [
+    "the-clone-wars"
+  ],
+  "SHD-143": [],
+  "SHD-144": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-145": [],
+  "SHD-146": [],
+  "SHD-147": [
+    "rebels"
+  ],
+  "SHD-148": [
+    "rogue-one",
+    "andor"
+  ],
+  "SHD-149": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "SHD-150": [
+    "the-mandalorian"
+  ],
+  "SHD-151": [],
+  "SHD-152": [],
+  "SHD-153": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "SHD-154": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "SHD-155": [],
+  "SHD-156": [],
+  "SHD-157": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "SHD-158": [
+    "the-bad-batch",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-159": [],
+  "SHD-160": [],
+  "SHD-161": [
+    "solo"
+  ],
+  "SHD-162": [
+    "the-clone-wars"
+  ],
+  "SHD-163": [
+    "the-mandalorian"
+  ],
+  "SHD-164": [
+    "resistance"
+  ],
+  "SHD-165": [],
+  "SHD-166": [
+    "rebels",
+    "the-mandalorian"
+  ],
+  "SHD-167": [],
+  "SHD-168": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "SHD-169": [
+    "the-mandalorian"
+  ],
+  "SHD-170": [
+    "the-mandalorian"
+  ],
+  "SHD-171": [],
+  "SHD-172": [
+    "the-mandalorian"
+  ],
+  "SHD-173": [
+    "the-mandalorian"
+  ],
+  "SHD-174": [
+    "episode-4-a-new-hope",
+    "solo"
+  ],
+  "SHD-175": [],
+  "SHD-176": [],
+  "SHD-177": [
+    "the-mandalorian"
+  ],
+  "SHD-178": [],
+  "SHD-179": [],
+  "SHD-180": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-181": [],
+  "SHD-182": [],
+  "SHD-183": [],
+  "SHD-184": [
+    "episode-7-force-awakens"
+  ],
+  "SHD-185": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SHD-186": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "SHD-187": [],
+  "SHD-188": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-189": [],
+  "SHD-190": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-191": [
+    "the-clone-wars"
+  ],
+  "SHD-192": [
+    "solo",
+    "crimson-climb"
+  ],
+  "SHD-193": [
+    "episode-5-empire-strikes-back",
+    "the-mandalorian"
+  ],
+  "SHD-194": [],
+  "SHD-195": [],
+  "SHD-196": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-197": [
+    "solo"
+  ],
+  "SHD-198": [
+    "the-bad-batch"
+  ],
+  "SHD-199": [],
+  "SHD-200": [
+    "solo"
+  ],
+  "SHD-201": [],
+  "SHD-202": [
+    "solo",
+    "crimson-climb"
+  ],
+  "SHD-203": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "SHD-204": [
+    "solo"
+  ],
+  "SHD-205": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-206": [],
+  "SHD-207": [
+    "the-mandalorian"
+  ],
+  "SHD-208": [
+    "solo"
+  ],
+  "SHD-209": [],
+  "SHD-210": [
+    "solo"
+  ],
+  "SHD-211": [
+    "solo"
+  ],
+  "SHD-212": [],
+  "SHD-213": [
+    "episode-8-last-jedi"
+  ],
+  "SHD-214": [
+    "the-mandalorian",
+    "episode-4-a-new-hope"
+  ],
+  "SHD-215": [],
+  "SHD-216": [
+    "the-mandalorian"
+  ],
+  "SHD-217": [
+    "solo"
+  ],
+  "SHD-218": [],
+  "SHD-219": [
+    "solo"
+  ],
+  "SHD-220": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-221": [],
+  "SHD-222": [],
+  "SHD-223": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-224": [
+    "the-mandalorian",
+    "the-book-of-boba-fett",
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-225": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-226": [],
+  "SHD-227": [],
+  "SHD-228": [
+    "the-mandalorian"
+  ],
+  "SHD-229": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-230": [],
+  "SHD-231": [],
+  "SHD-232": [],
+  "SHD-233": [],
+  "SHD-234": [
+    "the-mandalorian"
+  ],
+  "SHD-235": [],
+  "SHD-236": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-237": [
+    "the-clone-wars"
+  ],
+  "SHD-238": [
+    "episode-4-a-new-hope"
+  ],
+  "SHD-239": [
+    "the-mandalorian"
+  ],
+  "SHD-240": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "SHD-241": [
+    "resistance"
+  ],
+  "SHD-242": [
+    "the-mandalorian"
+  ],
+  "SHD-243": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-244": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-245": [
+    "the-mandalorian"
+  ],
+  "SHD-246": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SHD-247": [
+    "the-mandalorian"
+  ],
+  "SHD-248": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "SHD-249": [
+    "episode-3-revenge-of-the-sith",
+    "solo"
+  ],
+  "SHD-250": [
+    "episode-3-revenge-of-the-sith",
+    "jedi-fallen-order"
+  ],
+  "SHD-251": [
+    "the-mandalorian"
+  ],
+  "SHD-252": [],
+  "SHD-253": [
+    "the-mandalorian"
+  ],
+  "SHD-254": [
+    "the-mandalorian"
+  ],
+  "SHD-255": [
+    "solo"
+  ],
+  "SHD-256": [],
+  "SHD-257": [],
+  "SHD-258": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "SHD-259": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SHD-260": [
+    "solo"
+  ],
+  "SHD-261": [],
+  "SHD-262": [],
+  "TWI-T01": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-001": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "TWI-T02": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-002": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-003": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-004": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-005": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-006": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-007": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-008": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-009": [
+    "the-clone-wars"
+  ],
+  "TWI-010": [
+    "the-clone-wars"
+  ],
+  "TWI-011": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-012": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-013": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-014": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-015": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-016": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-017": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-018": [
+    "the-clone-wars"
+  ],
+  "TWI-019": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-020": [
+    "the-clone-wars"
+  ],
+  "TWI-021": [
+    "the-clone-wars-movie",
+    "the-clone-wars"
+  ],
+  "TWI-022": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-023": [
+    "the-clone-wars"
+  ],
+  "TWI-024": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "TWI-025": [
+    "the-clone-wars"
+  ],
+  "TWI-026": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-027": [
+    "the-clone-wars"
+  ],
+  "TWI-028": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-029": [
+    "the-clone-wars"
+  ],
+  "TWI-030": [
+    "the-clone-wars"
+  ],
+  "TWI-031": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-032": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-033": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-034": [
+    "the-clone-wars",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-035": [
+    "tales-of-the-empire",
+    "ahsoka",
+    "the-mandalorian"
+  ],
+  "TWI-036": [
+    "the-clone-wars"
+  ],
+  "TWI-037": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-038": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-039": [
+    "the-clone-wars"
+  ],
+  "TWI-040": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-041": [],
+  "TWI-042": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones",
+    "tales-of-the-empire"
+  ],
+  "TWI-043": [
+    "the-clone-wars"
+  ],
+  "TWI-044": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-045": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-046": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-047": [
+    "the-clone-wars"
+  ],
+  "TWI-048": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-049": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-050": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-051": [
+    "the-clone-wars"
+  ],
+  "TWI-052": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-053": [
+    "episode-7-force-awakens"
+  ],
+  "TWI-054": [
+    "the-clone-wars"
+  ],
+  "TWI-055": [],
+  "TWI-056": [
+    "the-clone-wars"
+  ],
+  "TWI-057": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-058": [
+    "the-clone-wars"
+  ],
+  "TWI-059": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-060": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-061": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-062": [
+    "the-clone-wars",
+    "tales-of-the-empire"
+  ],
+  "TWI-063": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-064": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-065": [
+    "the-clone-wars"
+  ],
+  "TWI-066": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-067": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "TWI-068": [],
+  "TWI-069": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-070": [],
+  "TWI-071": [],
+  "TWI-072": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-073": [
+    "the-clone-wars"
+  ],
+  "TWI-074": [],
+  "TWI-075": [],
+  "TWI-076": [],
+  "TWI-077": [],
+  "TWI-078": [
+    "the-clone-wars-movie",
+    "the-clone-wars"
+  ],
+  "TWI-079": [
+    "the-clone-wars"
+  ],
+  "TWI-080": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-081": [
+    "the-clone-wars"
+  ],
+  "TWI-082": [
+    "the-clone-wars"
+  ],
+  "TWI-083": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-084": [
+    "the-clone-wars"
+  ],
+  "TWI-085": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "TWI-086": [
+    "the-clone-wars"
+  ],
+  "TWI-087": [
+    "the-clone-wars"
+  ],
+  "TWI-088": [],
+  "TWI-089": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-090": [
+    "the-clone-wars"
+  ],
+  "TWI-091": [
+    "the-clone-wars"
+  ],
+  "TWI-092": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-093": [
+    "the-clone-wars"
+  ],
+  "TWI-094": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-095": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "TWI-096": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-097": [
+    "the-clone-wars"
+  ],
+  "TWI-098": [
+    "the-clone-wars",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-099": [],
+  "TWI-100": [
+    "the-clone-wars"
+  ],
+  "TWI-101": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-102": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-103": [],
+  "TWI-104": [
+    "the-clone-wars"
+  ],
+  "TWI-105": [
+    "the-clone-wars"
+  ],
+  "TWI-106": [
+    "the-clone-wars"
+  ],
+  "TWI-107": [
+    "episode-3-revenge-of-the-sith",
+    "the-bad-batch"
+  ],
+  "TWI-108": [
+    "the-clone-wars"
+  ],
+  "TWI-109": [
+    "the-clone-wars"
+  ],
+  "TWI-110": [
+    "the-clone-wars",
+    "ahsoka"
+  ],
+  "TWI-111": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-112": [
+    "the-clone-wars"
+  ],
+  "TWI-113": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-114": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-115": [
+    "the-clone-wars"
+  ],
+  "TWI-116": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-117": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-118": [
+    "the-clone-wars"
+  ],
+  "TWI-119": [],
+  "TWI-120": [],
+  "TWI-121": [
+    "the-clone-wars"
+  ],
+  "TWI-122": [],
+  "TWI-123": [],
+  "TWI-124": [],
+  "TWI-125": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-126": [],
+  "TWI-127": [],
+  "TWI-128": [],
+  "TWI-129": [
+    "the-clone-wars"
+  ],
+  "TWI-130": [
+    "the-clone-wars"
+  ],
+  "TWI-131": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-132": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-133": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-134": [
+    "the-clone-wars"
+  ],
+  "TWI-135": [
+    "episode-1-phantom-menace"
+  ],
+  "TWI-136": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-137": [
+    "the-clone-wars"
+  ],
+  "TWI-138": [
+    "tales-of-the-jedi",
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-139": [],
+  "TWI-140": [],
+  "TWI-141": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-142": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-143": [
+    "rogue-one"
+  ],
+  "TWI-144": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "TWI-145": [
+    "the-clone-wars"
+  ],
+  "TWI-146": [
+    "the-clone-wars"
+  ],
+  "TWI-147": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-148": [
+    "the-clone-wars"
+  ],
+  "TWI-149": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-150": [
+    "the-clone-wars",
+    "andor"
+  ],
+  "TWI-151": [
+    "the-clone-wars"
+  ],
+  "TWI-152": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-153": [],
+  "TWI-154": [
+    "aftermath-trilogy"
+  ],
+  "TWI-155": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-156": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-157": [
+    "the-clone-wars"
+  ],
+  "TWI-158": [
+    "the-clone-wars"
+  ],
+  "TWI-159": [
+    "the-clone-wars"
+  ],
+  "TWI-160": [
+    "the-clone-wars"
+  ],
+  "TWI-161": [
+    "the-clone-wars"
+  ],
+  "TWI-162": [
+    "the-clone-wars"
+  ],
+  "TWI-163": [
+    "the-clone-wars"
+  ],
+  "TWI-164": [
+    "the-clone-wars"
+  ],
+  "TWI-165": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-166": [
+    "the-clone-wars",
+    "episode-1-phantom-menace"
+  ],
+  "TWI-167": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-168": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "TWI-169": [
+    "the-clone-wars"
+  ],
+  "TWI-170": [],
+  "TWI-171": [],
+  "TWI-172": [],
+  "TWI-173": [
+    "the-clone-wars"
+  ],
+  "TWI-174": [],
+  "TWI-175": [],
+  "TWI-176": [],
+  "TWI-177": [],
+  "TWI-178": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-179": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-180": [
+    "the-clone-wars"
+  ],
+  "TWI-181": [
+    "the-clone-wars"
+  ],
+  "TWI-182": [
+    "the-clone-wars"
+  ],
+  "TWI-183": [
+    "the-clone-wars"
+  ],
+  "TWI-184": [
+    "the-clone-wars"
+  ],
+  "TWI-185": [
+    "the-clone-wars-movie",
+    "the-clone-wars"
+  ],
+  "TWI-186": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-187": [
+    "the-clone-wars"
+  ],
+  "TWI-188": [
+    "the-clone-wars"
+  ],
+  "TWI-189": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-190": [],
+  "TWI-191": [
+    "the-clone-wars"
+  ],
+  "TWI-192": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones"
+  ],
+  "TWI-193": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-194": [
+    "the-clone-wars"
+  ],
+  "TWI-195": [
+    "rebels"
+  ],
+  "TWI-196": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-197": [
+    "the-clone-wars"
+  ],
+  "TWI-198": [
+    "solo"
+  ],
+  "TWI-199": [],
+  "TWI-200": [],
+  "TWI-201": [],
+  "TWI-202": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-203": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-204": [],
+  "TWI-205": [
+    "the-clone-wars"
+  ],
+  "TWI-206": [
+    "the-clone-wars"
+  ],
+  "TWI-207": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-208": [
+    "the-clone-wars"
+  ],
+  "TWI-209": [
+    "episode-3-revenge-of-the-sith",
+    "the-bad-batch"
+  ],
+  "TWI-210": [
+    "the-clone-wars"
+  ],
+  "TWI-211": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-212": [],
+  "TWI-213": [
+    "the-clone-wars"
+  ],
+  "TWI-214": [
+    "the-clone-wars"
+  ],
+  "TWI-215": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-216": [
+    "the-clone-wars"
+  ],
+  "TWI-217": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-218": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-219": [],
+  "TWI-220": [],
+  "TWI-221": [],
+  "TWI-222": [
+    "the-clone-wars"
+  ],
+  "TWI-223": [
+    "the-clone-wars"
+  ],
+  "TWI-224": [],
+  "TWI-225": [
+    "episode-1-phantom-menace"
+  ],
+  "TWI-226": [],
+  "TWI-227": [],
+  "TWI-228": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-229": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-230": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-231": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-232": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-233": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-234": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-235": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-236": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "TWI-237": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "TWI-238": [],
+  "TWI-239": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-240": [
+    "the-clone-wars"
+  ],
+  "TWI-241": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "TWI-242": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-243": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "TWI-244": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-245": [
+    "the-clone-wars"
+  ],
+  "TWI-246": [
+    "the-clone-wars"
+  ],
+  "TWI-247": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-248": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "TWI-249": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "TWI-250": [
+    "the-clone-wars"
+  ],
+  "TWI-251": [
+    "the-clone-wars"
+  ],
+  "TWI-252": [
+    "the-clone-wars"
+  ],
+  "TWI-253": [
+    "the-clone-wars"
+  ],
+  "TWI-254": [],
+  "TWI-255": [
+    "the-clone-wars"
+  ],
+  "TWI-256": [],
+  "TWI-257": [],
+  "JTL-001": [
+    "the-clone-wars",
+    "the-bad-batch",
+    "tales-of-the-underworld"
+  ],
+  "JTL-T01": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-002": [
+    "rebels",
+    "ahsoka",
+    "thrawn-canon"
+  ],
+  "JTL-T02": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-T03": [],
+  "JTL-003": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-004": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-T04": [],
+  "JTL-005": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-006": [
+    "episode-4-a-new-hope",
+    "rebels"
+  ],
+  "JTL-007": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-008": [
+    "episode-6-return-of-the-jedi",
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-009": [
+    "episode-5-empire-strikes-back",
+    "episode-2-attack-of-the-clones"
+  ],
+  "JTL-010": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-011": [
+    "resistance"
+  ],
+  "JTL-012": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-013": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-014": [
+    "the-clone-wars"
+  ],
+  "JTL-015": [
+    "solo"
+  ],
+  "JTL-016": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-017": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-018": [
+    "resistance"
+  ],
+  "JTL-019": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-020": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-021": [
+    "resistance"
+  ],
+  "JTL-022": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-023": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones"
+  ],
+  "JTL-024": [
+    "rogue-one"
+  ],
+  "JTL-025": [
+    "episode-7-force-awakens"
+  ],
+  "JTL-026": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-027": [
+    "squadrons",
+    "alphabet-squadron"
+  ],
+  "JTL-028": [
+    "the-clone-wars"
+  ],
+  "JTL-029": [
+    "rebels"
+  ],
+  "JTL-030": [
+    "episode-4-a-new-hope",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "JTL-031": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "JTL-032": [
+    "rogue-one"
+  ],
+  "JTL-033": [
+    "alphabet-squadron"
+  ],
+  "JTL-034": [
+    "episode-6-return-of-the-jedi",
+    "squadrons"
+  ],
+  "JTL-035": [
+    "resistance"
+  ],
+  "JTL-036": [
+    "battlefront-2"
+  ],
+  "JTL-037": [
+    "the-clone-wars"
+  ],
+  "JTL-038": [
+    "battlefront-2"
+  ],
+  "JTL-039": [
+    "rebels",
+    "ahsoka",
+    "thrawn-canon"
+  ],
+  "JTL-040": [
+    "rebels"
+  ],
+  "JTL-041": [
+    "darth-vader-comics"
+  ],
+  "JTL-042": [],
+  "JTL-043": [],
+  "JTL-044": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-045": [
+    "rebels",
+    "ahsoka",
+    "squadrons"
+  ],
+  "JTL-046": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-047": [
+    "the-clone-wars",
+    "the-clone-wars-movie"
+  ],
+  "JTL-048": [
+    "andor",
+    "rogue-one"
+  ],
+  "JTL-049": [
+    "solo"
+  ],
+  "JTL-050": [
+    "rebels"
+  ],
+  "JTL-051": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-052": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-053": [
+    "rebels",
+    "rogue-one",
+    "ahsoka"
+  ],
+  "JTL-054": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-055": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-056": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "JTL-057": [],
+  "JTL-058": [
+    "rebels",
+    "solo"
+  ],
+  "JTL-059": [
+    "andor"
+  ],
+  "JTL-060": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-061": [
+    "episode-1-phantom-menace"
+  ],
+  "JTL-062": [
+    "the-clone-wars"
+  ],
+  "JTL-063": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-064": [
+    "the-bad-batch"
+  ],
+  "JTL-065": [],
+  "JTL-066": [
+    "the-clone-wars"
+  ],
+  "JTL-067": [
+    "rebels"
+  ],
+  "JTL-068": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-069": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-070": [
+    "rogue-one"
+  ],
+  "JTL-071": [
+    "rebels",
+    "episode-4-a-new-hope"
+  ],
+  "JTL-072": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-073": [],
+  "JTL-074": [
+    "rogue-one"
+  ],
+  "JTL-075": [],
+  "JTL-076": [],
+  "JTL-077": [],
+  "JTL-078": [],
+  "JTL-079": [],
+  "JTL-080": [
+    "solo",
+    "rebels"
+  ],
+  "JTL-081": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-082": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-083": [],
+  "JTL-084": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-085": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-086": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-087": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-088": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-089": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-090": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-091": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-092": [],
+  "JTL-093": [
+    "episode-6-return-of-the-jedi",
+    "episode-7-force-awakens"
+  ],
+  "JTL-094": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-095": [
+    "rebels"
+  ],
+  "JTL-096": [
+    "rogue-one"
+  ],
+  "JTL-097": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-098": [
+    "episode-7-force-awakens",
+    "episode-9-rise-of-skywalker",
+    "aftermath-trilogy"
+  ],
+  "JTL-099": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-100": [
+    "episode-7-force-awakens"
+  ],
+  "JTL-101": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-102": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-103": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-104": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-105": [
+    "squadrons",
+    "alphabet-squadron"
+  ],
+  "JTL-106": [],
+  "JTL-107": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-108": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-109": [
+    "resistance"
+  ],
+  "JTL-110": [
+    "the-clone-wars"
+  ],
+  "JTL-111": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-112": [
+    "the-mandalorian"
+  ],
+  "JTL-113": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-114": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-115": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-116": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-117": [
+    "rogue-one"
+  ],
+  "JTL-118": [
+    "squadrons"
+  ],
+  "JTL-119": [
+    "rebels"
+  ],
+  "JTL-120": [],
+  "JTL-121": [],
+  "JTL-122": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-123": [],
+  "JTL-124": [],
+  "JTL-125": [],
+  "JTL-126": [],
+  "JTL-127": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-128": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-129": [],
+  "JTL-130": [],
+  "JTL-131": [],
+  "JTL-132": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-133": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-134": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-135": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-136": [
+    "rebels"
+  ],
+  "JTL-137": [
+    "resistance"
+  ],
+  "JTL-138": [
+    "squadrons"
+  ],
+  "JTL-139": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "JTL-140": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-141": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-142": [
+    "episode-4-a-new-hope",
+    "rebels"
+  ],
+  "JTL-143": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-144": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-145": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-146": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-147": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "JTL-148": [
+    "squadrons"
+  ],
+  "JTL-149": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-150": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-151": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-152": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-153": [
+    "rogue-one",
+    "rebels"
+  ],
+  "JTL-154": [
+    "rogue-one"
+  ],
+  "JTL-155": [
+    "episode-7-force-awakens",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-156": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-157": [
+    "the-mandalorian",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-158": [
+    "episode-3-revenge-of-the-sith",
+    "the-bad-batch"
+  ],
+  "JTL-159": [
+    "resistance"
+  ],
+  "JTL-160": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-161": [
+    "the-clone-wars"
+  ],
+  "JTL-162": [
+    "the-clone-wars"
+  ],
+  "JTL-163": [
+    "rebels"
+  ],
+  "JTL-164": [
+    "the-clone-wars",
+    "rebels",
+    "the-bad-batch"
+  ],
+  "JTL-165": [],
+  "JTL-166": [],
+  "JTL-167": [
+    "rogue-one"
+  ],
+  "JTL-168": [
+    "rogue-one",
+    "andor"
+  ],
+  "JTL-169": [
+    "rebels"
+  ],
+  "JTL-170": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars",
+    "the-mandalorian"
+  ],
+  "JTL-171": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-172": [],
+  "JTL-173": [],
+  "JTL-174": [],
+  "JTL-175": [],
+  "JTL-176": [],
+  "JTL-177": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-178": [],
+  "JTL-179": [],
+  "JTL-180": [],
+  "JTL-181": [],
+  "JTL-182": [],
+  "JTL-183": [
+    "the-clone-wars"
+  ],
+  "JTL-184": [],
+  "JTL-185": [
+    "the-clone-wars",
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-186": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-187": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "JTL-188": [
+    "the-mandalorian"
+  ],
+  "JTL-189": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-190": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "JTL-191": [
+    "the-clone-wars"
+  ],
+  "JTL-192": [
+    "solo",
+    "crimson-climb"
+  ],
+  "JTL-193": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-194": [],
+  "JTL-195": [
+    "the-clone-wars"
+  ],
+  "JTL-196": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-197": [
+    "episode-1-phantom-menace"
+  ],
+  "JTL-198": [
+    "resistance"
+  ],
+  "JTL-199": [
+    "episode-6-return-of-the-jedi",
+    "alphabet-squadron"
+  ],
+  "JTL-200": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-201": [
+    "rebels",
+    "ahsoka"
+  ],
+  "JTL-202": [
+    "episode-7-force-awakens"
+  ],
+  "JTL-203": [
+    "episode-5-empire-strikes-back",
+    "episode-4-a-new-hope"
+  ],
+  "JTL-204": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-205": [],
+  "JTL-206": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-207": [],
+  "JTL-208": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-209": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-210": [
+    "the-mandalorian"
+  ],
+  "JTL-211": [],
+  "JTL-212": [
+    "the-clone-wars"
+  ],
+  "JTL-213": [
+    "episode-7-force-awakens"
+  ],
+  "JTL-214": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-215": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-216": [],
+  "JTL-217": [],
+  "JTL-218": [],
+  "JTL-219": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "JTL-220": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-221": [
+    "solo"
+  ],
+  "JTL-222": [],
+  "JTL-223": [
+    "the-mandalorian"
+  ],
+  "JTL-224": [],
+  "JTL-225": [
+    "andor"
+  ],
+  "JTL-226": [
+    "episode-1-phantom-menace"
+  ],
+  "JTL-227": [],
+  "JTL-228": [],
+  "JTL-229": [],
+  "JTL-230": [],
+  "JTL-231": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "solo"
+  ],
+  "JTL-232": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-233": [],
+  "JTL-234": [],
+  "JTL-235": [],
+  "JTL-236": [
+    "episode-7-force-awakens",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-237": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "JTL-238": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-239": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-240": [
+    "episode-5-empire-strikes-back",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "JTL-241": [
+    "the-clone-wars",
+    "the-book-of-boba-fett"
+  ],
+  "JTL-242": [
+    "rogue-one"
+  ],
+  "JTL-243": [
+    "rebels",
+    "squadrons"
+  ],
+  "JTL-244": [
+    "episode-4-a-new-hope"
+  ],
+  "JTL-245": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "episode-4-a-new-hope"
+  ],
+  "JTL-246": [],
+  "JTL-247": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "JTL-248": [
+    "episode-8-last-jedi"
+  ],
+  "JTL-249": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-250": [
+    "rebels"
+  ],
+  "JTL-251": [
+    "the-clone-wars"
+  ],
+  "JTL-252": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "JTL-253": [],
+  "JTL-254": [],
+  "JTL-255": [],
+  "JTL-256": [
+    "episode-1-phantom-menace",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "JTL-257": [
+    "rebels",
+    "the-mandalorian"
+  ],
+  "JTL-258": [
+    "episode-4-a-new-hope",
+    "solo"
+  ],
+  "JTL-259": [
+    "episode-5-empire-strikes-back"
+  ],
+  "JTL-260": [
+    "rogue-one",
+    "episode-4-a-new-hope"
+  ],
+  "JTL-261": [],
+  "JTL-262": [],
+  "LOF-T01": [],
+  "LOF-001": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-002": [
+    "the-clone-wars"
+  ],
+  "LOF-T02": [],
+  "LOF-003": [
+    "ahsoka",
+    "the-mandalorian"
+  ],
+  "LOF-T03": [],
+  "LOF-004": [
+    "rebels"
+  ],
+  "LOF-005": [
+    "ahsoka",
+    "the-mandalorian",
+    "tales-of-the-empire"
+  ],
+  "LOF-006": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "LOF-007": [
+    "high-republic-books"
+  ],
+  "LOF-008": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-009": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-010": [
+    "obi-wan-kenobi"
+  ],
+  "LOF-011": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-012": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-013": [
+    "the-clone-wars",
+    "tales-of-the-empire"
+  ],
+  "LOF-014": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "LOF-015": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "LOF-016": [
+    "episode-1-phantom-menace",
+    "tales-of-the-jedi"
+  ],
+  "LOF-017": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-018": [
+    "episode-3-revenge-of-the-sith",
+    "episode-2-attack-of-the-clones"
+  ],
+  "LOF-019": [
+    "rebels"
+  ],
+  "LOF-020": [
+    "the-clone-wars",
+    "jedi-fallen-order"
+  ],
+  "LOF-021": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones"
+  ],
+  "LOF-022": [
+    "the-clone-wars"
+  ],
+  "LOF-023": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-024": [
+    "high-republic-books"
+  ],
+  "LOF-025": [
+    "rebels"
+  ],
+  "LOF-026": [
+    "rogue-one",
+    "obi-wan-kenobi",
+    "darth-vader-comics"
+  ],
+  "LOF-027": [
+    "jedi-fallen-order"
+  ],
+  "LOF-028": [
+    "jedi-fallen-order"
+  ],
+  "LOF-029": [
+    "the-clone-wars",
+    "jedi-fallen-order"
+  ],
+  "LOF-030": [
+    "rogue-one"
+  ],
+  "LOF-031": [
+    "the-clone-wars"
+  ],
+  "LOF-032": [
+    "the-mandalorian"
+  ],
+  "LOF-033": [
+    "high-republic-books"
+  ],
+  "LOF-034": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-035": [
+    "the-clone-wars"
+  ],
+  "LOF-036": [
+    "the-clone-wars"
+  ],
+  "LOF-037": [
+    "rebels"
+  ],
+  "LOF-038": [
+    "the-clone-wars"
+  ],
+  "LOF-039": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-040": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-041": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-042": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-043": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-044": [
+    "rebels"
+  ],
+  "LOF-045": [
+    "tales-of-the-jedi",
+    "episode-1-phantom-menace"
+  ],
+  "LOF-046": [
+    "rebels",
+    "ahsoka"
+  ],
+  "LOF-047": [
+    "ahsoka"
+  ],
+  "LOF-048": [],
+  "LOF-049": [],
+  "LOF-050": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-051": [
+    "the-clone-wars",
+    "rebels",
+    "jedi-fallen-order"
+  ],
+  "LOF-052": [
+    "the-clone-wars",
+    "tales-of-the-jedi"
+  ],
+  "LOF-053": [
+    "episode-7-force-awakens",
+    "episode-4-a-new-hope"
+  ],
+  "LOF-054": [],
+  "LOF-055": [
+    "rebels"
+  ],
+  "LOF-056": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-057": [
+    "episode-4-a-new-hope",
+    "obi-wan-kenobi"
+  ],
+  "LOF-058": [
+    "rogue-one"
+  ],
+  "LOF-059": [
+    "the-clone-wars",
+    "jedi-fallen-order",
+    "ahsoka"
+  ],
+  "LOF-060": [
+    "the-clone-wars"
+  ],
+  "LOF-061": [],
+  "LOF-062": [
+    "the-mandalorian"
+  ],
+  "LOF-063": [
+    "jedi-fallen-order"
+  ],
+  "LOF-064": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-065": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones"
+  ],
+  "LOF-066": [
+    "the-clone-wars",
+    "ahsoka"
+  ],
+  "LOF-067": [
+    "rogue-one"
+  ],
+  "LOF-068": [
+    "andor"
+  ],
+  "LOF-069": [
+    "rebels",
+    "ahsoka"
+  ],
+  "LOF-070": [
+    "the-clone-wars"
+  ],
+  "LOF-071": [
+    "jedi-fallen-order"
+  ],
+  "LOF-072": [
+    "the-clone-wars"
+  ],
+  "LOF-073": [
+    "the-mandalorian"
+  ],
+  "LOF-074": [],
+  "LOF-075": [
+    "the-mandalorian",
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-076": [],
+  "LOF-077": [],
+  "LOF-078": [],
+  "LOF-079": [
+    "the-clone-wars"
+  ],
+  "LOF-080": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-081": [
+    "episode-9-rise-of-skywalker",
+    "knights-of-the-old-republic"
+  ],
+  "LOF-082": [
+    "rogue-one",
+    "darth-vader-comics"
+  ],
+  "LOF-083": [
+    "ahsoka"
+  ],
+  "LOF-084": [
+    "episode-7-force-awakens",
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-085": [
+    "episode-8-last-jedi",
+    "the-mandalorian"
+  ],
+  "LOF-086": [
+    "high-republic-books"
+  ],
+  "LOF-087": [
+    "rebels"
+  ],
+  "LOF-088": [
+    "ahsoka"
+  ],
+  "LOF-089": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-090": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "LOF-091": [],
+  "LOF-092": [
+    "the-clone-wars"
+  ],
+  "LOF-093": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "LOF-094": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-095": [
+    "episode-7-force-awakens"
+  ],
+  "LOF-096": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-097": [
+    "episode-1-phantom-menace",
+    "the-clone-wars",
+    "darth-vader-comics"
+  ],
+  "LOF-098": [
+    "episode-5-empire-strikes-back",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-099": [
+    "the-clone-wars"
+  ],
+  "LOF-100": [
+    "the-mandalorian"
+  ],
+  "LOF-101": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-102": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-103": [
+    "obi-wan-kenobi"
+  ],
+  "LOF-104": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-105": [
+    "episode-1-phantom-menace",
+    "the-clone-wars",
+    "high-republic-books"
+  ],
+  "LOF-106": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "LOF-107": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LOF-108": [
+    "episode-6-return-of-the-jedi",
+    "aftermath-trilogy"
+  ],
+  "LOF-109": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-110": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "LOF-111": [
+    "episode-7-force-awakens"
+  ],
+  "LOF-112": [],
+  "LOF-113": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "LOF-114": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-115": [
+    "the-clone-wars"
+  ],
+  "LOF-116": [],
+  "LOF-117": [
+    "the-clone-wars"
+  ],
+  "LOF-118": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-119": [
+    "rebels",
+    "ahsoka"
+  ],
+  "LOF-120": [
+    "the-clone-wars"
+  ],
+  "LOF-121": [
+    "rebels",
+    "ahsoka"
+  ],
+  "LOF-122": [
+    "battlefront-2",
+    "episode-8-last-jedi"
+  ],
+  "LOF-123": [],
+  "LOF-124": [],
+  "LOF-125": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-126": [],
+  "LOF-127": [],
+  "LOF-128": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-129": [
+    "aftermath-trilogy"
+  ],
+  "LOF-130": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-131": [
+    "high-republic-books"
+  ],
+  "LOF-132": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "LOF-133": [
+    "jedi-fallen-order",
+    "jedi-survivor",
+    "obi-wan-kenobi"
+  ],
+  "LOF-134": [
+    "the-clone-wars"
+  ],
+  "LOF-135": [
+    "obi-wan-kenobi"
+  ],
+  "LOF-136": [
+    "the-acolyte"
+  ],
+  "LOF-137": [
+    "the-clone-wars"
+  ],
+  "LOF-138": [
+    "rebels",
+    "knights-of-the-old-republic"
+  ],
+  "LOF-139": [],
+  "LOF-140": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "LOF-141": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-142": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "LOF-143": [
+    "rebels"
+  ],
+  "LOF-144": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "LOF-145": [],
+  "LOF-146": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-147": [
+    "the-clone-wars"
+  ],
+  "LOF-148": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-149": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "LOF-150": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-151": [],
+  "LOF-152": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-153": [
+    "the-mandalorian"
+  ],
+  "LOF-154": [
+    "the-clone-wars"
+  ],
+  "LOF-155": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-156": [
+    "the-clone-wars"
+  ],
+  "LOF-157": [],
+  "LOF-158": [
+    "the-clone-wars",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-159": [
+    "obi-wan-kenobi",
+    "jedi-fallen-order"
+  ],
+  "LOF-160": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "LOF-161": [
+    "knights-of-the-old-republic",
+    "the-clone-wars"
+  ],
+  "LOF-162": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "LOF-163": [
+    "the-clone-wars"
+  ],
+  "LOF-164": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-165": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "LOF-166": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "LOF-167": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-168": [
+    "episode-7-force-awakens"
+  ],
+  "LOF-169": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-170": [
+    "rebels"
+  ],
+  "LOF-171": [],
+  "LOF-172": [],
+  "LOF-173": [],
+  "LOF-174": [],
+  "LOF-175": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-176": [],
+  "LOF-177": [],
+  "LOF-178": [],
+  "LOF-179": [
+    "the-clone-wars",
+    "episode-1-phantom-menace"
+  ],
+  "LOF-180": [],
+  "LOF-181": [
+    "the-clone-wars"
+  ],
+  "LOF-182": [
+    "high-republic-books"
+  ],
+  "LOF-183": [
+    "ahsoka"
+  ],
+  "LOF-184": [
+    "jedi-fallen-order"
+  ],
+  "LOF-185": [
+    "ahsoka"
+  ],
+  "LOF-186": [
+    "high-republic-books"
+  ],
+  "LOF-187": [
+    "jedi-survivor",
+    "the-acolyte"
+  ],
+  "LOF-188": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LOF-189": [],
+  "LOF-190": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-191": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "LOF-192": [
+    "episode-1-phantom-menace",
+    "the-mandalorian"
+  ],
+  "LOF-193": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-194": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-195": [
+    "high-republic-books",
+    "the-acolyte"
+  ],
+  "LOF-196": [
+    "knights-of-the-old-republic",
+    "the-clone-wars"
+  ],
+  "LOF-197": [
+    "the-clone-wars"
+  ],
+  "LOF-198": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "LOF-199": [
+    "the-bad-batch",
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "LOF-200": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-201": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-202": [
+    "episode-4-a-new-hope"
+  ],
+  "LOF-203": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-204": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-205": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-206": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LOF-207": [
+    "rebels",
+    "ahsoka"
+  ],
+  "LOF-208": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-209": [
+    "the-book-of-boba-fett",
+    "the-mandalorian"
+  ],
+  "LOF-210": [
+    "jedi-fallen-order"
+  ],
+  "LOF-211": [
+    "tales-of-the-jedi"
+  ],
+  "LOF-212": [],
+  "LOF-213": [
+    "high-republic-books"
+  ],
+  "LOF-214": [],
+  "LOF-215": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-216": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LOF-217": [
+    "jedi-fallen-order",
+    "episode-7-force-awakens"
+  ],
+  "LOF-218": [],
+  "LOF-219": [
+    "jedi-fallen-order",
+    "the-clone-wars"
+  ],
+  "LOF-220": [],
+  "LOF-221": [
+    "episode-4-a-new-hope"
+  ],
+  "LOF-222": [],
+  "LOF-223": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-224": [],
+  "LOF-225": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-226": [],
+  "LOF-227": [],
+  "LOF-228": [],
+  "LOF-229": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-230": [],
+  "LOF-231": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "LOF-232": [
+    "episode-4-a-new-hope"
+  ],
+  "LOF-233": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-234": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-235": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "LOF-236": [
+    "the-clone-wars",
+    "ahsoka"
+  ],
+  "LOF-237": [
+    "the-clone-wars"
+  ],
+  "LOF-238": [
+    "knights-of-the-old-republic"
+  ],
+  "LOF-239": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "LOF-240": [
+    "rebels"
+  ],
+  "LOF-241": [],
+  "LOF-242": [
+    "obi-wan-kenobi"
+  ],
+  "LOF-243": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-244": [
+    "high-republic-books",
+    "the-acolyte"
+  ],
+  "LOF-245": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-246": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "LOF-247": [
+    "episode-1-phantom-menace"
+  ],
+  "LOF-248": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars",
+    "darth-vader-comics"
+  ],
+  "LOF-249": [
+    "episode-4-a-new-hope"
+  ],
+  "LOF-250": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "LOF-251": [
+    "rogue-one"
+  ],
+  "LOF-252": [
+    "the-clone-wars"
+  ],
+  "LOF-253": [
+    "high-republic-books"
+  ],
+  "LOF-254": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-255": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-256": [
+    "episode-8-last-jedi"
+  ],
+  "LOF-257": [
+    "episode-6-return-of-the-jedi",
+    "the-mandalorian"
+  ],
+  "LOF-258": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "LOF-259": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones"
+  ],
+  "LOF-260": [
+    "the-clone-wars"
+  ],
+  "LOF-261": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LOF-262": [],
+  "LOF-263": [],
+  "LOF-264": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-001": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-T01": [],
+  "SEC-T02": [],
+  "SEC-002": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-003": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "SEC-004": [
+    "aftermath-trilogy"
+  ],
+  "SEC-005": [
+    "the-clone-wars"
+  ],
+  "SEC-006": [
+    "andor",
+    "rebels"
+  ],
+  "SEC-007": [
+    "solo",
+    "crimson-climb"
+  ],
+  "SEC-008": [
+    "episode-3-revenge-of-the-sith",
+    "andor",
+    "rogue-one"
+  ],
+  "SEC-009": [
+    "andor",
+    "rebels",
+    "rogue-one"
+  ],
+  "SEC-010": [
+    "andor"
+  ],
+  "SEC-011": [
+    "rebels",
+    "thrawn-canon"
+  ],
+  "SEC-012": [
+    "andor"
+  ],
+  "SEC-013": [
+    "andor"
+  ],
+  "SEC-014": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "darth-vader-comics"
+  ],
+  "SEC-015": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-016": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "SEC-017": [
+    "episode-1-phantom-menace",
+    "darth-vader-comics"
+  ],
+  "SEC-018": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-019": [
+    "andor"
+  ],
+  "SEC-020": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "SEC-021": [
+    "episode-7-force-awakens"
+  ],
+  "SEC-022": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-023": [
+    "andor"
+  ],
+  "SEC-024": [
+    "andor"
+  ],
+  "SEC-025": [
+    "the-mandalorian"
+  ],
+  "SEC-026": [
+    "the-bad-batch"
+  ],
+  "SEC-027": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-028": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-029": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-030": [
+    "rogue-one",
+    "andor",
+    "the-mandalorian"
+  ],
+  "SEC-031": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-032": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "SEC-033": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-034": [
+    "the-clone-wars",
+    "the-bad-batch",
+    "the-book-of-boba-fett"
+  ],
+  "SEC-035": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-036": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-037": [
+    "andor",
+    "solo"
+  ],
+  "SEC-038": [],
+  "SEC-039": [],
+  "SEC-040": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-041": [
+    "aftermath-trilogy"
+  ],
+  "SEC-042": [
+    "andor"
+  ],
+  "SEC-043": [
+    "andor"
+  ],
+  "SEC-044": [
+    "aftermath-trilogy"
+  ],
+  "SEC-045": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "SEC-046": [
+    "rogue-one"
+  ],
+  "SEC-047": [
+    "the-clone-wars"
+  ],
+  "SEC-048": [
+    "the-clone-wars"
+  ],
+  "SEC-049": [
+    "resistance"
+  ],
+  "SEC-050": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-051": [
+    "the-mandalorian"
+  ],
+  "SEC-052": [],
+  "SEC-053": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-054": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-055": [
+    "andor"
+  ],
+  "SEC-056": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-057": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-058": [],
+  "SEC-059": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-060": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "SEC-061": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-062": [
+    "the-clone-wars"
+  ],
+  "SEC-063": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "SEC-064": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-065": [
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "SEC-066": [
+    "episode-4-a-new-hope",
+    "rebels"
+  ],
+  "SEC-067": [
+    "the-clone-wars"
+  ],
+  "SEC-068": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-069": [],
+  "SEC-070": [],
+  "SEC-071": [],
+  "SEC-072": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-073": [
+    "andor"
+  ],
+  "SEC-074": [
+    "the-clone-wars"
+  ],
+  "SEC-075": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-076": [
+    "the-clone-wars"
+  ],
+  "SEC-077": [],
+  "SEC-078": [
+    "high-republic-books"
+  ],
+  "SEC-079": [
+    "the-clone-wars"
+  ],
+  "SEC-080": [
+    "the-mandalorian"
+  ],
+  "SEC-081": [
+    "andor"
+  ],
+  "SEC-082": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-083": [
+    "andor",
+    "rebels"
+  ],
+  "SEC-084": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-085": [
+    "the-bad-batch"
+  ],
+  "SEC-086": [
+    "the-bad-batch"
+  ],
+  "SEC-087": [
+    "andor"
+  ],
+  "SEC-088": [
+    "solo"
+  ],
+  "SEC-089": [
+    "andor"
+  ],
+  "SEC-090": [
+    "rogue-one",
+    "andor"
+  ],
+  "SEC-091": [
+    "the-clone-wars"
+  ],
+  "SEC-092": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-093": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-094": [
+    "the-clone-wars"
+  ],
+  "SEC-095": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-096": [
+    "the-clone-wars"
+  ],
+  "SEC-097": [],
+  "SEC-098": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-099": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-100": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-101": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-102": [],
+  "SEC-103": [
+    "episode-6-return-of-the-jedi",
+    "rogue-one"
+  ],
+  "SEC-104": [],
+  "SEC-105": [],
+  "SEC-106": [],
+  "SEC-107": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-108": [],
+  "SEC-109": [],
+  "SEC-110": [
+    "episode-4-a-new-hope",
+    "the-bad-batch"
+  ],
+  "SEC-111": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-112": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars",
+    "the-bad-batch"
+  ],
+  "SEC-113": [
+    "the-bad-batch"
+  ],
+  "SEC-114": [
+    "andor"
+  ],
+  "SEC-115": [
+    "the-clone-wars"
+  ],
+  "SEC-116": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-117": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-118": [
+    "the-clone-wars"
+  ],
+  "SEC-119": [
+    "the-clone-wars"
+  ],
+  "SEC-120": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-121": [
+    "solo"
+  ],
+  "SEC-122": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-123": [],
+  "SEC-124": [
+    "the-clone-wars"
+  ],
+  "SEC-125": [],
+  "SEC-126": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-127": [
+    "the-clone-wars"
+  ],
+  "SEC-128": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-129": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-130": [
+    "andor"
+  ],
+  "SEC-131": [],
+  "SEC-132": [
+    "andor",
+    "rogue-one"
+  ],
+  "SEC-133": [
+    "andor"
+  ],
+  "SEC-134": [],
+  "SEC-135": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-136": [
+    "rebels",
+    "thrawn-canon"
+  ],
+  "SEC-137": [
+    "solo",
+    "crimson-climb"
+  ],
+  "SEC-138": [],
+  "SEC-139": [
+    "the-clone-wars"
+  ],
+  "SEC-140": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "SEC-141": [
+    "resistance"
+  ],
+  "SEC-142": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-143": [
+    "the-bad-batch"
+  ],
+  "SEC-144": [],
+  "SEC-145": [],
+  "SEC-146": [
+    "andor"
+  ],
+  "SEC-147": [
+    "rebels",
+    "ahsoka"
+  ],
+  "SEC-148": [
+    "andor"
+  ],
+  "SEC-149": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "SEC-150": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-151": [
+    "resistance"
+  ],
+  "SEC-152": [
+    "rogue-one",
+    "episode-4-a-new-hope"
+  ],
+  "SEC-153": [
+    "andor"
+  ],
+  "SEC-154": [],
+  "SEC-155": [
+    "rebels"
+  ],
+  "SEC-156": [
+    "andor"
+  ],
+  "SEC-157": [
+    "andor"
+  ],
+  "SEC-158": [
+    "andor"
+  ],
+  "SEC-159": [
+    "the-clone-wars",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "SEC-160": [],
+  "SEC-161": [],
+  "SEC-162": [
+    "the-bad-batch"
+  ],
+  "SEC-163": [],
+  "SEC-164": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-165": [
+    "rebels"
+  ],
+  "SEC-166": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-167": [
+    "the-clone-wars"
+  ],
+  "SEC-168": [
+    "the-clone-wars"
+  ],
+  "SEC-169": [
+    "the-clone-wars"
+  ],
+  "SEC-170": [
+    "solo"
+  ],
+  "SEC-171": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-172": [
+    "andor"
+  ],
+  "SEC-173": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "SEC-174": [
+    "rogue-one",
+    "andor",
+    "rebels"
+  ],
+  "SEC-175": [],
+  "SEC-176": [],
+  "SEC-177": [],
+  "SEC-178": [],
+  "SEC-179": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-180": [
+    "andor"
+  ],
+  "SEC-181": [
+    "andor"
+  ],
+  "SEC-182": [
+    "the-clone-wars"
+  ],
+  "SEC-183": [],
+  "SEC-184": [
+    "andor",
+    "rebels"
+  ],
+  "SEC-185": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "SEC-186": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-187": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-188": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-189": [
+    "the-mandalorian"
+  ],
+  "SEC-190": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-191": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-192": [
+    "rogue-one"
+  ],
+  "SEC-193": [
+    "rebels",
+    "ahsoka",
+    "thrawn-canon"
+  ],
+  "SEC-194": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-195": [],
+  "SEC-196": [],
+  "SEC-197": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-198": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-199": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-200": [
+    "the-clone-wars",
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-201": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-202": [
+    "rebels",
+    "andor"
+  ],
+  "SEC-203": [
+    "obi-wan-kenobi"
+  ],
+  "SEC-204": [
+    "resistance"
+  ],
+  "SEC-205": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-206": [
+    "the-clone-wars"
+  ],
+  "SEC-207": [
+    "rogue-one"
+  ],
+  "SEC-208": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "SEC-209": [
+    "the-mandalorian"
+  ],
+  "SEC-210": [
+    "andor"
+  ],
+  "SEC-211": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-212": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-213": [
+    "episode-6-return-of-the-jedi",
+    "rebels"
+  ],
+  "SEC-214": [
+    "episode-4-a-new-hope",
+    "obi-wan-kenobi"
+  ],
+  "SEC-215": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "SEC-216": [
+    "andor"
+  ],
+  "SEC-217": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-218": [
+    "rebels"
+  ],
+  "SEC-219": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-220": [],
+  "SEC-221": [],
+  "SEC-222": [],
+  "SEC-223": [
+    "the-clone-wars"
+  ],
+  "SEC-224": [
+    "andor"
+  ],
+  "SEC-225": [
+    "resistance"
+  ],
+  "SEC-226": [],
+  "SEC-227": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-228": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-229": [],
+  "SEC-230": [],
+  "SEC-231": [],
+  "SEC-232": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-233": [],
+  "SEC-234": [
+    "episode-1-phantom-menace"
+  ],
+  "SEC-235": [],
+  "SEC-236": [],
+  "SEC-237": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "SEC-238": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-239": [
+    "episode-5-empire-strikes-back"
+  ],
+  "SEC-240": [
+    "the-clone-wars"
+  ],
+  "SEC-241": [
+    "the-clone-wars"
+  ],
+  "SEC-242": [
+    "the-mandalorian"
+  ],
+  "SEC-243": [
+    "episode-7-force-awakens"
+  ],
+  "SEC-244": [
+    "knights-of-the-old-republic"
+  ],
+  "SEC-245": [
+    "andor"
+  ],
+  "SEC-246": [
+    "andor"
+  ],
+  "SEC-247": [],
+  "SEC-248": [
+    "andor"
+  ],
+  "SEC-249": [
+    "rogue-one"
+  ],
+  "SEC-250": [
+    "rogue-one",
+    "episode-6-return-of-the-jedi"
+  ],
+  "SEC-251": [
+    "episode-8-last-jedi"
+  ],
+  "SEC-252": [
+    "andor"
+  ],
+  "SEC-253": [],
+  "SEC-254": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "SEC-255": [
+    "the-clone-wars"
+  ],
+  "SEC-256": [],
+  "SEC-257": [],
+  "SEC-258": [
+    "andor"
+  ],
+  "SEC-259": [
+    "episode-4-a-new-hope"
+  ],
+  "SEC-260": [
+    "the-clone-wars"
+  ],
+  "SEC-261": [
+    "the-clone-wars"
+  ],
+  "SEC-262": [
+    "the-clone-wars"
+  ],
+  "SEC-263": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "SEC-264": [],
+  "LAW-T01": [],
+  "LAW-001": [
+    "rogue-one",
+    "andor",
+    "rebels"
+  ],
+  "LAW-T02": [],
+  "LAW-002": [
+    "solo"
+  ],
+  "LAW-003": [
+    "rebels"
+  ],
+  "LAW-T03": [],
+  "LAW-004": [
+    "the-clone-wars",
+    "episode-1-phantom-menace"
+  ],
+  "LAW-005": [
+    "rogue-one"
+  ],
+  "LAW-006": [
+    "andor"
+  ],
+  "LAW-007": [
+    "the-clone-wars"
+  ],
+  "LAW-008": [
+    "rogue-one"
+  ],
+  "LAW-009": [
+    "rebels"
+  ],
+  "LAW-010": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-011": [
+    "rogue-one",
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-012": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-013": [
+    "solo"
+  ],
+  "LAW-014": [
+    "solo"
+  ],
+  "LAW-015": [
+    "episode-6-return-of-the-jedi",
+    "episode-4-a-new-hope",
+    "the-clone-wars"
+  ],
+  "LAW-016": [
+    "the-mandalorian"
+  ],
+  "LAW-017": [
+    "solo",
+    "episode-4-a-new-hope"
+  ],
+  "LAW-018": [
+    "solo"
+  ],
+  "LAW-019": [],
+  "LAW-020": [
+    "the-book-of-boba-fett"
+  ],
+  "LAW-021": [
+    "solo"
+  ],
+  "LAW-022": [
+    "andor"
+  ],
+  "LAW-023": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-024": [
+    "rebels"
+  ],
+  "LAW-025": [
+    "the-clone-wars"
+  ],
+  "LAW-026": [
+    "jedi-fallen-order",
+    "the-bad-batch"
+  ],
+  "LAW-027": [
+    "rebels"
+  ],
+  "LAW-028": [
+    "episode-8-last-jedi"
+  ],
+  "LAW-029": [
+    "rogue-one"
+  ],
+  "LAW-030": [
+    "andor"
+  ],
+  "LAW-031": [
+    "the-clone-wars",
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-032": [
+    "the-clone-wars",
+    "the-bad-batch",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-033": [
+    "the-clone-wars",
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-034": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-035": [
+    "rebels"
+  ],
+  "LAW-036": [
+    "the-clone-wars"
+  ],
+  "LAW-037": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-038": [],
+  "LAW-039": [
+    "the-clone-wars"
+  ],
+  "LAW-040": [
+    "andor"
+  ],
+  "LAW-041": [],
+  "LAW-042": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-043": [],
+  "LAW-044": [
+    "rogue-one"
+  ],
+  "LAW-045": [
+    "rebels"
+  ],
+  "LAW-046": [
+    "rogue-one"
+  ],
+  "LAW-047": [
+    "rogue-one"
+  ],
+  "LAW-048": [
+    "the-clone-wars"
+  ],
+  "LAW-049": [],
+  "LAW-050": [
+    "the-clone-wars"
+  ],
+  "LAW-051": [
+    "darth-vader-comics",
+    "star-wars-main-comics"
+  ],
+  "LAW-052": [
+    "the-mandalorian"
+  ],
+  "LAW-053": [
+    "the-clone-wars",
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-054": [
+    "the-clone-wars",
+    "solo"
+  ],
+  "LAW-055": [
+    "rebels"
+  ],
+  "LAW-056": [
+    "rogue-one",
+    "andor"
+  ],
+  "LAW-057": [
+    "rogue-one",
+    "andor"
+  ],
+  "LAW-058": [
+    "rogue-one"
+  ],
+  "LAW-059": [
+    "the-clone-wars"
+  ],
+  "LAW-060": [],
+  "LAW-061": [
+    "the-clone-wars",
+    "tales-of-the-underworld"
+  ],
+  "LAW-062": [
+    "rogue-one",
+    "rebels"
+  ],
+  "LAW-063": [
+    "solo"
+  ],
+  "LAW-064": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-065": [
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-066": [
+    "episode-4-a-new-hope"
+  ],
+  "LAW-067": [
+    "rogue-one"
+  ],
+  "LAW-068": [
+    "solo",
+    "episode-5-empire-strikes-back"
+  ],
+  "LAW-069": [
+    "rebels"
+  ],
+  "LAW-070": [],
+  "LAW-071": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-072": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-073": [],
+  "LAW-074": [
+    "episode-7-force-awakens"
+  ],
+  "LAW-075": [
+    "episode-4-a-new-hope",
+    "andor"
+  ],
+  "LAW-076": [
+    "rebels"
+  ],
+  "LAW-077": [
+    "rebels"
+  ],
+  "LAW-078": [
+    "rebels"
+  ],
+  "LAW-079": [
+    "rogue-one"
+  ],
+  "LAW-080": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-081": [],
+  "LAW-082": [
+    "star-wars-main-comics"
+  ],
+  "LAW-083": [
+    "rebels"
+  ],
+  "LAW-084": [
+    "the-book-of-boba-fett",
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "LAW-085": [
+    "solo"
+  ],
+  "LAW-086": [
+    "the-acolyte"
+  ],
+  "LAW-087": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "LAW-088": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-089": [
+    "rebels"
+  ],
+  "LAW-090": [],
+  "LAW-091": [
+    "solo"
+  ],
+  "LAW-092": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-093": [
+    "solo"
+  ],
+  "LAW-094": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "LAW-095": [
+    "episode-8-last-jedi"
+  ],
+  "LAW-096": [
+    "the-mandalorian",
+    "the-clone-wars",
+    "rebels"
+  ],
+  "LAW-097": [
+    "jedi-survivor"
+  ],
+  "LAW-098": [
+    "solo"
+  ],
+  "LAW-099": [
+    "rebels"
+  ],
+  "LAW-100": [
+    "rebels"
+  ],
+  "LAW-101": [
+    "rebels"
+  ],
+  "LAW-102": [
+    "rogue-one"
+  ],
+  "LAW-103": [
+    "andor"
+  ],
+  "LAW-104": [
+    "rogue-one"
+  ],
+  "LAW-105": [
+    "andor"
+  ],
+  "LAW-106": [
+    "jedi-fallen-order"
+  ],
+  "LAW-107": [
+    "the-book-of-boba-fett",
+    "solo"
+  ],
+  "LAW-108": [
+    "episode-6-return-of-the-jedi",
+    "solo"
+  ],
+  "LAW-109": [
+    "rogue-one",
+    "episode-4-a-new-hope"
+  ],
+  "LAW-110": [
+    "rebels"
+  ],
+  "LAW-111": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-112": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-113": [],
+  "LAW-114": [
+    "andor"
+  ],
+  "LAW-115": [
+    "episode-7-force-awakens"
+  ],
+  "LAW-116": [],
+  "LAW-117": [
+    "solo"
+  ],
+  "LAW-118": [],
+  "LAW-119": [
+    "rogue-one"
+  ],
+  "LAW-120": [],
+  "LAW-121": [
+    "episode-8-last-jedi"
+  ],
+  "LAW-122": [],
+  "LAW-123": [],
+  "LAW-124": [],
+  "LAW-125": [],
+  "LAW-126": [],
+  "LAW-127": [],
+  "LAW-128": [],
+  "LAW-129": [],
+  "LAW-130": [],
+  "LAW-131": [],
+  "LAW-132": [],
+  "LAW-133": [],
+  "LAW-134": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-135": [
+    "the-mandalorian"
+  ],
+  "LAW-136": [
+    "solo",
+    "the-clone-wars"
+  ],
+  "LAW-137": [],
+  "LAW-138": [],
+  "LAW-139": [
+    "episode-4-a-new-hope"
+  ],
+  "LAW-140": [
+    "rogue-one"
+  ],
+  "LAW-141": [],
+  "LAW-142": [
+    "rogue-one"
+  ],
+  "LAW-143": [
+    "solo"
+  ],
+  "LAW-144": [
+    "rebels"
+  ],
+  "LAW-145": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-146": [
+    "rogue-one",
+    "episode-4-a-new-hope"
+  ],
+  "LAW-147": [],
+  "LAW-148": [
+    "rebels"
+  ],
+  "LAW-149": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LAW-150": [
+    "rebels",
+    "andor"
+  ],
+  "LAW-151": [],
+  "LAW-152": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-153": [
+    "the-mandalorian"
+  ],
+  "LAW-154": [
+    "rogue-one",
+    "andor"
+  ],
+  "LAW-155": [],
+  "LAW-156": [],
+  "LAW-157": [],
+  "LAW-158": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-159": [],
+  "LAW-160": [],
+  "LAW-161": [
+    "rogue-one"
+  ],
+  "LAW-162": [
+    "rogue-one"
+  ],
+  "LAW-163": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-164": [],
+  "LAW-165": [],
+  "LAW-166": [
+    "solo",
+    "the-mandalorian"
+  ],
+  "LAW-167": [],
+  "LAW-168": [],
+  "LAW-169": [
+    "andor"
+  ],
+  "LAW-170": [],
+  "LAW-171": [],
+  "LAW-172": [
+    "high-republic-books"
+  ],
+  "LAW-173": [
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "LAW-174": [
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "LAW-175": [
+    "rebels"
+  ],
+  "LAW-176": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-177": [
+    "darth-vader-comics"
+  ],
+  "LAW-178": [
+    "rogue-one"
+  ],
+  "LAW-179": [
+    "darth-vader-comics",
+    "star-wars-main-comics"
+  ],
+  "LAW-180": [],
+  "LAW-181": [
+    "solo"
+  ],
+  "LAW-182": [
+    "solo",
+    "episode-1-phantom-menace"
+  ],
+  "LAW-183": [
+    "episode-6-return-of-the-jedi",
+    "rebels"
+  ],
+  "LAW-184": [
+    "solo"
+  ],
+  "LAW-185": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "LAW-186": [
+    "solo"
+  ],
+  "LAW-187": [
+    "andor"
+  ],
+  "LAW-188": [
+    "solo"
+  ],
+  "LAW-189": [
+    "rogue-one"
+  ],
+  "LAW-190": [
+    "jedi-fallen-order",
+    "jedi-survivor"
+  ],
+  "LAW-191": [
+    "andor"
+  ],
+  "LAW-192": [
+    "jedi-fallen-order"
+  ],
+  "LAW-193": [],
+  "LAW-194": [
+    "doctor-aphra-comics",
+    "darth-vader-comics"
+  ],
+  "LAW-195": [],
+  "LAW-196": [],
+  "LAW-197": [],
+  "LAW-198": [],
+  "LAW-199": [
+    "the-clone-wars"
+  ],
+  "LAW-200": [],
+  "LAW-201": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-202": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-203": [],
+  "LAW-204": [
+    "andor"
+  ],
+  "LAW-205": [
+    "solo"
+  ],
+  "LAW-206": [
+    "the-mandalorian"
+  ],
+  "LAW-207": [],
+  "LAW-208": [],
+  "LAW-209": [
+    "high-republic-books"
+  ],
+  "LAW-210": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-211": [
+    "the-clone-wars"
+  ],
+  "LAW-212": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-213": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-214": [
+    "episode-5-empire-strikes-back",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-215": [
+    "crimson-climb",
+    "star-wars-main-comics"
+  ],
+  "LAW-216": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-217": [],
+  "LAW-218": [],
+  "LAW-219": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-220": [
+    "episode-3-revenge-of-the-sith",
+    "solo"
+  ],
+  "LAW-221": [
+    "andor"
+  ],
+  "LAW-222": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "LAW-223": [
+    "episode-8-last-jedi"
+  ],
+  "LAW-224": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "LAW-225": [
+    "solo",
+    "episode-4-a-new-hope",
+    "episode-8-last-jedi"
+  ],
+  "LAW-226": [
+    "andor"
+  ],
+  "LAW-227": [],
+  "LAW-228": [],
+  "LAW-229": [
+    "episode-8-last-jedi"
+  ],
+  "LAW-230": [
+    "the-clone-wars"
+  ],
+  "LAW-231": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "LAW-232": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-233": [
+    "rogue-one"
+  ],
+  "LAW-234": [
+    "the-clone-wars"
+  ],
+  "LAW-235": [
+    "solo"
+  ],
+  "LAW-236": [
+    "andor"
+  ],
+  "LAW-237": [
+    "episode-1-phantom-menace"
+  ],
+  "LAW-238": [
+    "episode-4-a-new-hope",
+    "the-mandalorian"
+  ],
+  "LAW-239": [
+    "the-mandalorian"
+  ],
+  "LAW-240": [
+    "the-clone-wars"
+  ],
+  "LAW-241": [
+    "rebels"
+  ],
+  "LAW-242": [],
+  "LAW-243": [],
+  "LAW-244": [],
+  "LAW-245": [],
+  "LAW-246": [
+    "andor"
+  ],
+  "LAW-247": [
+    "the-clone-wars",
+    "the-book-of-boba-fett"
+  ],
+  "LAW-248": [],
+  "LAW-249": [
+    "the-clone-wars"
+  ],
+  "LAW-250": [],
+  "LAW-251": [
+    "the-book-of-boba-fett"
+  ],
+  "LAW-252": [
+    "episode-5-empire-strikes-back",
+    "the-mandalorian"
+  ],
+  "LAW-253": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "LAW-254": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "LAW-255": [],
+  "LAW-256": [
+    "rebels"
+  ],
+  "LAW-257": [
+    "crimson-climb",
+    "star-wars-main-comics"
+  ],
+  "LAW-258": [],
+  "LAW-259": [],
+  "LAW-260": [],
+  "LAW-261": [
+    "solo"
+  ],
+  "LAW-262": [],
+  "LAW-263": [
+    "solo"
+  ],
+  "LAW-264": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-T01": [
+    "the-mandalorian"
+  ],
+  "ASH-001": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-T02": [],
+  "ASH-002": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-003": [
+    "ahsoka"
+  ],
+  "ASH-T03": [],
+  "ASH-004": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-005": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-006": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-007": [
+    "aftermath-trilogy",
+    "squadrons"
+  ],
+  "ASH-008": [
+    "the-mandalorian"
+  ],
+  "ASH-009": [
+    "ahsoka",
+    "the-mandalorian"
+  ],
+  "ASH-010": [
+    "the-mandalorian"
+  ],
+  "ASH-011": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-012": [
+    "the-mandalorian",
+    "skeleton-crew"
+  ],
+  "ASH-013": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-014": [
+    "the-mandalorian"
+  ],
+  "ASH-015": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-016": [
+    "ahsoka"
+  ],
+  "ASH-017": [
+    "the-mandalorian"
+  ],
+  "ASH-018": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-019": [
+    "ahsoka"
+  ],
+  "ASH-020": [
+    "the-mandalorian"
+  ],
+  "ASH-021": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-022": [
+    "the-mandalorian"
+  ],
+  "ASH-023": [
+    "ahsoka"
+  ],
+  "ASH-024": [
+    "episode-5-empire-strikes-back"
+  ],
+  "ASH-025": [
+    "battlefront-2"
+  ],
+  "ASH-026": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-027": [
+    "ahsoka"
+  ],
+  "ASH-028": [
+    "the-mandalorian"
+  ],
+  "ASH-029": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-030": [
+    "ahsoka"
+  ],
+  "ASH-031": [
+    "ahsoka",
+    "squadrons",
+    "alphabet-squadron"
+  ],
+  "ASH-032": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-033": [
+    "ahsoka"
+  ],
+  "ASH-034": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-035": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-036": [
+    "rebels",
+    "thrawn-canon"
+  ],
+  "ASH-037": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-038": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-039": [
+    "ahsoka"
+  ],
+  "ASH-040": [
+    "episode-7-force-awakens"
+  ],
+  "ASH-041": [
+    "ahsoka"
+  ],
+  "ASH-042": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-043": [
+    "lost-stars",
+    "alphabet-squadron"
+  ],
+  "ASH-044": [
+    "tales-of-the-empire"
+  ],
+  "ASH-045": [
+    "ahsoka"
+  ],
+  "ASH-046": [
+    "ahsoka"
+  ],
+  "ASH-047": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "ASH-048": [
+    "the-mandalorian"
+  ],
+  "ASH-049": [
+    "ahsoka"
+  ],
+  "ASH-050": [
+    "tales-of-the-empire",
+    "ahsoka"
+  ],
+  "ASH-051": [
+    "the-mandalorian"
+  ],
+  "ASH-052": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-053": [
+    "the-clone-wars"
+  ],
+  "ASH-054": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-055": [
+    "ahsoka"
+  ],
+  "ASH-056": [
+    "ahsoka"
+  ],
+  "ASH-057": [
+    "ahsoka"
+  ],
+  "ASH-058": [
+    "the-clone-wars"
+  ],
+  "ASH-059": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-060": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-061": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-062": [
+    "the-mandalorian"
+  ],
+  "ASH-063": [
+    "the-mandalorian"
+  ],
+  "ASH-064": [
+    "the-mandalorian"
+  ],
+  "ASH-065": [
+    "episode-6-return-of-the-jedi",
+    "ahsoka"
+  ],
+  "ASH-066": [
+    "episode-6-return-of-the-jedi",
+    "the-mandalorian"
+  ],
+  "ASH-067": [],
+  "ASH-068": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-069": [
+    "ahsoka"
+  ],
+  "ASH-070": [
+    "skeleton-crew"
+  ],
+  "ASH-071": [],
+  "ASH-072": [
+    "the-mandalorian"
+  ],
+  "ASH-073": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-074": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-075": [
+    "the-mandalorian",
+    "episode-1-phantom-menace"
+  ],
+  "ASH-076": [
+    "the-mandalorian"
+  ],
+  "ASH-077": [
+    "ahsoka",
+    "rebels"
+  ],
+  "ASH-078": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-079": [
+    "the-mandalorian"
+  ],
+  "ASH-080": [
+    "the-mandalorian"
+  ],
+  "ASH-081": [
+    "episode-8-last-jedi"
+  ],
+  "ASH-082": [
+    "the-mandalorian"
+  ],
+  "ASH-083": [
+    "solo"
+  ],
+  "ASH-084": [
+    "ahsoka"
+  ],
+  "ASH-085": [
+    "the-mandalorian"
+  ],
+  "ASH-086": [],
+  "ASH-087": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-088": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-089": [],
+  "ASH-090": [
+    "the-mandalorian"
+  ],
+  "ASH-091": [],
+  "ASH-092": [
+    "the-mandalorian"
+  ],
+  "ASH-093": [
+    "the-mandalorian",
+    "thrawn-canon"
+  ],
+  "ASH-094": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-095": [
+    "the-mandalorian"
+  ],
+  "ASH-096": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-097": [
+    "the-mandalorian"
+  ],
+  "ASH-098": [
+    "the-mandalorian"
+  ],
+  "ASH-099": [
+    "the-mandalorian",
+    "rebels"
+  ],
+  "ASH-100": [
+    "aftermath-trilogy"
+  ],
+  "ASH-101": [
+    "ahsoka"
+  ],
+  "ASH-102": [
+    "aftermath-trilogy",
+    "battlefront-2"
+  ],
+  "ASH-103": [
+    "the-mandalorian"
+  ],
+  "ASH-104": [
+    "ahsoka",
+    "the-clone-wars"
+  ],
+  "ASH-105": [
+    "the-mandalorian"
+  ],
+  "ASH-106": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-107": [
+    "rebels"
+  ],
+  "ASH-108": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-109": [
+    "ahsoka"
+  ],
+  "ASH-110": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-111": [
+    "the-mandalorian"
+  ],
+  "ASH-112": [
+    "the-mandalorian"
+  ],
+  "ASH-113": [
+    "the-mandalorian"
+  ],
+  "ASH-114": [
+    "ahsoka"
+  ],
+  "ASH-115": [
+    "ahsoka"
+  ],
+  "ASH-116": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-117": [
+    "the-mandalorian"
+  ],
+  "ASH-118": [
+    "the-book-of-boba-fett",
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-119": [
+    "the-mandalorian"
+  ],
+  "ASH-120": [
+    "the-mandalorian"
+  ],
+  "ASH-121": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "ASH-122": [
+    "rebels"
+  ],
+  "ASH-123": [
+    "the-mandalorian"
+  ],
+  "ASH-124": [
+    "rebels"
+  ],
+  "ASH-125": [
+    "ahsoka"
+  ],
+  "ASH-126": [
+    "the-mandalorian"
+  ],
+  "ASH-127": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-128": [
+    "the-mandalorian"
+  ],
+  "ASH-129": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-130": [
+    "the-mandalorian",
+    "rebels"
+  ],
+  "ASH-131": [
+    "the-mandalorian"
+  ],
+  "ASH-132": [
+    "battlefront-2"
+  ],
+  "ASH-133": [
+    "the-mandalorian"
+  ],
+  "ASH-134": [],
+  "ASH-135": [
+    "the-mandalorian",
+    "the-clone-wars",
+    "rebels"
+  ],
+  "ASH-136": [],
+  "ASH-137": [
+    "episode-1-phantom-menace"
+  ],
+  "ASH-138": [],
+  "ASH-139": [],
+  "ASH-140": [],
+  "ASH-141": [
+    "rogue-one"
+  ],
+  "ASH-142": [
+    "the-mandalorian"
+  ],
+  "ASH-143": [
+    "battlefront-2"
+  ],
+  "ASH-144": [
+    "the-mandalorian"
+  ],
+  "ASH-145": [
+    "the-mandalorian"
+  ],
+  "ASH-146": [
+    "the-bad-batch"
+  ],
+  "ASH-147": [
+    "the-mandalorian"
+  ],
+  "ASH-148": [
+    "jedi-fallen-order",
+    "jedi-survivor",
+    "obi-wan-kenobi"
+  ],
+  "ASH-149": [
+    "battlefront-2"
+  ],
+  "ASH-150": [],
+  "ASH-151": [
+    "battlefront-2",
+    "the-mandalorian",
+    "aftermath-trilogy"
+  ],
+  "ASH-152": [],
+  "ASH-153": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-154": [
+    "the-mandalorian"
+  ],
+  "ASH-155": [
+    "the-mandalorian"
+  ],
+  "ASH-156": [
+    "the-mandalorian",
+    "episode-4-a-new-hope"
+  ],
+  "ASH-157": [
+    "battlefront-2"
+  ],
+  "ASH-158": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-159": [
+    "alphabet-squadron"
+  ],
+  "ASH-160": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "ASH-161": [
+    "rebels",
+    "the-mandalorian"
+  ],
+  "ASH-162": [],
+  "ASH-163": [],
+  "ASH-164": [
+    "the-mandalorian"
+  ],
+  "ASH-165": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "ASH-166": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-167": [
+    "the-clone-wars"
+  ],
+  "ASH-168": [
+    "the-mandalorian"
+  ],
+  "ASH-169": [
+    "the-mandalorian"
+  ],
+  "ASH-170": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-171": [
+    "ahsoka"
+  ],
+  "ASH-172": [
+    "the-mandalorian"
+  ],
+  "ASH-173": [
+    "skeleton-crew"
+  ],
+  "ASH-174": [
+    "episode-8-last-jedi"
+  ],
+  "ASH-175": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "ASH-176": [
+    "episode-6-return-of-the-jedi",
+    "the-mandalorian"
+  ],
+  "ASH-177": [
+    "skeleton-crew"
+  ],
+  "ASH-178": [
+    "the-mandalorian",
+    "rebels"
+  ],
+  "ASH-179": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-180": [
+    "ahsoka"
+  ],
+  "ASH-181": [],
+  "ASH-182": [],
+  "ASH-183": [
+    "the-mandalorian"
+  ],
+  "ASH-184": [],
+  "ASH-185": [],
+  "ASH-186": [],
+  "ASH-187": [],
+  "ASH-188": [],
+  "ASH-189": [
+    "battlefront-2"
+  ],
+  "ASH-190": [
+    "ahsoka"
+  ],
+  "ASH-191": [
+    "ahsoka"
+  ],
+  "ASH-192": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-193": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-194": [
+    "the-mandalorian"
+  ],
+  "ASH-195": [
+    "the-mandalorian"
+  ],
+  "ASH-196": [
+    "the-mandalorian"
+  ],
+  "ASH-197": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-198": [],
+  "ASH-199": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-200": [],
+  "ASH-201": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "ASH-202": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "ASH-203": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-204": [
+    "alphabet-squadron"
+  ],
+  "ASH-205": [],
+  "ASH-206": [
+    "the-mandalorian"
+  ],
+  "ASH-207": [
+    "rebels",
+    "ahsoka"
+  ],
+  "ASH-208": [
+    "ahsoka"
+  ],
+  "ASH-209": [
+    "ahsoka"
+  ],
+  "ASH-210": [],
+  "ASH-211": [],
+  "ASH-212": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "ASH-213": [
+    "episode-4-a-new-hope",
+    "the-mandalorian"
+  ],
+  "ASH-214": [
+    "the-mandalorian"
+  ],
+  "ASH-215": [
+    "episode-6-return-of-the-jedi",
+    "the-mandalorian"
+  ],
+  "ASH-216": [
+    "the-mandalorian"
+  ],
+  "ASH-217": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-218": [
+    "the-mandalorian"
+  ],
+  "ASH-219": [
+    "skeleton-crew"
+  ],
+  "ASH-220": [
+    "the-mandalorian"
+  ],
+  "ASH-221": [],
+  "ASH-222": [
+    "resistance"
+  ],
+  "ASH-223": [
+    "the-clone-wars"
+  ],
+  "ASH-224": [
+    "high-republic-books"
+  ],
+  "ASH-225": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-226": [
+    "solo",
+    "crimson-climb"
+  ],
+  "ASH-227": [],
+  "ASH-228": [],
+  "ASH-229": [
+    "the-mandalorian",
+    "episode-5-empire-strikes-back"
+  ],
+  "ASH-230": [],
+  "ASH-231": [],
+  "ASH-232": [],
+  "ASH-233": [],
+  "ASH-234": [],
+  "ASH-235": [],
+  "ASH-236": [],
+  "ASH-237": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-238": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "ASH-239": [],
+  "ASH-240": [
+    "the-clone-wars"
+  ],
+  "ASH-241": [
+    "ahsoka"
+  ],
+  "ASH-242": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "ASH-243": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-244": [
+    "the-mandalorian"
+  ],
+  "ASH-245": [
+    "ahsoka"
+  ],
+  "ASH-246": [],
+  "ASH-247": [],
+  "ASH-248": [
+    "skeleton-crew"
+  ],
+  "ASH-249": [
+    "the-mandalorian"
+  ],
+  "ASH-250": [],
+  "ASH-251": [],
+  "ASH-252": [
+    "the-mandalorian"
+  ],
+  "ASH-253": [
+    "resistance"
+  ],
+  "ASH-254": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-255": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-256": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "ASH-257": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-258": [],
+  "ASH-259": [
+    "the-book-of-boba-fett",
+    "the-clone-wars"
+  ],
+  "ASH-260": [
+    "the-book-of-boba-fett"
+  ],
+  "ASH-261": [
+    "ahsoka"
+  ],
+  "ASH-262": [],
+  "ASH-263": [
+    "the-mandalorian"
+  ],
+  "ASH-264": [
+    "episode-7-force-awakens"
+  ],
+  "HMW-001": [
+    "the-clone-wars",
+    "tales-of-the-underworld"
+  ],
+  "HMW-T01": [],
+  "HMW-002": [
+    "episode-7-force-awakens"
+  ],
+  "HMW-T02": [],
+  "HMW-T03": [],
+  "HMW-003": [
+    "the-bad-batch"
+  ],
+  "HMW-004": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "HMW-005": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-006": [
+    "the-bad-batch"
+  ],
+  "HMW-007": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-008": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-009": [
+    "episode-6-return-of-the-jedi",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-010": [
+    "episode-3-revenge-of-the-sith",
+    "jedi-fallen-order"
+  ],
+  "HMW-011": [
+    "the-clone-wars",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-012": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-013": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "HMW-014": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-015": [
+    "episode-5-empire-strikes-back",
+    "the-clone-wars"
+  ],
+  "HMW-016": [
+    "rebels"
+  ],
+  "HMW-017": [
+    "the-acolyte"
+  ],
+  "HMW-018": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-019": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "HMW-020": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-021": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-022": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-023": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-024": [
+    "jedi-fallen-order"
+  ],
+  "HMW-025": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-026": [
+    "the-book-of-boba-fett",
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-027": [
+    "the-clone-wars"
+  ],
+  "HMW-028": [
+    "episode-4-a-new-hope",
+    "obi-wan-kenobi"
+  ],
+  "HMW-029": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-030": [
+    "jedi-fallen-order",
+    "knights-of-the-old-republic"
+  ],
+  "HMW-031": [
+    "jedi-fallen-order"
+  ],
+  "HMW-032": [
+    "episode-4-a-new-hope",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "HMW-033": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-034": [
+    "battlefront-2"
+  ],
+  "HMW-035": [
+    "the-bad-batch",
+    "the-clone-wars"
+  ],
+  "HMW-036": [
+    "the-acolyte"
+  ],
+  "HMW-037": [
+    "the-book-of-boba-fett",
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-038": [],
+  "HMW-039": [
+    "the-clone-wars"
+  ],
+  "HMW-040": [
+    "the-clone-wars"
+  ],
+  "HMW-041": [
+    "star-wars-outlaws"
+  ],
+  "HMW-042": [
+    "tales-of-the-jedi"
+  ],
+  "HMW-043": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-044": [
+    "the-clone-wars"
+  ],
+  "HMW-045": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-046": [
+    "the-book-of-boba-fett",
+    "doctor-aphra-comics"
+  ],
+  "HMW-047": [
+    "episode-7-force-awakens"
+  ],
+  "HMW-048": [
+    "the-acolyte",
+    "high-republic-books"
+  ],
+  "HMW-049": [
+    "episode-6-return-of-the-jedi",
+    "the-book-of-boba-fett"
+  ],
+  "HMW-050": [],
+  "HMW-051": [
+    "obi-wan-kenobi"
+  ],
+  "HMW-052": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-053": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-054": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-055": [
+    "the-acolyte"
+  ],
+  "HMW-056": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-057": [
+    "the-clone-wars"
+  ],
+  "HMW-058": [],
+  "HMW-059": [
+    "the-bad-batch"
+  ],
+  "HMW-060": [
+    "the-bad-batch"
+  ],
+  "HMW-061": [
+    "rogue-one",
+    "andor"
+  ],
+  "HMW-062": [
+    "the-clone-wars"
+  ],
+  "HMW-063": [
+    "the-bad-batch"
+  ],
+  "HMW-064": [
+    "the-bad-batch"
+  ],
+  "HMW-065": [
+    "the-bad-batch"
+  ],
+  "HMW-066": [
+    "thrawn-canon",
+    "darth-vader-comics"
+  ],
+  "HMW-067": [
+    "high-republic-books"
+  ],
+  "HMW-068": [
+    "the-bad-batch"
+  ],
+  "HMW-069": [
+    "the-bad-batch",
+    "jedi-fallen-order"
+  ],
+  "HMW-070": [],
+  "HMW-071": [],
+  "HMW-072": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-073": [
+    "the-clone-wars"
+  ],
+  "HMW-074": [
+    "the-acolyte"
+  ],
+  "HMW-075": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-076": [
+    "tales-of-the-jedi"
+  ],
+  "HMW-077": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-078": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-079": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-080": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-081": [
+    "episode-6-return-of-the-jedi",
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-082": [
+    "the-bad-batch"
+  ],
+  "HMW-083": [
+    "the-bad-batch"
+  ],
+  "HMW-084": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-085": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-086": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-087": [
+    "jedi-fallen-order"
+  ],
+  "HMW-088": [
+    "rebels",
+    "the-clone-wars"
+  ],
+  "HMW-089": [
+    "the-mandalorian"
+  ],
+  "HMW-090": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-091": [
+    "the-clone-wars"
+  ],
+  "HMW-092": [
+    "rebels",
+    "ahsoka"
+  ],
+  "HMW-093": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-094": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-095": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-096": [],
+  "HMW-097": [],
+  "HMW-098": [],
+  "HMW-099": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-100": [],
+  "HMW-101": [],
+  "HMW-102": [],
+  "HMW-103": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "HMW-104": [
+    "the-clone-wars"
+  ],
+  "HMW-105": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-106": [
+    "the-clone-wars"
+  ],
+  "HMW-107": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-108": [
+    "episode-5-empire-strikes-back",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-109": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-110": [
+    "episode-3-revenge-of-the-sith",
+    "the-bad-batch"
+  ],
+  "HMW-111": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-112": [],
+  "HMW-113": [],
+  "HMW-114": [],
+  "HMW-115": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-116": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-117": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-118": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-119": [
+    "the-bad-batch",
+    "jedi-fallen-order"
+  ],
+  "HMW-120": [
+    "episode-3-revenge-of-the-sith",
+    "rebels"
+  ],
+  "HMW-121": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-122": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-123": [
+    "the-clone-wars"
+  ],
+  "HMW-124": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-125": [
+    "the-bad-batch"
+  ],
+  "HMW-126": [],
+  "HMW-127": [
+    "episode-4-a-new-hope",
+    "episode-7-force-awakens"
+  ],
+  "HMW-128": [
+    "tales-of-the-jedi",
+    "episode-1-phantom-menace"
+  ],
+  "HMW-129": [
+    "the-clone-wars"
+  ],
+  "HMW-130": [
+    "the-bad-batch"
+  ],
+  "HMW-131": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-132": [
+    "rebels"
+  ],
+  "HMW-133": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-134": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-135": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-136": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-137": [
+    "the-clone-wars"
+  ],
+  "HMW-138": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-139": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-140": [],
+  "HMW-141": [
+    "the-bad-batch",
+    "rebels"
+  ],
+  "HMW-142": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "HMW-143": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-144": [
+    "ahsoka"
+  ],
+  "HMW-145": [
+    "jedi-fallen-order"
+  ],
+  "HMW-146": [
+    "the-clone-wars"
+  ],
+  "HMW-147": [],
+  "HMW-148": [],
+  "HMW-149": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-150": [],
+  "HMW-151": [],
+  "HMW-152": [
+    "the-bad-batch"
+  ],
+  "HMW-153": [
+    "the-bad-batch"
+  ],
+  "HMW-154": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "HMW-155": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-156": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-157": [
+    "andor"
+  ],
+  "HMW-158": [],
+  "HMW-159": [
+    "the-clone-wars"
+  ],
+  "HMW-160": [
+    "jedi-fallen-order"
+  ],
+  "HMW-161": [],
+  "HMW-162": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-163": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-164": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-165": [],
+  "HMW-166": [
+    "the-bad-batch"
+  ],
+  "HMW-167": [
+    "the-book-of-boba-fett",
+    "episode-4-a-new-hope"
+  ],
+  "HMW-168": [
+    "rebels"
+  ],
+  "HMW-169": [
+    "the-bad-batch"
+  ],
+  "HMW-170": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-171": [],
+  "HMW-172": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-173": [],
+  "HMW-174": [
+    "rebels"
+  ],
+  "HMW-175": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-176": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-177": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-178": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "HMW-179": [
+    "the-mandalorian",
+    "the-clone-wars"
+  ],
+  "HMW-180": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-181": [
+    "episode-4-a-new-hope",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "HMW-182": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-183": [
+    "the-clone-wars"
+  ],
+  "HMW-184": [],
+  "HMW-185": [
+    "high-republic-books"
+  ],
+  "HMW-186": [
+    "rebels"
+  ],
+  "HMW-187": [
+    "the-bad-batch"
+  ],
+  "HMW-188": [],
+  "HMW-189": [
+    "the-clone-wars"
+  ],
+  "HMW-190": [],
+  "HMW-191": [],
+  "HMW-192": [],
+  "HMW-193": [],
+  "HMW-194": [],
+  "HMW-195": [],
+  "HMW-196": [
+    "the-acolyte"
+  ],
+  "HMW-197": [
+    "the-bad-batch"
+  ],
+  "HMW-198": [
+    "the-book-of-boba-fett",
+    "the-clone-wars"
+  ],
+  "HMW-199": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-200": [
+    "the-clone-wars"
+  ],
+  "HMW-201": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-202": [
+    "battlefront-2"
+  ],
+  "HMW-203": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-204": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "HMW-205": [
+    "andor"
+  ],
+  "HMW-206": [
+    "rogue-one",
+    "rebels"
+  ],
+  "HMW-207": [],
+  "HMW-208": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-209": [
+    "alphabet-squadron",
+    "lost-stars"
+  ],
+  "HMW-210": [
+    "the-acolyte"
+  ],
+  "HMW-211": [
+    "the-bad-batch"
+  ],
+  "HMW-212": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-213": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-214": [
+    "the-bad-batch"
+  ],
+  "HMW-215": [
+    "solo"
+  ],
+  "HMW-216": [],
+  "HMW-217": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-218": [],
+  "HMW-219": [
+    "star-wars-main-comics"
+  ],
+  "HMW-220": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-221": [
+    "obi-wan-kenobi"
+  ],
+  "HMW-222": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-223": [
+    "solo"
+  ],
+  "HMW-224": [
+    "episode-4-a-new-hope",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "HMW-225": [
+    "the-book-of-boba-fett"
+  ],
+  "HMW-226": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-227": [],
+  "HMW-228": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-229": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-230": [
+    "the-book-of-boba-fett",
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-231": [],
+  "HMW-232": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-233": [
+    "episode-5-empire-strikes-back"
+  ],
+  "HMW-234": [],
+  "HMW-235": [
+    "episode-4-a-new-hope",
+    "the-book-of-boba-fett",
+    "the-mandalorian"
+  ],
+  "HMW-236": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-237": [],
+  "HMW-238": [],
+  "HMW-239": [],
+  "HMW-240": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-241": [],
+  "HMW-242": [],
+  "HMW-243": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "HMW-244": [
+    "the-clone-wars"
+  ],
+  "HMW-245": [
+    "the-bad-batch"
+  ],
+  "HMW-246": [
+    "the-clone-wars"
+  ],
+  "HMW-247": [],
+  "HMW-248": [
+    "the-clone-wars"
+  ],
+  "HMW-249": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-250": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-251": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-252": [],
+  "HMW-253": [],
+  "HMW-254": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "HMW-255": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-256": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "HMW-257": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "HMW-258": [
+    "the-clone-wars"
+  ],
+  "HMW-259": [],
+  "HMW-260": [
+    "episode-1-phantom-menace"
+  ],
+  "HMW-261": [
+    "episode-4-a-new-hope"
+  ],
+  "HMW-262": [],
+  "HMW-263": [
+    "the-bad-batch"
+  ],
+  "HMW-264": [],
+  "HMW-265": [
+    "rebels"
+  ],
+  "HMW-266": [],
+  "HMW-267": [],
+  "HMW-268": [
+    "the-mandalorian"
+  ],
+  "HMW-269": [
+    "episode-1-phantom-menace",
+    "obi-wan-kenobi"
+  ],
+  "HMW-270": [],
+  "HMW-271": [],
+  "HMW-272": [],
+  "IC27-001": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-T01": [],
+  "IC27-T02": [],
+  "IC27-008": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-009": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-010": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-011": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-012": [
+    "episode-4-a-new-hope",
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "IC27-015": [
+    "alphabet-squadron"
+  ],
+  "IC27-016": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith"
+  ],
+  "IC27-017": [
+    "rogue-one",
+    "andor",
+    "the-mandalorian"
+  ],
+  "IC27-020": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-022": [
+    "the-mandalorian"
+  ],
+  "IC27-024": [
+    "rebels",
+    "ahsoka",
+    "thrawn-canon"
+  ],
+  "IC27-025": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-026": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-027": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-028": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-030": [],
+  "IC27-038": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-041": [
+    "the-clone-wars"
+  ],
+  "IC27-052": [],
+  "IC27-071": [
+    "high-republic-books"
+  ],
+  "IC27-073": [
+    "rebels"
+  ],
+  "IC27-075": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "IC27-079": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-080": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-082": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-085": [],
+  "IC27-093": [
+    "rebels"
+  ],
+  "IC27-097": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-098": [
+    "resistance"
+  ],
+  "IC27-099": [
+    "rebels"
+  ],
+  "IC27-103": [
+    "rebels",
+    "obi-wan-kenobi"
+  ],
+  "IC27-105": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-108": [
+    "the-clone-wars"
+  ],
+  "IC27-129": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-146": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-154": [
+    "the-mandalorian",
+    "the-book-of-boba-fett"
+  ],
+  "IC27-161": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-164": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-166": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-168": [],
+  "IC27-169": [
+    "episode-6-return-of-the-jedi",
+    "rebels"
+  ],
+  "IC27-173": [
+    "the-clone-wars"
+  ],
+  "IC27-175": [
+    "episode-4-a-new-hope",
+    "solo"
+  ],
+  "IC27-178": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-180": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-181": [
+    "the-clone-wars",
+    "the-book-of-boba-fett"
+  ],
+  "IC27-182": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "IC27-184": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "IC27-185": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-186": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-187": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-188": [
+    "episode-4-a-new-hope",
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-189": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-190": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-191": [
+    "the-clone-wars"
+  ],
+  "IC27-192": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-002": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-003": [
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-004": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-005": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-006": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-007": [
+    "the-clone-wars"
+  ],
+  "IC27-013": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-014": [
+    "solo"
+  ],
+  "IC27-018": [
+    "the-mandalorian"
+  ],
+  "IC27-019": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-021": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-023": [
+    "rebels"
+  ],
+  "IC27-029": [
+    "rebels",
+    "ahsoka"
+  ],
+  "IC27-031": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-032": [
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-033": [
+    "rebels"
+  ],
+  "IC27-034": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-035": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-036": [
+    "rebels"
+  ],
+  "IC27-037": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-039": [
+    "the-clone-wars"
+  ],
+  "IC27-040": [
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-042": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "IC27-043": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-044": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "IC27-045": [
+    "solo",
+    "crimson-climb"
+  ],
+  "IC27-046": [],
+  "IC27-047": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-048": [
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-049": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-050": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-051": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-053": [],
+  "IC27-054": [],
+  "IC27-055": [],
+  "IC27-056": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-057": [
+    "rogue-one",
+    "andor"
+  ],
+  "IC27-058": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-059": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-060": [
+    "episode-4-a-new-hope",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-061": [
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-062": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-063": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-064": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "IC27-065": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-066": [
+    "the-clone-wars"
+  ],
+  "IC27-067": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-068": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "IC27-069": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-070": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-072": [
+    "episode-7-force-awakens"
+  ],
+  "IC27-074": [
+    "the-clone-wars"
+  ],
+  "IC27-076": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-077": [
+    "andor"
+  ],
+  "IC27-078": [
+    "episode-3-revenge-of-the-sith"
+  ],
+  "IC27-081": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-083": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-084": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-086": [
+    "solo"
+  ],
+  "IC27-087": [],
+  "IC27-088": [
+    "episode-1-phantom-menace",
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-089": [
+    "episode-7-force-awakens"
+  ],
+  "IC27-090": [],
+  "IC27-091": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-092": [
+    "rebels"
+  ],
+  "IC27-094": [],
+  "IC27-095": [],
+  "IC27-096": [],
+  "IC27-100": [
+    "episode-7-force-awakens"
+  ],
+  "IC27-101": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "IC27-102": [
+    "obi-wan-kenobi"
+  ],
+  "IC27-104": [
+    "rebels"
+  ],
+  "IC27-106": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "IC27-107": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "IC27-109": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "IC27-110": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-111": [],
+  "IC27-112": [
+    "andor"
+  ],
+  "IC27-113": [
+    "rebels"
+  ],
+  "IC27-114": [
+    "andor",
+    "rogue-one"
+  ],
+  "IC27-115": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-116": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi"
+  ],
+  "IC27-117": [
+    "rebels",
+    "ahsoka"
+  ],
+  "IC27-118": [],
+  "IC27-119": [
+    "rebels"
+  ],
+  "IC27-120": [
+    "episode-7-force-awakens",
+    "episode-8-last-jedi",
+    "episode-9-rise-of-skywalker"
+  ],
+  "IC27-121": [
+    "rebels"
+  ],
+  "IC27-122": [
+    "rebels"
+  ],
+  "IC27-123": [
+    "rogue-one"
+  ],
+  "IC27-124": [
+    "rogue-one"
+  ],
+  "IC27-125": [],
+  "IC27-126": [
+    "rogue-one",
+    "andor",
+    "rebels"
+  ],
+  "IC27-127": [],
+  "IC27-128": [
+    "rebels"
+  ],
+  "IC27-130": [
+    "the-clone-wars"
+  ],
+  "IC27-131": [
+    "the-clone-wars",
+    "rebels"
+  ],
+  "IC27-132": [
+    "andor"
+  ],
+  "IC27-133": [],
+  "IC27-134": [],
+  "IC27-135": [],
+  "IC27-136": [],
+  "IC27-137": [],
+  "IC27-138": [
+    "the-bad-batch"
+  ],
+  "IC27-139": [
+    "episode-1-phantom-menace",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-140": [
+    "episode-1-phantom-menace",
+    "the-clone-wars"
+  ],
+  "IC27-141": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-142": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-143": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-144": [
+    "episode-2-attack-of-the-clones"
+  ],
+  "IC27-145": [
+    "episode-2-attack-of-the-clones",
+    "the-clone-wars"
+  ],
+  "IC27-147": [
+    "the-clone-wars"
+  ],
+  "IC27-148": [
+    "episode-2-attack-of-the-clones",
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-149": [
+    "episode-3-revenge-of-the-sith",
+    "the-clone-wars"
+  ],
+  "IC27-150": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-151": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-152": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-153": [
+    "the-mandalorian"
+  ],
+  "IC27-155": [
+    "solo"
+  ],
+  "IC27-156": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-157": [
+    "the-mandalorian"
+  ],
+  "IC27-158": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-159": [
+    "episode-4-a-new-hope"
+  ],
+  "IC27-160": [
+    "episode-4-a-new-hope",
+    "rogue-one"
+  ],
+  "IC27-162": [
+    "solo"
+  ],
+  "IC27-163": [
+    "the-mandalorian"
+  ],
+  "IC27-165": [
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-167": [
+    "episode-5-empire-strikes-back"
+  ],
+  "IC27-170": [
+    "episode-1-phantom-menace"
+  ],
+  "IC27-171": [
+    "the-book-of-boba-fett"
+  ],
+  "IC27-172": [
+    "the-mandalorian"
+  ],
+  "IC27-174": [],
+  "IC27-176": [],
+  "IC27-177": [
+    "episode-8-last-jedi"
+  ],
+  "IC27-179": [
+    "the-mandalorian",
+    "ahsoka"
+  ],
+  "IC27-183": [
+    "episode-5-empire-strikes-back",
+    "episode-6-return-of-the-jedi"
+  ],
+  "IC27-193": [],
+  "IC27-194": [
+    "episode-4-a-new-hope"
+  ],
+  "IBH-082": [],
+  "IBH-085": [],
+  "IBH-060": [],
+  "IBH-065": [],
+  "IBH-072": [],
+  "IBH-103": [],
+  "IBH-070": [],
+  "IBH-089": [],
+  "IBH-099": [],
+  "IBH-014": [],
+  "IBH-026": [],
+  "IBH-019": [],
+  "IBH-041": [],
+  "IBH-003": [],
+  "IBH-046": [],
+  "IBH-053": [],
+  "IBH-079": [],
+  "IBH-098": [],
+  "IBH-069": [],
+  "IBH-083": [],
+  "IBH-002": [],
+  "IBH-043": [],
+  "IBH-047": [],
+  "IBH-007": [],
+  "IBH-012": [],
+  "IBH-035": [],
+  "IBH-044": [],
+  "IBH-101": [],
+  "IBH-055": [],
+  "IBH-073": [],
+  "IBH-054": [],
+  "IBH-022": [],
+  "IBH-033": [],
+  "IBH-040": [],
+  "IBH-023": [],
+  "IBH-036": [],
+  "IBH-068": [],
+  "IBH-088": [],
+  "IBH-018": [],
+  "IBH-045": [],
+  "IBH-056": [],
+  "IBH-067": [],
+  "IBH-010": [],
+  "IBH-042": [],
+  "IBH-064": [],
+  "IBH-092": [],
+  "IBH-037": [],
+  "IBH-038": [],
+  "IBH-048": [],
+  "IBH-102": [],
+  "IBH-074": [],
+  "IBH-039": [],
+  "IBH-005": [],
+  "IBH-025": [],
+  "IBH-009": [],
+  "IBH-100": [],
+  "IBH-062": [],
+  "IBH-021": [],
+  "IBH-030": [],
+  "IBH-016": [],
+  "IBH-027": [],
+  "IBH-058": [],
+  "IBH-084": [],
+  "IBH-090": [],
+  "IBH-001": [],
+  "IBH-020": [],
+  "IBH-031": [],
+  "IBH-011": [],
+  "IBH-049": [],
+  "IBH-076": [],
+  "IBH-024": [],
+  "IBH-032": [],
+  "IBH-006": [],
+  "IBH-013": [],
+  "IBH-017": [],
+  "IBH-034": [],
+  "IBH-004": [],
+  "IBH-075": [],
+  "IBH-081": [],
+  "IBH-097": [],
+  "IBH-063": [],
+  "IBH-077": [],
+  "IBH-087": [],
+  "IBH-057": [],
+  "IBH-080": [],
+  "IBH-096": [],
+  "IBH-078": [],
+  "IBH-093": [],
+  "IBH-094": [],
+  "IBH-059": [],
+  "IBH-071": [],
+  "IBH-015": [],
+  "IBH-028": [],
+  "IBH-051": [],
+  "IBH-104": [],
+  "IBH-066": [],
+  "IBH-091": [],
+  "IBH-029": [],
+  "IBH-050": [],
+  "IBH-008": [],
+  "IBH-052": [],
+  "IBH-061": [],
+  "IBH-086": [],
+  "IBH-095": [],
+  "TS26-020": [],
+  "TS26-037": [],
+  "TS26-008": [],
+  "TS26-035": [],
+  "TS26-002": [],
+  "TS26-044": [],
+  "TS26-068": [],
+  "TS26-007": [],
+  "TS26-023": [],
+  "TS26-070": [],
+  "TS26-058": [],
+  "TS26-078": [],
+  "TS26-T01": [],
+  "TS26-065": [],
+  "TS26-059": [],
+  "TS26-015": [],
+  "TS26-039": [],
+  "TS26-045": [],
+  "TS26-031": [],
+  "TS26-T02": [],
+  "TS26-019": [],
+  "TS26-053": [],
+  "TS26-001": [],
+  "TS26-013": [],
+  "TS26-077": [],
+  "TS26-010": [],
+  "TS26-038": [],
+  "TS26-061": [],
+  "TS26-082": [],
+  "TS26-011": [],
+  "TS26-T03": [],
+  "TS26-084": [],
+  "TS26-072": [],
+  "TS26-025": [],
+  "TS26-009": [],
+  "TS26-034": [],
+  "TS26-027": [],
+  "TS26-056": [],
+  "TS26-021": [],
+  "TS26-050": [],
+  "TS26-075": [],
+  "TS26-055": [],
+  "TS26-018": [],
+  "TS26-016": [],
+  "TS26-033": [],
+  "TS26-051": [],
+  "TS26-003": [],
+  "TS26-030": [],
+  "TS26-057": [],
+  "TS26-081": [],
+  "TS26-073": [],
+  "TS26-026": [],
+  "TS26-040": [],
+  "TS26-004": [],
+  "TS26-074": [],
+  "TS26-028": [],
+  "TS26-062": [],
+  "TS26-032": [],
+  "TS26-042": [],
+  "TS26-069": [],
+  "TS26-080": [],
+  "TS26-006": [],
+  "TS26-063": [],
+  "TS26-067": [],
+  "TS26-017": [],
+  "TS26-005": [],
+  "TS26-046": [],
+  "TS26-049": [],
+  "TS26-T04": [],
+  "TS26-052": [],
+  "TS26-024": [],
+  "TS26-012": [],
+  "TS26-071": [],
+  "TS26-083": [],
+  "TS26-060": [],
+  "TS26-047": [],
+  "TS26-022": [],
+  "TS26-036": [],
+  "TS26-041": [],
+  "TS26-079": [],
+  "TS26-064": [],
+  "TS26-048": [],
+  "TS26-054": [],
+  "TS26-066": [],
+  "TS26-076": [],
+  "TS26-043": [],
+  "TS26-014": [],
+  "TS26-029": [],
+  "HMW-T04": [],
+  "HMW-T05": []
+}

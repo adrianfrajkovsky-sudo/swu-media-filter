@@ -1,0 +1,331 @@
+HMW-138|HMW|Unit|Commander Gree|Of the 41st Elite Corps|REPUBLIC, CLONE, TROOPER
+HMW-139|HMW|Unit|Flock of Mynocks||CREATURE
+HMW-140|HMW|Unit|Assault Frigate||REBEL, VEHICLE, CAPITAL SHIP
+HMW-141|HMW|Unit|Rex|Outserved His Purpose|FRINGE, CLONE
+HMW-142|HMW|Unit|Wookiee Rangers||WOOKIEE
+HMW-143|HMW|Unit|Banking Clan Warship||SEPARATIST, VEHICLE, CAPITAL SHIP
+HMW-144|HMW|Unit|Howler Pack||CREATURE
+HMW-145|HMW|Unit|Origin Tree Shyyyo||CREATURE
+HMW-146|HMW|Unit|Outer Rim Garrison||REPUBLIC, CLONE, TWI'LEK, TROOPER
+HMW-147|HMW|Upgrade|Beast Lair||FORTIFICATION
+HMW-148|HMW|Upgrade|Local Support||SUPPLY
+HMW-149|HMW|Event|Log Trap||TRICK
+HMW-150|HMW|Event|Migrate||INNATE
+HMW-151|HMW|Event|Overgrowth||DISASTER
+HMW-152|HMW|Unit|Babwa Venomor|Burning Kashyyyk|IMPERIAL
+HMW-153|HMW|Unit|Poacher's Starfighter||UNDERWORLD, VEHICLE, FIGHTER
+HMW-154|HMW|Unit|Dooku's Solar Sailer|Droid Army Portent|SEPARATIST, VEHICLE, TRANSPORT
+HMW-155|HMW|Unit|Filthy Dianoga||CREATURE
+HMW-156|HMW|Unit|Arena Acklay|Screaming Predator|CREATURE
+HMW-157|HMW|Unit|Corpo Thugs||TROOPER
+HMW-158|HMW|Unit|Battle-Scarred Destroyer||IMPERIAL, VEHICLE, CAPITAL SHIP
+HMW-159|HMW|Unit|General Grievous|Scourge of Dathomir|SEPARATIST, OFFICIAL
+HMW-160|HMW|Upgrade|Noxious Refinery||FORTIFICATION
+HMW-161|HMW|Event|Raze to Ruin||DISASTER, PLAN
+HMW-162|HMW|Unit|Teebo|Striped Hunter|EWOK
+HMW-163|HMW|Unit|Champions of Endor||EWOK
+HMW-164|HMW|Unit|Chief Chirpa|Defiant Elder|EWOK
+HMW-165|HMW|Unit|Commandeered Tour Shuttle||REBEL, VEHICLE, TRANSPORT
+HMW-166|HMW|Unit|Gungi|Fighting for Kashyyyk|FORCE, JEDI, WOOKIEE
+HMW-167|HMW|Unit|Dune Sea Nomads||TUSKEN
+HMW-168|HMW|Unit|Ezra Bridger|What are you Afraid Of?|FORCE, REBEL, SPECTRE
+HMW-169|HMW|Unit|Crosshair|I've Changed|CLONE
+HMW-170|HMW|Unit|Han Solo|My Team's Ready|REBEL, OFFICIAL
+HMW-171|HMW|Upgrade|Trap Field||FORTIFICATION
+HMW-172|HMW|Upgrade|Heavy Ion Cannon||FORTIFICATION
+HMW-173|HMW|Event|Rebel Operation||REBEL, PLAN
+HMW-174|HMW|Unit|Maul|Only Revenge Remains|FORCE, UNDERWORLD
+HMW-175|HMW|Unit|Fennec Shand|A Ship for a Life|UNDERWORLD
+HMW-176|HMW|Unit|Village Troublemaker||EWOK
+HMW-177|HMW|Unit|Adamant Ewoks||EWOK
+HMW-178|HMW|Unit|Desperate Nantex||SEPARATIST, VEHICLE, FIGHTER
+HMW-179|HMW|Unit|Feisty Blurrg||CREATURE
+HMW-180|HMW|Unit|Stormchaser||TUSKEN
+HMW-181|HMW|Unit|Tusken Bantha Rider||CREATURE, TUSKEN
+HMW-182|HMW|Unit|Arena Nexu|Starved for Prey|CREATURE
+HMW-183|HMW|Unit|Nightsister Prodigy||FORCE, NIGHT
+HMW-184|HMW|Unit|Aggrocrab||CREATURE
+HMW-185|HMW|Unit|Ty Yorrick|Monster Hunter|FORCE, BOUNTY HUNTER
+HMW-186|HMW|Unit|Mining Guild Trespasser||VEHICLE, TRANSPORT
+HMW-187|HMW|Unit|Dathomiri Rancor||CREATURE
+HMW-188|HMW|Unit|Giant Gorax||CREATURE
+HMW-189|HMW|Unit|Neebray Manta||CREATURE
+HMW-190|HMW|Upgrade|Enraged||INNATE
+HMW-191|HMW|Upgrade|Hunter's Instinct||INNATE
+HMW-192|HMW|Event|Volley Fire||TACTIC
+HMW-193|HMW|Event|Nightfall||DISASTER
+HMW-194|HMW|Event|Run Amok||DISASTER
+HMW-195|HMW|Event|Catch the Scent||INNATE
+HMW-196|HMW|Unit|Qimir|Everyone Has a Weakness|FORCE
+HMW-197|HMW|Unit|Cid Scaleback|Can't Be Trusted|UNDERWORLD
+HMW-198|HMW|Unit|Treacherous Pyke||UNDERWORLD
+HMW-199|HMW|Unit|Geonosian Picador||SEPARATIST
+HMW-200|HMW|Unit|Rish Loo|Traitorous Minister|SEPARATIST, GUNGAN, OFFICIAL
+HMW-201|HMW|Unit|Sandtrooper Squad||IMPERIAL, TROOPER
+HMW-202|HMW|Unit|Inferno Squad|We can Grieve Later|IMPERIAL, TROOPER
+HMW-203|HMW|Unit|Victor Squadron|In Attack Formation|IMPERIAL, VEHICLE, FIGHTER
+HMW-204|HMW|Unit|Nightbrother|Maul's Gauntlet|VEHICLE, TRANSPORT
+HMW-205|HMW|Upgrade|Intelligence Agency||FORTIFICATION
+HMW-206|HMW|Upgrade|The Tarkin Doctrine|Protect and Punish|LAW
+HMW-207|HMW|Event|Maim||TACTIC
+HMW-208|HMW|Unit|Luke Skywalker|Dreaming Farmboy|FORCE, FRINGE
+HMW-209|HMW|Unit|Corona Squadron X-Wing||NEW REPUBLIC, VEHICLE, FIGHTER
+HMW-210|HMW|Unit|Sol|Compassionate Guardian|FORCE, JEDI
+HMW-211|HMW|Unit|Tech|I Thought it Was Obvious|CLONE
+HMW-212|HMW|Unit|The Chieftain|Here Since the Oceans Dried|TUSKEN
+HMW-213|HMW|Unit|Tribubble Bongo Sub||VEHICLE
+HMW-214|HMW|Unit|Phee Genoa|Liberator of Ancient Wonders|UNDERWORLD
+HMW-215|HMW|Unit|L3-37|We're Programmed to Learn|UNDERWORLD, DROID
+HMW-216|HMW|Upgrade|Insurgent Camp||FORTIFICATION
+HMW-217|HMW|Event|Don't Touch Anything||TRICK
+HMW-218|HMW|Event|New Tactics||LEARNED, TACTIC
+HMW-219|HMW|Unit|Jaxxon|I Can Hear You Breathing!|UNDERWORLD
+HMW-220|HMW|Unit|Clever Trapper||EWOK
+HMW-221|HMW|Unit|Teeka|You're in Luck|JAWA
+HMW-222|HMW|Unit|Sandcrawler Sales Team||JAWA
+HMW-223|HMW|Unit|Therm Scissorpunch|Boastful Gambler|UNDERWORLD
+HMW-224|HMW|Unit|Tusken Raider||TUSKEN
+HMW-225|HMW|Unit|Boba Fett|Family Found|TUSKEN
+HMW-226|HMW|Unit|Gungan Battle Wagon||CREATURE, GUNGAN
+HMW-227|HMW|Unit|Horizon Chaser||FRINGE, VEHICLE, TRANSPORT
+HMW-228|HMW|Unit|Lakeside Shaaks||CREATURE
+HMW-229|HMW|Unit|Lurking Wampa||CREATURE
+HMW-230|HMW|Unit|Raiding Party||TUSKEN
+HMW-231|HMW|Unit|Dragonboat Freighter||UNDERWORLD, VEHICLE, TRANSPORT
+HMW-232|HMW|Unit|Mon Cal Cruiser||REBEL, VEHICLE, CAPITAL SHIP
+HMW-233|HMW|Unit|Awakened Exogorth||CREATURE
+HMW-234|HMW|Unit|Ritual Dragon||CREATURE
+HMW-235|HMW|Upgrade|Gaderffii Stick||ITEM, WEAPON
+HMW-236|HMW|Upgrade|Booma Ball||ITEM, WEAPON
+HMW-237|HMW|Event|Easy Prey||INNATE
+HMW-238|HMW|Event|Exploit Confidence||TACTIC
+HMW-239|HMW|Event|Pounce||TRICK
+HMW-240|HMW|Event|Sandstorm||DISASTER
+HMW-241|HMW|Event|Howl||INNATE
+HMW-242|HMW|Unit|Occupation Officer||IMPERIAL
+HMW-243|HMW|Unit|Sun Fac|Poggle's Second|SEPARATIST
+HMW-244|HMW|Unit|Separatist Harbinger||SEPARATIST, VEHICLE, TRANSPORT
+HMW-245|HMW|Unit|Trandoshan Collaborator||IMPERIAL
+HMW-246|HMW|Unit|Pyke Sarisa||UNDERWORLD, VEHICLE, TRANSPORT
+HMW-247|HMW|Unit|Surveillance Cruiser||IMPERIAL, VEHICLE, CAPITAL SHIP
+HMW-248|HMW|Unit|Defoliator Tank||SEPARATIST, VEHICLE, TANK
+HMW-249|HMW|Unit|Frenzied Tri-Fighters||SEPARATIST, DROID, VEHICLE, FIGHTER
+HMW-250|HMW|Unit|Imperial Cavalry||IMPERIAL, TROOPER
+HMW-251|HMW|Unit|Blockade Ship||SEPARATIST, VEHICLE, CAPITAL SHIP
+HMW-252|HMW|Upgrade|Villainous Ambition||INNATE
+HMW-253|HMW|Event|Forced Pacification||PLAN
+HMW-254|HMW|Unit|Captain Tarpals|Grand Army Captain|GUNGAN, TROOPER
+HMW-255|HMW|Unit|C-3P0|Captivating Storyteller|REBEL, DROID
+HMW-256|HMW|Unit|Jedi Interceptor||JEDI, REPUBLIC, VEHICLE, FIGHTER
+HMW-257|HMW|Unit|Ewok Archers||EWOK
+HMW-258|HMW|Unit|Ryloth Revolutionary Rider||CREATURE, TWI'LEK, TROOPER
+HMW-259|HMW|Unit|Pack Guardian||CREATURE
+HMW-260|HMW|Unit|Queen Amidala|Retaking Theed|NABOO, OFFICIAL
+HMW-261|HMW|Unit|Ben Kenobi|Don't Be Afraid|FORCE, FRINGE, JEDI
+HMW-262|HMW|Unit|Mylaya Rider||CREATURE, WOOKIEE
+HMW-263|HMW|Unit|Wrecker|Wrecking the Empire|CLONE
+HMW-264|HMW|Upgrade|Heroic Bravery||INNATE
+HMW-265|HMW|Upgrade|Twi'lek Kalikori||ITEM
+HMW-266|HMW|Event|Familiar Strategem||TACTIC
+HMW-267|HMW|Event|Renew||INNATE
+HMW-268|HMW|Unit|Offworld Jawa||JAWA
+HMW-269|HMW|Unit|Friendly Eopie||CREATURE
+HMW-270|HMW|Unit|Wild Space Wanderer||FRINGE, VEHICLE, FIGHTER
+HMW-271|HMW|Upgrade|Landing Pad||FORTIFICATION
+HMW-272|HMW|Event|Growth||INNATE
+IC27-001|IC27|Leader|Darth Vader|No One to Stop Us|FORCE, IMPERIAL, SITH
+IC27-T01|IC27|Token Upgrade|Experience||LEARNED
+IC27-002|IC27|Leader|Rey|In Balance|FORCE, RESISTANCE
+IC27-T02|IC27|Token Upgrade|Shield||ARMOR
+IC27-003|IC27|Leader|Kylo Ren|Supreme Leader|FORCE, FIRST ORDER, OFFICIAL
+IC27-004|IC27|Leader|Mace Windu|Here With Backup|FORCE, JEDI, REPUBLIC
+IC27-005|IC27|Leader|Darth Maul|Mechanism of Menace|FORCE, SITH
+IC27-006|IC27|Leader|Luke Skywalker|I Have to Face Him|FORCE, JEDI, REBEL
+IC27-007|IC27|Leader|Asajj Ventress|Bald and Beautiful|FORCE, SEPARATIST, SITH
+IC27-008|IC27|Leader|Princess Leia|On a Diplomatic Mission|REBEL, OFFICIAL
+IC27-009|IC27|Base|City in the Clouds|Cloud City|
+IC27-010|IC27|Base|Echo Base|Hoth|
+IC27-011|IC27|Base|KCM Mining Facility|Mustafar|
+IC27-012|IC27|Base|Mos Eisley|Tatooine|
+IC27-013|IC27|Unit|Nute Gunray|Ring Ring, Space Calling|SEPARATIST, OFFICIAL
+IC27-014|IC27|Unit|Dryden Vos|Thumb-Spiking the Scale|UNDERWORLD
+IC27-015|IC27|Unit|Onyx Squadron Brute||IMPERIAL, VEHICLE, FIGHTER
+IC27-016|IC27|Unit|Rune Haako|Scheming Second|SEPARATIST, OFFICIAL
+IC27-017|IC27|Unit|Death Trooper||IMPERIAL, TROOPER
+IC27-018|IC27|Unit|Magistrate's Scout||IMPERIAL, TROOPER
+IC27-019|IC27|Unit|Soulless One|Soulless Fun|SEPARATIST, VEHICLE, FIGHTER
+IC27-020|IC27|Unit|Admiral Piett|In Command Now|IMPERIAL, OFFICIAL
+IC27-021|IC27|Unit|General Grievous|Four-Armed Menace|SEPARATIST, OFFICIAL
+IC27-022|IC27|Unit|Moff Gideon|Cold Calling|IMPERIAL, OFFICIAL
+IC27-023|IC27|Unit|Grand Moff Tarkin|Cracking Down on Lothal|IMPERIAL, OFFICIAL
+IC27-024|IC27|Unit|Grand Admiral Thrawn|Listen to Me Carefully|IMPERIAL, OFFICIAL
+IC27-025|IC27|Unit|Blizzard One|Veers at the Helm|IMPERIAL, VEHICLE, WALKER
+IC27-026|IC27|Unit|Darth Sidious|Move Against the Jedi|FORCE, SEPARATIST, SITH
+IC27-027|IC27|Unit|AT-AT Suppressor||IMPERIAL, VEHICLE, WALKER
+IC27-028|IC27|Unit|Avenger|Hunting the Rebels|IMPERIAL, VEHICLE, CAPITAL SHIP
+IC27-029|IC27|Unit|Chimaera|Grand Admiral's Might|IMPERIAL, VEHICLE, CAPITAL SHIP
+IC27-030|IC27|Event|Lethal Crackdown||TACTIC
+IC27-031|IC27|Unit|BB-8|Frazzled Friend|RESISTANCE, DROID
+IC27-032|IC27|Unit|Kaydel Connix|Keep Going!|RESISTANCE
+IC27-033|IC27|Unit|Clan Wren Rescuer||MANDALORIAN, TROOPER
+IC27-034|IC27|Unit|Obi-Wan's Interceptor|Nothing Too Fancy|JEDI, REPUBLIC, VEHICLE, FIGHTER
+IC27-035|IC27|Unit|Yoda|A Disturbing Puzzle|FORCE, JEDI, REPUBLIC
+IC27-036|IC27|Unit|Concord Dawn Interceptors||MANDALORIAN, VEHICLE, FIGHTER
+IC27-037|IC27|Unit|Finn|Stand and Fight|RESISTANCE
+IC27-038|IC27|Unit|Admiral Holdo|We Are the Spark|RESISTANCE, OFFICIAL
+IC27-039|IC27|Unit|Ahsoka Tano|Not on My Death Watch|FORCE, JEDI, REPUBLIC
+IC27-040|IC27|Unit|Rose Tico|In the Fight|RESISTANCE
+IC27-041|IC27|Unit|Captain Rex|Unwavering Belief|REPUBLIC, CLONE, TROOPER
+IC27-042|IC27|Unit|Obi-Wan Kenobi|I Sense a Trap|FORCE, JEDI, REPUBLIC
+IC27-043|IC27|Unit|Raddus|Hope of the Resistance|RESISTANCE, VEHICLE, CAPITAL SHIP
+IC27-044|IC27|Event|Hello There||TRICK
+IC27-045|IC27|Unit|Qi'ra|Survivor|UNDERWORLD
+IC27-046|IC27|Event|Vigilant Defense||TACTIC
+IC27-047|IC27|Unit|Moisture Farmer||FRINGE
+IC27-048|IC27|Unit|Desperate Commando||RESISTANCE, TROOPER
+IC27-049|IC27|Unit|Dexter Jettster|OBI-WANNNN!!!|FRINGE
+IC27-050|IC27|Unit|Rotunda Senate Guards||REPUBLIC, TROOPER
+IC27-051|IC27|Unit|Munificent Frigate||SEPARATIST, VEHICLE, CAPITAL SHIP
+IC27-052|IC27|Upgrade|Resilient||INNATE
+IC27-053|IC27|Upgrade|Disciples' Devotion||INNATE
+IC27-054|IC27|Event|Moment of Peace||INNATE
+IC27-055|IC27|Event|Betrayed Trust||TRICK
+IC27-056|IC27|Unit|Allegiant General Pryde|Heartless Efficiency|FIRST ORDER, OFFICIAL
+IC27-057|IC27|Unit|Director Krennic|Architect of Annihilation|IMPERIAL, OFFICIAL
+IC27-058|IC27|Unit|General Veers|Prepared|IMPERIAL, OFFICIAL
+IC27-059|IC27|Unit|Exegol Patroller||FIRST ORDER, SITH, VEHICLE, FIGHTER
+IC27-060|IC27|Unit|Jabba the Hutt|Bounties Left and Right|UNDERWORLD, HUTT
+IC27-061|IC27|Unit|Knight of Ren||FIRST ORDER
+IC27-062|IC27|Unit|Admiral Motti|Conan in Command|IMPERIAL, OFFICIAL
+IC27-063|IC27|Unit|Kylo's TIE Silencer|Follow My Lead|FIRST ORDER, VEHICLE, FIGHTER
+IC27-064|IC27|Unit|Captain Phasma|On My Command|FIRST ORDER, TROOPER
+IC27-065|IC27|Unit|Darth Maul|Mindful Apprentice|FORCE, SITH
+IC27-066|IC27|Unit|Mother Talzin|The Time Has Come|FORCE, NIGHT
+IC27-067|IC27|Unit|Darth Vader|Useless to Resist|FORCE, IMPERIAL, SITH
+IC27-068|IC27|Unit|Devastator|Lord Vader's Flagship|IMPERIAL, VEHICLE, CAPITAL SHIP
+IC27-069|IC27|Event|Apology Accepted||TACTIC
+IC27-070|IC27|Unit|C-3PO|Impulse Buy|REBEL, DROID
+IC27-071|IC27|Unit|Avar Kriss|For Light and Life|FORCE, JEDI, REPUBLIC
+IC27-072|IC27|Unit|Lor San Tekka|Secret Keeper|RESISTANCE
+IC27-073|IC27|Unit|Phoenix Squadron A-Wing||REBEL, VEHICLE, FIGHTER
+IC27-074|IC27|Unit|Advanced Recon Commando||REPUBLIC, CLONE, TROOPER
+IC27-075|IC27|Unit|Red Leader|Wait For My Signal|REBEL, VEHICLE, FIGHTER
+IC27-076|IC27|Unit|Clone Commander Cody|Loyal to the Republic|REPUBLIC, CLONE, TROOPER
+IC27-077|IC27|Unit|Mon Mothma|Truth is an Abyss|REBEL, OFFICIAL
+IC27-078|IC27|Unit|Anakin Skywalker|Destined for Darkness|FORCE, JEDI, REPUBLIC
+IC27-079|IC27|Unit|Qui-Gon Jinn|Unwavering Belief|FORCE, JEDI, REPUBLIC
+IC27-080|IC27|Unit|Bright Hope|Narrow Escape|REBEL, VEHICLE, TRANSPORT
+IC27-081|IC27|Unit|Mace Windu|Dropping By|FORCE, JEDI, REPUBLIC
+IC27-082|IC27|Unit|Luke Skywalker|Do You Read Me?|FORCE, REBEL
+IC27-083|IC27|Unit|Padmé Amidala|With Great Pleasure|NABOO, REPUBLIC, OFFICIAL
+IC27-084|IC27|Unit|Negotiator|Prepare the Troops|REPUBLIC, VEHICLE, CAPITAL SHIP
+IC27-085|IC27|Upgrade|Inspiring Mentor||INNATE
+IC27-086|IC27|Unit|Enfys Nest|No More!|UNDERWORLD
+IC27-087|IC27|Event|Issue a Command||PLAN
+IC27-088|IC27|Unit|Senator's Aide||REPUBLIC, OFFICIAL
+IC27-089|IC27|Unit|Maz Kanata|It Calls to You|UNDERWORLD
+IC27-090|IC27|Unit|Homestead Militia||FRINGE, TROOPER
+IC27-091|IC27|Unit|Defenders of the Forest||EWOK
+IC27-092|IC27|Unit|Resupply Carrier||IMPERIAL, VEHICLE, CAPITAL SHIP
+IC27-093|IC27|Upgrade|Academy Training||LEARNED
+IC27-094|IC27|Event|Dogfight||TACTIC
+IC27-095|IC27|Event|Tandem Assault||TACTIC
+IC27-096|IC27|Event|Moment of Glory||TACTIC
+IC27-097|IC27|Unit|Death Star Stormtrooper||IMPERIAL, TROOPER
+IC27-098|IC27|Unit|Commander Pyre|Golden Menace|FIRST ORDER, TROOPER
+IC27-099|IC27|Unit|Eighth Brother|Ill-Fated Escape|FORCE, IMPERIAL, INQUISITOR
+IC27-100|IC27|Unit|Special Forces TIE Fighter||FIRST ORDER, VEHICLE, FIGHTER
+IC27-101|IC27|Unit|General Hux|Fire Ventral Cannons!|FIRST ORDER, OFFICIAL
+IC27-102|IC27|Unit|Third Sister|Reckless|FORCE, IMPERIAL, INQUISITOR
+IC27-103|IC27|Unit|Grand Inquisitor|How the Mighty Will Fall|FORCE, IMPERIAL, INQUISITOR
+IC27-104|IC27|Unit|The Inquisitor's TIE|Would Rather Win|IMPERIAL, VEHICLE, FIGHTER, INQUISITOR
+IC27-105|IC27|Unit|General Veers|Leading the Assault|IMPERIAL, OFFICIAL
+IC27-106|IC27|Unit|Kylo Ren|Relentless|FORCE, FIRST ORDER
+IC27-107|IC27|Unit|Aurra Sing|Getting Even|UNDERWORLD, BOUNTY HUNTER
+IC27-108|IC27|Unit|Savage Opress|Monster|FORCE, NIGHT, UNDERWORLD
+IC27-109|IC27|Unit|Supreme Leader Snoke|Darkness Rising|FORCE, FIRST ORDER, OFFICIAL
+IC27-110|IC27|Unit|Supremacy|Destroy the Resistance|FIRST ORDER, VEHICLE, CAPITAL SHIP
+IC27-111|IC27|Upgrade|Battle Fury||INNATE
+IC27-112|IC27|Unit|Rebellious Functionary||REBEL, OFFICIAL
+IC27-113|IC27|Unit|Ezra Bridger|Down With the Freedom|FORCE, JEDI, REBEL, SPECTRE
+IC27-114|IC27|Unit|Cassian Andor|Blending In|REBEL
+IC27-115|IC27|Unit|Poe Dameron|Hero of the Resistance|RESISTANCE
+IC27-116|IC27|Unit|Black One|Draw Fire, Twice|RESISTANCE, VEHICLE, FIGHTER
+IC27-117|IC27|Unit|Hera Syndulla|Against the Odds|REBEL, TWI'LEK, SPECTRE
+IC27-118|IC27|Unit|Jedi Knight||FORCE, JEDI
+IC27-119|IC27|Unit|Sabine Wren|Liberator of Krownest|MANDALORIAN, REBEL, SPECTRE
+IC27-120|IC27|Unit|Rey|Embracing Destiny|FORCE
+IC27-121|IC27|Unit|Kanan Jarrus|Sometimes I Hate Being Right|FORCE, JEDI, REBEL, SPECTRE
+IC27-122|IC27|Unit|The Ghost|Whale Watching|REBEL, VEHICLE, TRANSPORT, SPECTRE
+IC27-123|IC27|Unit|Jyn Erso|Her Father's Revenge|REBEL
+IC27-124|IC27|Unit|K-2SO|Evacuate the Vault Door|REBEL, DROID
+IC27-125|IC27|Event|Bold Resistance||TACTIC
+IC27-126|IC27|Unit|Saw Gerrera|For the Cause|REBEL
+IC27-127|IC27|Event|Act of Aggression||INNATE
+IC27-128|IC27|Unit|Reckless Rebel||REBEL, TWI'LEK
+IC27-129|IC27|Unit|DRK-1 Probe Droid||DROID
+IC27-130|IC27|Unit|Cartel Interceptor||UNDERWORLD, VEHICLE, FIGHTER
+IC27-131|IC27|Unit|Cham Syndulla|Rallying Ryloth|REBEL, TWI'LEK
+IC27-132|IC27|Unit|Insurgent Saboteurs||REBEL, TROOPER
+IC27-133|IC27|Upgrade|Infiltrator's Skill||LEARNED
+IC27-134|IC27|Event|Desperate Attack||TACTIC
+IC27-135|IC27|Event|Power Failure||TACTIC
+IC27-136|IC27|Event|Open Fire||TACTIC
+IC27-137|IC27|Unit|Kintan Intimidator||UNDERWORLD
+IC27-138|IC27|Unit|Banshee|Scream Machine|SEPARATIST, VEHICLE, TRANSPORT
+IC27-139|IC27|Unit|Bib Fortuna|Jabba's Majordomo|UNDERWORLD, TWI'LEK
+IC27-140|IC27|Unit|Separatist Commando||SEPARATIST, DROID, TROOPER
+IC27-141|IC27|Unit|Banking Clan Shuttle||SEPARATIST, VEHICLE, TRANSPORT
+IC27-142|IC27|Unit|Greedo|Big-Timer|UNDERWORLD, BOUNTY HUNTER
+IC27-143|IC27|Unit|Wat Tambor|Warped Warbling|SEPARATIST, OFFICIAL
+IC27-144|IC27|Unit|Jango Fett|Straight Shooter|SEPARATIST, BOUNTY HUNTER
+IC27-145|IC27|Unit|Poggle the Lesser|Secret Designs|SEPARATIST, OFFICIAL
+IC27-146|IC27|Unit|Boba Fett|Compensated if He Dies|UNDERWORLD, BOUNTY HUNTER
+IC27-147|IC27|Unit|Asajj Ventress|Death From Above|FORCE, SEPARATIST, SITH
+IC27-148|IC27|Unit|Count Dooku|Silver-Tongued|FORCE, SEPARATIST, SITH, OFFICIAL
+IC27-149|IC27|Unit|The Invisible Hand|Confederate Might|SEPARATIST, VEHICLE, CAPITAL SHIP
+IC27-150|IC27|Upgrade|Frozen in Carbonite||CONDITION
+IC27-151|IC27|Unit|R2-D2|The First Protagonist|REBEL, DROID
+IC27-152|IC27|Unit|Bravo Squadron Fighter||NABOO, VEHICLE, FIGHTER
+IC27-153|IC27|Unit|Greef Karga|I Celebrate Your Success|OFFICIAL
+IC27-154|IC27|Unit|Grogu|Irresistible|FORCE
+IC27-155|IC27|Unit|Han Solo|Gamblin' Man|REBEL
+IC27-156|IC27|Unit|J-Type Nubian Starship||NABOO, VEHICLE, TRANSPORT
+IC27-157|IC27|Unit|The Mandalorian|From the Shadows|MANDALORIAN, BOUNTY HUNTER
+IC27-158|IC27|Unit|Millennium Falcon|Ya-Hoo!|REBEL, VEHICLE, TRANSPORT
+IC27-159|IC27|Unit|Princess Leia|Calculated Distraction|REBEL, OFFICIAL
+IC27-160|IC27|Unit|Tantive IV|For Alderaan|REBEL, VEHICLE, CAPITAL SHIP
+IC27-161|IC27|Unit|Han Solo|Scruffy-Looking Nerf Herder|REBEL
+IC27-162|IC27|Unit|Chewbacca|Cool Backpack|REBEL, WOOKIEE
+IC27-163|IC27|Unit|Bo-Katan Kryze|Right Place, Right Time|MANDALORIAN
+IC27-164|IC27|Unit|Millennium Falcon|Bucket of Bolts|REBEL, VEHICLE, TRANSPORT
+IC27-165|IC27|Unit|Luke Skywalker|Overplaying His Hand|FORCE, REBEL
+IC27-166|IC27|Event|I've Got A Bad Feeling||INNATE
+IC27-167|IC27|Unit|Lando Calrissian|Check This Out|OFFICIAL
+IC27-168|IC27|Event|Cunning Ploy||TRICK
+IC27-169|IC27|Unit|A-Wing||VEHICLE, FIGHTER
+IC27-170|IC27|Unit|B1 Security Team||SEPARATIST, DROID, TROOPER
+IC27-171|IC27|Unit|Swoop Racer||FRINGE
+IC27-172|IC27|Unit|Razor Crest|Stay Off the Ice|MANDALORIAN, VEHICLE, TRANSPORT
+IC27-173|IC27|Unit|Hidden Sharpshooter||REPUBLIC, CLONE, TROOPER
+IC27-174|IC27|Upgrade|Preparation||PLAN
+IC27-175|IC27|Event|Shoot First||TRICK
+IC27-176|IC27|Event|Breaking In||TACTIC
+IC27-177|IC27|Event|Force Illusion||FORCE, TRICK
+IC27-178|IC27|Unit|TIE/ln Fighter||IMPERIAL, VEHICLE, FIGHTER
+IC27-179|IC27|Unit|Morgan Elsbeth|Tales Based on Truths|FORCE, IMPERIAL, NIGHT
+IC27-180|IC27|Unit|Super Battle Droid||SEPARATIST, DROID, TROOPER
+IC27-181|IC27|Unit|Rogue-class Starfighter||SEPARATIST, VEHICLE, FIGHTER
+IC27-182|IC27|Unit|HK-87 Assassin Droid||IMPERIAL, DROID
+IC27-183|IC27|Unit|AT-ST||IMPERIAL, VEHICLE, WALKER
+IC27-184|IC27|Event|Consumed by the Dark Side||FORCE
+IC27-185|IC27|Event|I Am Your Father||GAMBIT
+IC27-186|IC27|Unit|R2-D2|Ignoring Protocol|REBEL, DROID
+IC27-187|IC27|Unit|Jar Jar Binks|Bumbling Representative|REPUBLIC, GUNGAN, OFFICIAL
+IC27-188|IC27|Unit|C-3P0|Protocol Droid|REBEL, DROID
+IC27-189|IC27|Unit|Phase I Clone Trooper||REPUBLIC, CLONE, TROOPER
+IC27-190|IC27|Unit|Dilapidated Ski Speeder||RESISTANCE, VEHICLE, SPEEDER
+IC27-191|IC27|Unit|Medical Frigate||REPUBLIC, VEHICLE, CAPITAL SHIP
+IC27-192|IC27|Unit|Eta-2 Light Interceptor||REPUBLIC, VEHICLE, FIGHTER
+IC27-193|IC27|Event|Coordinated Front||PLAN
+IC27-194|IC27|Event|You're My Only Hope||GAMBIT

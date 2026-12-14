@@ -1,0 +1,750 @@
+SOR-001|SOR|Leader|Director Krennic|Aspiring to Authority|IMPERIAL, OFFICIAL
+SOR-T01|SOR|Token Upgrade|Experience||LEARNED
+SOR-002|SOR|Leader|Iden Versio|Infero Squad Commander|IMPERIAL, TROOPER
+SOR-T02|SOR|Token Upgrade|Shield||ARMOR
+SOR-003|SOR|Leader|Chewbacca|Walking Carpet|UNDERWORLD, WOOKIEE
+SOR-004|SOR|Leader|Chirrut Îmwe|One With the Force|FORCE, REBEL
+SOR-005|SOR|Leader|Luke Skywalker|Faithful Friend|FORCE, REBEL
+SOR-006|SOR|Leader|Emperor Palpatine|Galactic Ruler|FORCE, IMPERIAL, SITH, OFFICIAL
+SOR-007|SOR|Leader|Grand Moff Tarkin|Oversector Governor|IMPERIAL, OFFICIAL
+SOR-008|SOR|Leader|Hera Syndulla|Spectre Two|REBEL, TWI'LEK, SPECTRE
+SOR-009|SOR|Leader|Leia Organa|Alliance General|REBEL, OFFICIAL
+SOR-010|SOR|Leader|Darth Vader|Dark Lord of the Sith|FORCE, IMPERIAL, SITH
+SOR-011|SOR|Leader|Grand Inquisitor|Hunting The Jedi|FORCE, IMPERIAL, INQUISITOR
+SOR-012|SOR|Leader|IG-88|Ruthless Bounty Hunter|UNDERWORLD, DROID, BOUNTY HUNTER
+SOR-013|SOR|Leader|Cassian Andor|Dedicated to the Rebellion|REBEL
+SOR-014|SOR|Leader|Sabine Wren|Galvanized Revolutionary|MANDALORIAN, REBEL, SPECTRE
+SOR-015|SOR|Leader|Boba Fett|Collecting the Bounty|UNDERWORLD, BOUNTY HUNTER
+SOR-016|SOR|Leader|Grand Admiral Thrawn|Patient and Insightful|IMPERIAL, OFFICIAL
+SOR-017|SOR|Leader|Han Solo|Audacious Smuggler|UNDERWORLD
+SOR-018|SOR|Leader|Jyn Erso|Resisting Oppression|REBEL
+SOR-019|SOR|Base|Security Complex|Scarif|
+SOR-020|SOR|Base|Capital City|Lothal|
+SOR-021|SOR|Base|Dagobah Swamp|Dagobah|
+SOR-022|SOR|Base|Energy Conversion Lab|Eadu|
+SOR-023|SOR|Base|Command Center|Death Star|
+SOR-024|SOR|Base|Echo Base|Hoth|
+SOR-025|SOR|Base|Tarkintown|Lothal|
+SOR-026|SOR|Base|Catacombs of Cadera|Jedha|
+SOR-027|SOR|Base|Kestro City|Vardos|
+SOR-028|SOR|Base|Jedha City|Jedha|
+SOR-029|SOR|Base|Administrator's Tower|Cloud City|
+SOR-030|SOR|Base|Chopper Base|Atollon|
+SOR-031|SOR|Unit|Inferno Four|Unforgetting|IMPERIAL, VEHICLE, FIGHTER
+SOR-032|SOR|Unit|Scout Bike Pursuer||IMPERIAL, TROOPER
+SOR-033|SOR|Unit|Death Trooper||IMPERIAL, TROOPER
+SOR-034|SOR|Unit|Del Meeko|Providing Overwatch|IMPERIAL, TROOPER
+SOR-035|SOR|Unit|Lieutenant Childsen|Death Star Prison Warden|IMPERIAL, OFFICIAL
+SOR-036|SOR|Unit|Gideon Hask|Ruthless Loyalist|IMPERIAL, TROOPER
+SOR-037|SOR|Unit|Academy Defense Walker||IMPERIAL, VEHICLE, WALKER
+SOR-038|SOR|Unit|Count Dooku|Darth Tyrannus|FORCE, SEPARATIST, SITH
+SOR-039|SOR|Unit|AT-AT Suppressor||IMPERIAL, VEHICLE, WALKER
+SOR-040|SOR|Unit|Avenger|Hunting Star Destroyer|IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-041|SOR|Event|Power of the Dark Side||INNATE
+SOR-042|SOR|Event|Search Your Feelings||INNATE
+SOR-043|SOR|Event|Superlaser Blast||DISASTER, TACTIC
+SOR-044|SOR|Unit|Restored ARC-170||REBEL, VEHICLE, FIGHTER
+SOR-045|SOR|Unit|Yoda|Old Master|FORCE, JEDI
+SOR-046|SOR|Unit|Consular Security Force||REBEL, TROOPER
+SOR-047|SOR|Unit|Kanan Jarrus|Revealed Jedi|FORCE, JEDI, REBEL, SPECTRE
+SOR-048|SOR|Unit|Vigilant Honor Guards||REBEL
+SOR-049|SOR|Unit|Obi-Wan Kenobi|Following Fate|FORCE, JEDI
+SOR-050|SOR|Unit|The Ghost|Spectre Home Base|REBEL, VEHICLE, TRANSPORT, SPECTRE
+SOR-051|SOR|Unit|Luke Skywalker|Jedi Knight|FORCE, JEDI, REBEL
+SOR-052|SOR|Unit|Redemption|Medical Frigate|REBEL, VEHICLE, CAPITAL SHIP
+SOR-053|SOR|Upgrade|Luke's Lightsaber||ITEM, WEAPON, LIGHTSABER
+SOR-054|SOR|Upgrade|Jedi Lightsaber||ITEM, WEAPON, LIGHTSABER
+SOR-055|SOR|Event|The Force Is With Me||FORCE
+SOR-056|SOR|Unit|Bendu|The One in the Middle|FORCE, CREATURE
+SOR-057|SOR|Upgrade|Protector||INNATE
+SOR-058|SOR|Event|Vigilance||INNATE
+SOR-059|SOR|Unit|2-1B Surgical Droid||DROID
+SOR-060|SOR|Unit|Distant Patroller||FRINGE, VEHICLE, FIGHTER
+SOR-061|SOR|Unit|Guardian of the Whills||FORCE, FRINGE
+SOR-062|SOR|Unit|Regional Governor||IMPERIAL, OFFICIAL
+SOR-063|SOR|Unit|Cloud City Wing Guard||FRINGE, TROOPER
+SOR-064|SOR|Unit|Wilderness Fighter||TROOPER
+SOR-065|SOR|Unit|Baze Malbus|Temple Guardian|FRINGE
+SOR-066|SOR|Unit|System Patrol Craft||VEHICLE, FIGHTER
+SOR-067|SOR|Unit|Rugged Survivors||FRINGE
+SOR-068|SOR|Unit|Cargo Juggernaut||VEHICLE, TANK
+SOR-069|SOR|Upgrade|Resilient||INNATE
+SOR-070|SOR|Upgrade|Devotion||INNATE
+SOR-071|SOR|Upgrade|Electrostaff||ITEM, WEAPON
+SOR-072|SOR|Upgrade|Entrenched||CONDITION
+SOR-073|SOR|Event|Moment of Peace||INNATE
+SOR-074|SOR|Event|Repair||SUPPLY
+SOR-075|SOR|Event|It Binds All Things||FORCE
+SOR-076|SOR|Event|Make an Opening||TACTIC
+SOR-077|SOR|Event|Takedown||TACTIC
+SOR-078|SOR|Event|Vanquish||TACTIC
+SOR-079|SOR|Unit|Admiral Piett|Captain of the Executor|IMPERIAL, OFFICIAL
+SOR-080|SOR|Unit|General Tagge|Concerned Commander|IMPERIAL, OFFICIAL
+SOR-081|SOR|Unit|Seasoned Shoretrooper||IMPERIAL, TROOPER
+SOR-082|SOR|Unit|Emperor's Royal Guard||IMPERIAL
+SOR-083|SOR|Unit|Superlaser Technician||IMPERIAL
+SOR-084|SOR|Unit|Grand Moff Tarkin|Death Star Overseer|IMPERIAL, OFFICIAL
+SOR-085|SOR|Unit|Rukh|Thrawn's Assassin|IMPERIAL
+SOR-086|SOR|Unit|Gladiator Star Destroyer||IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-087|SOR|Unit|Darth Vader|Commanding the First Legion|FORCE, IMPERIAL, SITH
+SOR-088|SOR|Unit|Blizzard Assault AT-AT||IMPERIAL, VEHICLE, WALKER
+SOR-089|SOR|Unit|Relentless|Konstantine's Folly|IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-090|SOR|Unit|Devastator|Inescapable|IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-091|SOR|Event|The Emperor's Legion||IMPERIAL, SUPPLY
+SOR-092|SOR|Event|Overwhelming Barrage||TACTIC
+SOR-093|SOR|Unit|Alliance Dispatcher||REBEL
+SOR-094|SOR|Unit|Bail Organa|Rebel Councilor|REBEL, OFFICIAL
+SOR-095|SOR|Unit|Battlefield Marine||REBEL, TROOPER
+SOR-096|SOR|Unit|Mon Mothma|Voice of the Rebellion|REBEL, OFFICIAL
+SOR-097|SOR|Unit|Admiral Ackbar|Brilliant Strategist|REBEL, OFFICIAL
+SOR-098|SOR|Unit|Echo Base Defender||REBEL, TROOPER
+SOR-099|SOR|Unit|Bright Hope|The Last Transport|REBEL, VEHICLE, TRANSPORT
+SOR-100|SOR|Unit|Wedge Antilles|Star of the Rebellion|REBEL
+SOR-101|SOR|Unit|Rogue Squadron Skirmisher||REBEL, VEHICLE, SPEEDER
+SOR-102|SOR|Unit|Home One|Alliance Flagship|REBEL, VEHICLE, CAPITAL SHIP
+SOR-103|SOR|Event|Rebel Assault||REBEL, TACTIC
+SOR-104|SOR|Event|U-Wing Reinforcement||SUPPLY
+SOR-105|SOR|Unit|General Krell|Heartless Tactician|FORCE, JEDI, REPUBLIC
+SOR-106|SOR|Event|Attack Pattern Delta||TACTIC
+SOR-107|SOR|Event|Command||INNATE
+SOR-108|SOR|Unit|Vanguard Infantry||TROOPER
+SOR-109|SOR|Unit|Colonel Yularen|ISB Director|IMPERIAL, OFFICIAL
+SOR-110|SOR|Unit|Frontline Shuttle||VEHICLE, TRANSPORT
+SOR-111|SOR|Unit|Patrolling V-Wing||VEHICLE, FIGHTER
+SOR-112|SOR|Unit|Consortium StarViper||FRINGE, VEHICLE, FIGHTER
+SOR-113|SOR|Unit|Homestead Militia||FRINGE, TROOPER
+SOR-114|SOR|Unit|Escort Skiff||UNDERWORLD, VEHICLE, SPEEDER
+SOR-115|SOR|Unit|Agent Kallus|Seeking the Rebels|IMPERIAL, TROOPER
+SOR-116|SOR|Unit|Steadfast Battalion||TROOPER
+SOR-117|SOR|Unit|Mercenary Company||UNDERWORLD, TROOPER
+SOR-118|SOR|Unit|97th Legion|Keeping the Peace on Sullust|IMPERIAL, TROOPER
+SOR-119|SOR|Unit|Reinforcement Walker||VEHICLE, WALKER
+SOR-120|SOR|Upgrade|Academy Training||LEARNED
+SOR-121|SOR|Upgrade|Hardpoint Heavy Blaster||MODIFICATION, WEAPON
+SOR-122|SOR|Upgrade|Traitorous||INNATE
+SOR-123|SOR|Event|Recruit||SUPPLY
+SOR-124|SOR|Event|Tactical Advantage||TACTIC
+SOR-125|SOR|Event|Prepare For Takeoff||PLAN
+SOR-126|SOR|Event|Resupply||SUPPLY
+SOR-127|SOR|Event|Strike True||TACTIC
+SOR-128|SOR|Unit|Death Star Stormtrooper||IMPERIAL, TROOPER
+SOR-129|SOR|Unit|Admiral Ozzel|Overconfident|IMPERIAL, OFFICIAL
+SOR-130|SOR|Unit|First Legion Snowtrooper||IMPERIAL, TROOPER
+SOR-131|SOR|Unit|Fifth Brother|Fear Hunter|FORCE, IMPERIAL, INQUISITOR
+SOR-132|SOR|Unit|Imperial Interceptor||IMPERIAL, VEHICLE, FIGHTER
+SOR-133|SOR|Unit|Seventh Sister|Implacable Inquisitor|FORCE, IMPERIAL, INQUISITOR
+SOR-134|SOR|Unit|Ruthless Raider||IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-135|SOR|Unit|Emperor Palpatine|Master of the Dark Side|FORCE, IMPERIAL, SITH, OFFICIAL
+SOR-136|SOR|Upgrade|Vader's Lightsaber||ITEM, WEAPON, LIGHTSABER
+SOR-137|SOR|Upgrade|Fallen Lightsaber||ITEM, WEAPON, LIGHTSABER
+SOR-138|SOR|Event|Force Lightning||FORCE
+SOR-139|SOR|Event|Force Choke||FORCE
+SOR-140|SOR|Unit|SpecForce Soldier||REBEL, TROOPER
+SOR-141|SOR|Unit|Green Squadron A-Wing||REBEL, VEHICLE, FIGHTER
+SOR-142|SOR|Unit|Sabine Wren|Explosives Artist|MANDALORIAN, REBEL, SPECTRE
+SOR-143|SOR|Unit|Fighters For Freedom||REBEL, TROOPER
+SOR-144|SOR|Unit|Red Three|Unstoppable|REBEL, VEHICLE, FIGHTER
+SOR-145|SOR|Unit|K-2SO|Cassian's Counterpart|REBEL, DROID
+SOR-146|SOR|Unit|Zeb Orrelios|Headstrong Warrior|REBEL, SPECTRE
+SOR-147|SOR|Unit|Black One|Scourge of Starkiller Base|RESISTANCE, VEHICLE, FIGHTER
+SOR-148|SOR|Unit|Guerilla Attack Pod||REBEL, VEHICLE, WALKER
+SOR-149|SOR|Unit|Mace Windu|Party Crasher|FORCE, JEDI, REPUBLIC
+SOR-150|SOR|Event|Heroic Sacrifice||TACTIC
+SOR-151|SOR|Event|Karabast||SPECTRE
+SOR-152|SOR|Event|For a Cause I Believe In||INNATE
+SOR-153|SOR|Unit|Saw Gerrera|Extremist|REBEL
+SOR-154|SOR|Event|Rallying Cry||TACTIC
+SOR-155|SOR|Event|Aggression||INNATE
+SOR-156|SOR|Unit|Benthic "Two Tubes"|Partisan Lieutenant|REBEL, TROOPER
+SOR-157|SOR|Unit|Cantina Braggart||UNDERWORLD
+SOR-158|SOR|Unit|Jedha Agitator||REBEL
+SOR-159|SOR|Unit|Partisan Insurgent||REBEL, TROOPER
+SOR-160|SOR|Unit|Wolffe|Suspicious Veteran|FRINGE, CLONE
+SOR-161|SOR|Unit|Ardent Sympathizer||TROOPER
+SOR-162|SOR|Unit|Disabling Fang Fighter||MANDALORIAN, VEHICLE, FIGHTER
+SOR-163|SOR|Unit|Star Wing Scout||VEHICLE, FIGHTER
+SOR-164|SOR|Unit|Wampa||CREATURE
+SOR-165|SOR|Unit|Occupier Siege Tank||IMPERIAL, VEHICLE, TANK
+SOR-166|SOR|Upgrade|Infiltrator's Skill||LEARNED
+SOR-167|SOR|Event|Force Throw||FORCE
+SOR-168|SOR|Event|Precision Fire||TACTIC
+SOR-169|SOR|Event|Keep Fighting||TACTIC
+SOR-170|SOR|Event|Power Failure||TACTIC
+SOR-171|SOR|Event|Mission Briefing||PLAN
+SOR-172|SOR|Event|Open Fire||TACTIC
+SOR-173|SOR|Event|Bombing Run||TACTIC
+SOR-174|SOR|Event|Smoke and Cinders||DISASTER
+SOR-175|SOR|Event|Forced Surrender||PLAN
+SOR-176|SOR|Unit|ISB Agent||IMPERIAL
+SOR-177|SOR|Unit|Bib Fortuna|Jabba's Majordomo|UNDERWORLD, TWI'LEK
+SOR-178|SOR|Unit|Cartel Spacer||UNDERWORLD, VEHICLE, FIGHTER
+SOR-179|SOR|Unit|Boba Fett|Disintegrator|UNDERWORLD, BOUNTY HUNTER
+SOR-180|SOR|Unit|Seventh Fleet Defender||IMPERIAL, VEHICLE, FIGHTER
+SOR-181|SOR|Unit|Jabba the Hutt|Cunning Daimyo|UNDERWORLD, HUTT
+SOR-182|SOR|Unit|Bossk|Deadly Stalker|UNDERWORLD, BOUNTY HUNTER
+SOR-183|SOR|Unit|Bounty Hunter Crew||UNDERWORLD, BOUNTY HUNTER
+SOR-184|SOR|Unit|Fett's Firespray|Pursuing the Bounty|UNDERWORLD, VEHICLE, TRANSPORT
+SOR-185|SOR|Unit|Chimaera|Flagship of the Seventh Fleet|IMPERIAL, VEHICLE, CAPITAL SHIP
+SOR-186|SOR|Event|No Good to Me Dead||PLAN
+SOR-187|SOR|Event|I Had No Choice||TRICK
+SOR-188|SOR|Unit|Chopper|Metal Menace|REBEL, DROID, SPECTRE
+SOR-189|SOR|Unit|Leia Organa|Defiant Princess|REBEL, OFFICIAL
+SOR-190|SOR|Unit|Lothal Insurgent||REBEL
+SOR-191|SOR|Unit|Vanguard Ace||NEW REPUBLIC, VEHICLE, FIGHTER
+SOR-192|SOR|Unit|Ezra Bridger|Resourceful Troublemaker|FORCE, REBEL, SPECTRE
+SOR-193|SOR|Unit|Millennium Falcon|Piece Of Junk|UNDERWORLD, VEHICLE, TRANSPORT
+SOR-194|SOR|Unit|Rogue Operative||REBEL, TROOPER
+SOR-195|SOR|Unit|Auzituck Liberator Gunship||VEHICLE, FIGHTER
+SOR-196|SOR|Unit|Chewbacca|Loyal Companion|UNDERWORLD, WOOKIEE
+SOR-197|SOR|Unit|Lando Calrissian|Responsible Businessman|FRINGE, OFFICIAL
+SOR-198|SOR|Unit|Han Solo|Reluctant Hero|UNDERWORLD
+SOR-199|SOR|Event|Bamboozle||TRICK
+SOR-200|SOR|Event|Spark of Rebellion||SPECTRE
+SOR-201|SOR|Unit|Bodhi Rook|Imperial Defector|IMPERIAL, REBEL
+SOR-202|SOR|Unit|Cantina Bouncer||FRINGE
+SOR-203|SOR|Event|Cunning||INNATE
+SOR-204|SOR|Unit|Greedo|Slow on the Draw|UNDERWORLD, BOUNTY HUNTER
+SOR-205|SOR|Unit|Jawa Scavenger||FRINGE, JAWA
+SOR-206|SOR|Unit|Mining Guild TIE Fighter||FRINGE, VEHICLE, FIGHTER
+SOR-207|SOR|Unit|Crafty Smuggler||UNDERWORLD
+SOR-208|SOR|Unit|Outer Rim Headhunter||FRINGE, VEHICLE, FIGHTER
+SOR-209|SOR|Unit|Pirated Starfighter||UNDERWORLD, VEHICLE, FIGHTER
+SOR-210|SOR|Unit|Swoop Racer||FRINGE
+SOR-211|SOR|Unit|Gamorrean Guards||UNDERWORLD
+SOR-212|SOR|Unit|Strafing Gunship||UNDERWORLD, VEHICLE, FIGHTER
+SOR-213|SOR|Unit|Syndicate Lackeys||UNDERWORLD
+SOR-214|SOR|Upgrade|Smuggling Compartment||MODIFICATION
+SOR-215|SOR|Event|Snapshot Reflexes||LEARNED
+SOR-216|SOR|Event|Disarm||TACTIC
+SOR-217|SOR|Event|Shoot First||TRICK
+SOR-218|SOR|Event|Asteroid Sanctuary||TRICK
+SOR-219|SOR|Event|Sneak Attack||TRICK
+SOR-220|SOR|Event|Surprise Strike||TACTIC
+SOR-221|SOR|Event|Outmaneuver||TACTIC
+SOR-222|SOR|Event|Waylay||TRICK
+SOR-223|SOR|Event|Don't Get Cocky||GAMBIT
+SOR-224|SOR|Event|Change of Heart||GAMBIT
+SOR-225|SOR|Unit|TIE/ln Fighter||IMPERIAL, VEHICLE, FIGHTER
+SOR-226|SOR|Unit|Admiral Motti|Brazen and Scornful|IMPERIAL, OFFICIAL
+SOR-227|SOR|Unit|Snowtrooper Lieutenant||IMPERIAL, TROOPER
+SOR-228|SOR|Unit|Viper Probe Droid||IMPERIAL, DROID
+SOR-229|SOR|Unit|Cell Block Guard||IMPERIAL, TROOPER
+SOR-230|SOR|Unit|General Veers|Blizzard Force Commander|IMPERIAL, OFFICIAL
+SOR-231|SOR|Unit|TIE Advanced||IMPERIAL, VEHICLE, FIGHTER
+SOR-232|SOR|Unit|AT-ST||IMPERIAL, VEHICLE, WALKER
+SOR-233|SOR|Event|I Am Your Father||GAMBIT
+SOR-234|SOR|Event|Maximum Firepower||IMPERIAL, TACTIC
+SOR-235|SOR|Event|Galactic Ambition||INNATE
+SOR-236|SOR|Unit|R2-D2|Ignoring Protocol|REBEL, DROID
+SOR-237|SOR|Unit|Alliance X-Wing||REBEL, VEHICLE, FIGHTER
+SOR-238|SOR|Unit|C-3P0|Protocol Droid|REBEL, DROID
+SOR-239|SOR|Unit|Rebel Pathfinder||REBEL, TROOPER
+SOR-240|SOR|Unit|Fleet Lieutenant||REBEL, TROOPER
+SOR-241|SOR|Unit|Wing Leader||REBEL, VEHICLE, FIGHTER
+SOR-242|SOR|Unit|General Dodonna|Massassi Group Commander|REBEL, OFFICIAL
+SOR-243|SOR|Unit|Regional Sympathizers||REBEL
+SOR-244|SOR|Unit|Snowspeeder||REBEL, VEHICLE, SPEEDER
+SOR-245|SOR|Event|Medal Ceremony||REBEL
+SOR-246|SOR|Event|You're My Only Hope||GAMBIT
+SOR-247|SOR|Unit|Underworld Thug||UNDERWORLD
+SOR-248|SOR|Unit|Volunteer Soldier||TROOPER
+SOR-249|SOR|Unit|Frontier AT-RT||VEHICLE, WALKER
+SOR-250|SOR|Unit|Corellian Freighter||VEHICLE, TRANSPORT
+SOR-251|SOR|Event|Confiscate||LAW
+SOR-252|SOR|Event|Restock||SUPPLY
+SHD-T01|SHD|Token Upgrade|Experience||LEARNED
+SHD-001|SHD|Leader|Gar Saxon|Viceroy of Mandalore|IMPERIAL, MANDALORIAN, OFFICIAL
+SHD-002|SHD|Leader|Qi'ra|I Alone Survived|UNDERWORLD
+SHD-T02|SHD|Token Upgrade|Shield||ARMOR
+SHD-003|SHD|Leader|Finn|This is a Rescue|FRINGE, TROOPER
+SHD-004|SHD|Leader|Rey|More Than a Scavenger|FORCE, FRINGE
+SHD-005|SHD|Leader|Hondo Ohnaka|That's Good Business|UNDERWORLD
+SHD-006|SHD|Leader|Jabba the Hutt|His High Exaltdeness|UNDERWORLD, HUTT
+SHD-007|SHD|Leader|Moff Gideon|Formidable Commander|IMPERIAL, OFFICIAL
+SHD-008|SHD|Leader|Boba Fett|Daimyo|UNDERWORLD
+SHD-009|SHD|Leader|Hunter|Outcast Sergeant|FRINGE, CLONE
+SHD-010|SHD|Leader|Bossk|Hunting His Prey|UNDERWORLD, BOUNTY HUNTER
+SHD-011|SHD|Leader|Kylo Ren|Rash and Deadly|FORCE, FIRST ORDER
+SHD-012|SHD|Leader|Bo-Katan Kryze|Princess in Exile|MANDALORIAN
+SHD-013|SHD|Leader|Han Solo|Worth the Risk|UNDERWORLD
+SHD-014|SHD|Leader|Cad Bane|He Who Needs No Introduction|UNDERWORLD, BOUNTY HUNTER
+SHD-015|SHD|Leader|Doctor Aphra|Rapacious Archaeologist|FRINGE
+SHD-016|SHD|Leader|Fennec Shand|Honoring the Deal|UNDERWORLD
+SHD-017|SHD|Leader|Lando Calrissian|With Impeccable Taste|UNDERWORLD
+SHD-018|SHD|Leader|The Mandalorian|Sworn to the Creed|MANDALORIAN, BOUNTY HUNTER
+SHD-019|SHD|Base|Remnant Science Facility|Nevarro|
+SHD-020|SHD|Base|Remote Village|Sorgan|
+SHD-021|SHD|Base|Maz Kanata's Castle|Takodana|
+SHD-022|SHD|Base|Nevarro City|Nevarro|
+SHD-023|SHD|Base|Death Watch Hideout|Concordia|
+SHD-024|SHD|Base|Spice Mines|Kessel|
+SHD-025|SHD|Base|Coronet City|Corellia|
+SHD-026|SHD|Base|Jabba's Palace|Tatooine|
+SHD-027|SHD|Unit|Hylobon Enforcer||UNDERWORLD
+SHD-028|SHD|Unit|Doctor Pershing|Experimenting With Life|IMPERIAL
+SHD-029|SHD|Unit|Pyke Sentinel||UNDERWORLD
+SHD-030|SHD|Unit|Death Trooper||IMPERIAL, TROOPER
+SHD-031|SHD|Unit|The Client|Dictated by Discretion|IMPERIAL, OFFICIAL
+SHD-032|SHD|Unit|Lom Pyke|Dealer in Truths|UNDERWORLD
+SHD-033|SHD|Unit|Synara San|Loyal to Kragan|UNDERWORLD
+SHD-034|SHD|Unit|Supercommando Squad||IMPERIAL, MANDALORIAN, TROOPER
+SHD-035|SHD|Unit|Clan Saxon Gauntlet||MANDALORIAN, VEHICLE, TRANSPORT
+SHD-036|SHD|Unit|First Light|Headquarters of the Crimson Dawn|UNDERWORLD, VEHICLE, TRANSPORT
+SHD-037|SHD|Unit|Supreme Leader Snoke|Shadow Ruler|FORCE, FIRST ORDER, OFFICIAL
+SHD-038|SHD|Upgrade|Brutal Traditions||LEARNED
+SHD-039|SHD|Event|Calculated Lethality||TACTIC
+SHD-040|SHD|Unit|Clan Wren Rescuer||MANDALORIAN, TROOPER
+SHD-041|SHD|Unit|Kuiil|I Have Spoken|FRINGE
+SHD-042|SHD|Unit|Concord Dawn Interceptors||MANDALORIAN, VEHICLE, FIGHTER
+SHD-043|SHD|Unit|Village Protectors||FRINGE
+SHD-044|SHD|Unit|Razor Crest|Reliable Gunship|MANDALORIAN, VEHICLE, TRANSPORT
+SHD-045|SHD|Unit|Rose Tico|Dedicated to the Cause|RESISTANCE
+SHD-046|SHD|Unit|Rey|Keeping the Past|FORCE, RESISTANCE
+SHD-047|SHD|Unit|The Armorer|Survival Is Strength|MANDALORIAN
+SHD-048|SHD|Unit|Gentle Giant||WOOKIEE
+SHD-049|SHD|Unit|The Mandalorian|Wherever I Go, He Goes|MANDALORIAN, BOUNTY HUNTER
+SHD-050|SHD|Unit|Chewbacca|Pykesbane|UNDERWORLD, WOOKIEE
+SHD-051|SHD|Event|Mystic Reflection||FORCE
+SHD-052|SHD|Unit|Sugi|Hired Guardian|UNDERWORLD, BOUNTY HUNTER
+SHD-053|SHD|Upgrade|Second Chance||GAMBIT
+SHD-054|SHD|Event|Midnight Repairs||TACTIC
+SHD-055|SHD|Unit|Moisture Farmer||FRINGE
+SHD-056|SHD|Unit|Follower of The Way||MANDALORIAN
+SHD-057|SHD|Unit|Rickety Quadjumper||FRINGE, VEHICLE, TRANSPORT
+SHD-058|SHD|Unit|Val|Loyal to the End|UNDERWORLD
+SHD-059|SHD|Unit|Embo|Stoic and Resolute|UNDERWORLD, BOUNTY HUNTER
+SHD-060|SHD|Unit|HWK-290 Freighter||VEHICLE, TRANSPORT
+SHD-061|SHD|Unit|Wroshyr Tree Tender||WOOKIEE
+SHD-062|SHD|Unit|Niima Outpost Constables||FRINGE
+SHD-063|SHD|Unit|System Patrol Craft||VEHICLE, FIGHTER
+SHD-064|SHD|Unit|Survivors' Gauntlet||MANDALORIAN, VEHICLE, TRANSPORT
+SHD-065|SHD|Unit|Vigilant Pursuit Craft||VEHICLE, TRANSPORT
+SHD-066|SHD|Unit|Cargo Juggernaut||VEHICLE, TANK
+SHD-067|SHD|Unit|Fenn Rau|Protector of Concord Dawn|MANDALORIAN
+SHD-068|SHD|Upgrade|Public Enemy||BOUNTY, CONDITION
+SHD-069|SHD|Upgrade|Foundling||MANDALORIAN
+SHD-070|SHD|Upgrade|Resilient||INNATE
+SHD-071|SHD|Upgrade|Top Target||BOUNTY, CONDITION
+SHD-072|SHD|Upgrade|Imprisoned||CONDITION, LAW
+SHD-073|SHD|Upgrade|Mandalorian Armor||ITEM, ARMOR
+SHD-074|SHD|Upgrade|Vambrace Grappleshot||ITEM, ARMOR, WEAPON
+SHD-075|SHD|Event|Covert Strength||TACTIC
+SHD-076|SHD|Event|Unexpected Escape||TRICK
+SHD-077|SHD|Event|Evidence of the Crime||TRICK
+SHD-078|SHD|Event|Fell the Dragon||TACTIC
+SHD-079|SHD|Event|Rival's Fall||TACTIC
+SHD-080|SHD|Unit|Salacious Crumb|Obnoxious Pet|UNDERWORLD, CREATURE
+SHD-081|SHD|Unit|General Tagge|Concerned Commander|IMPERIAL, OFFICIAL
+SHD-082|SHD|Unit|Outland TIE Vanguard||IMPERIAL, VEHICLE, FIGHTER
+SHD-083|SHD|Unit|Seasoned Shoretrooper||IMPERIAL, TROOPER
+SHD-084|SHD|Unit|Phase-III Dark Trooper||IMPERIAL, DROID, TROOPER
+SHD-085|SHD|Unit|Superlaser Technician||IMPERIAL
+SHD-086|SHD|Unit|Warbird Stowaway||UNDERWORLD
+SHD-087|SHD|Unit|Crosshair|Following Orders|IMPERIAL, CLONE, TROOPER
+SHD-088|SHD|Unit|Ephant Mon|Head of Security|UNDERWORLD
+SHD-089|SHD|Unit|Pirate Battle Tank||UNDERWORLD, VEHICLE, TANK
+SHD-090|SHD|Unit|Maul|Shadow Collective Visionary|FORCE, UNDERWORLD
+SHD-091|SHD|Unit|Jabba's Rancor|Pateesa|UNDERWORLD, CREATURE
+SHD-092|SHD|Unit|Finalizer|Might of the First Order|FIRST ORDER, VEHICLE, CAPITAL SHIP
+SHD-093|SHD|Event|Remnant Reserves||SUPPLY
+SHD-094|SHD|Event|Palpatine's Return||FORCE, PLAN
+SHD-095|SHD|Unit|Clone Deserter||FRINGE, CLONE
+SHD-096|SHD|Unit|Maz Kanata|Pirate Queen|UNDERWORLD
+SHD-097|SHD|Unit|Freetown Backup||FRINGE
+SHD-098|SHD|Unit|Sundari Peacekeeper||MANDALORIAN, TROOPER
+SHD-099|SHD|Unit|Echo|Restored|FRINGE, CLONE
+SHD-100|SHD|Unit|Modded Cohort||UNDERWORLD
+SHD-101|SHD|Unit|Adelphi Patrol Wing||NEW REPUBLIC, VEHICLE, FIGHTER
+SHD-102|SHD|Unit|The Marauder|Shuttling the Bad Batch|FRINGE, VEHICLE, TRANSPORT
+SHD-103|SHD|Unit|General Rieekan|Defensive Strategist|REBEL, OFFICIAL
+SHD-104|SHD|Upgrade|Inspiring Mentor||INNATE
+SHD-105|SHD|Event|Spark of Hope||INNATE
+SHD-106|SHD|Event|Rule with Respect||PLAN
+SHD-107|SHD|Unit|Enterprising Lackeys||UNDERWORLD
+SHD-108|SHD|Event|Enforced Loyalty||LAW
+SHD-109|SHD|Event|Endless Legions||SUPPLY
+SHD-110|SHD|Unit|Warzone Lieutenant||TROOPER
+SHD-111|SHD|Unit|Collections Starhopper||UNDERWORLD, VEHICLE, FIGHTER
+SHD-112|SHD|Unit|Gamorrean Retainer||UNDERWORLD
+SHD-113|SHD|Unit|Privateer Crew||UNDERWORLD
+SHD-114|SHD|Unit|Scanning Officer||IMPERIAL, OFFICER
+SHD-115|SHD|Unit|Cobb Vanth|The Marshal|FRINGE, OFFICIAL
+SHD-116|SHD|Unit|Outlaw Corona||UNDERWORLD, VEHICLE, CAPITAL SHIP
+SHD-117|SHD|Unit|Reputable Hunter||BOUNTY HUNTER
+SHD-118|SHD|Unit|Kihrazx Heavy Fighter||VEHICLE, FIGHTER
+SHD-119|SHD|Unit|Weequay Pirate Gang||UNDERWORLD
+SHD-120|SHD|Unit|Discerning Veteran||BOUNTY HUNTER
+SHD-121|SHD|Unit|Mercenary Company||UNDERWORLD, TROOPER
+SHD-122|SHD|Unit|Arquitens Assault Cruiser||VEHICLE, CAPITAL SHIP
+SHD-123|SHD|Upgrade|Bounty Hunter's Quarry||BOUNTY, CONDITION
+SHD-124|SHD|Upgrade|Legal Authority||LAW
+SHD-125|SHD|Upgrade|Price on Your Head||BOUNTY, CONDITION
+SHD-126|SHD|Upgrade|The Darksaber||MANDALORIAN, ITEM, WEAPON
+SHD-127|SHD|Event|Commission||SUPPLY
+SHD-128|SHD|Event|Outflank||TACTIC
+SHD-129|SHD|Event|Timely Intervention||TACTIC
+SHD-130|SHD|Event|Moment of Glory||TACTIC
+SHD-131|SHD|Event|Take Captive||TACTIC
+SHD-132|SHD|Event|Choose Sides||PLAN
+SHD-133|SHD|Unit|Dengar|The Demolisher|UNDERWORLD, BOUNTY HUNTER
+SHD-134|SHD|Unit|Guavian Antagonizer||UNDERWORLD, TROOPER
+SHD-135|SHD|Unit|Kylo's TIE Silencer|Ruthlessly Efficient|FIRST ORDER, VEHICLE, FIGHTER
+SHD-136|SHD|Unit|Death Watch Loyalist||MANDALORIAN, TROOPER
+SHD-137|SHD|Unit|Punishing One|Dengar's Jumpmaster|UNDERWORLD, VEHICLE, TRANSPORT
+SHD-138|SHD|Unit|Jango Fett|Renowned Bounty Hunter|UNDERWORLD, BOUNTY HUNTER
+SHD-139|SHD|Unit|Krrsantan|Muscle for Hire|UNDERWORLD, WOOKIEE, BOUNTY HUNTER
+SHD-140|SHD|Unit|Trandoshan Hunters||UNDERWORLD, BOUNTY HUNTER
+SHD-141|SHD|Unit|Kylo Ren|Killing the Past|FORCE, FIRST ORDER
+SHD-142|SHD|Unit|Pre Vizsla|Power Hungry|MANDALORIAN, TROOPER
+SHD-143|SHD|Upgrade|Ruthlessness||INNATE
+SHD-144|SHD|Event|Give In to Your Anger||INNATE
+SHD-145|SHD|Event|Headhunting||TACTIC
+SHD-146|SHD|Unit|Heroic Renegade||UNDERWORLD
+SHD-147|SHD|Unit|Ketsu Onyo|Old Friend|MANDALORIAN, UNDERWORLD, BOUNTY HUNTER
+SHD-148|SHD|Unit|Cassian Andor|Rebellions Are Built On Hope|REBEL
+SHD-149|SHD|Unit|Nite Owl Skirmisher||MANDALORIAN, TROOPER
+SHD-150|SHD|Unit|Koska Reeves|Loyal Nite Owl|MANDALORIAN, TROOPER
+SHD-151|SHD|Unit|Valiant Assault Ship||FRINGE, VEHICLE, TRANSPORT
+SHD-152|SHD|Unit|Desperado Freighter||UNDERWORLD, VEHICLE, TRANSPORT
+SHD-153|SHD|Unit|Poe Dameron|Quick to Improvise|RESISTANCE
+SHD-154|SHD|Unit|Wrecker|Boom!|FRINGE, CLONE
+SHD-155|SHD|Upgrade|Heroic Resolve||INNATE
+SHD-156|SHD|Event|Cripple Authority||TRICK
+SHD-157|SHD|Unit|Bo-Katan Kryze|Fighting For Mandalore|MANDALORIAN, TROOPER
+SHD-158|SHD|Unit|Wild Rancor||CREATURE
+SHD-159|SHD|Event|The Chaos of War||PLAN
+SHD-160|SHD|Unit|Reckless Gunslinger||UNDERWORLD
+SHD-161|SHD|Unit|Stolen Landspeeder||UNDERWORLD, VEHICLE, SPEEDER
+SHD-162|SHD|Unit|House Kast Soldier||MANDALORIAN, TROOPER
+SHD-163|SHD|Unit|Migs Mayfeld|Triggerman|UNDERWORLD
+SHD-164|SHD|Unit|Rhokai Gunship||UNDERWORLD, VEHICLE, FIGHTER
+SHD-165|SHD|Unit|Unlicensed Headhunter||UNDERWORLD, VEHICLE, FIGHTER
+SHD-166|SHD|Unit|Disabling Fang Fighter||MANDALORIAN, VEHICLE, FIGHTER
+SHD-167|SHD|Unit|Wanted Insurgents||REBEL
+SHD-168|SHD|Unit|Hunting Nexu||CREATURE
+SHD-169|SHD|Unit|Clan Challengers||MANDALORIAN, TROOPER
+SHD-170|SHD|Unit|IG-11|I Cannot Be Captured|DROID, BOUNTY HUNTER
+SHD-171|SHD|Unit|Covetous Rivals||BOUNTY HUNTER
+SHD-172|SHD|Unit|Krayt Dragon||CREATURE
+SHD-173|SHD|Upgrade|Guild Target||BOUNTY, CONDITION
+SHD-174|SHD|Upgrade|Hotshot DL-44 Blaster||ITEM, WEAPON
+SHD-175|SHD|Upgrade|Armed to the Teeth||SUPPLY, WEAPON
+SHD-176|SHD|Upgrade|Death Mark||BOUNTY, CONDITION
+SHD-177|SHD|Upgrade|Vambrace Flamethrower||ITEM, ARMOR, WEAPON
+SHD-178|SHD|Event|Daring Raid||TACTIC
+SHD-179|SHD|Event|Desperate Attack||TACTIC
+SHD-180|SHD|Event|Detention Block Rescue||GAMBIT
+SHD-181|SHD|Event|Pillage||TACTIC
+SHD-182|SHD|Event|Bravado||INNATE
+SHD-183|SHD|Unit|Kintan Intimidator||UNDERWORLD
+SHD-184|SHD|Unit|Bazine Netal|Spy for the First Order|UNDERWORLD
+SHD-185|SHD|Unit|Doctor Evazan|Wanted on Twelve Systems|UNDERWORLD
+SHD-186|SHD|Unit|Hunter of the Haxion Brood||UNDERWORLD, BOUNTY HUNTER
+SHD-187|SHD|Unit|Lurking TIE Phantom||IMPERIAL, VEHICLE, FIGHTER
+SHD-188|SHD|Unit|4-LOM|Bounty Hunter for Hire|UNDERWORLD, DROID, BOUNTY HUNTER
+SHD-189|SHD|Unit|Slaver's Freighter||UNDERWORLD, VEHICLE, TRANSPORT
+SHD-190|SHD|Unit|Zuckuss|Bounty Hunter for Hire|UNDERWORLD, BOUNTY HUNTER
+SHD-191|SHD|Unit|Xanadu Blood|Cad Bane's Reward|UNDERWORLD, VEHICLE, FIGHTER
+SHD-192|SHD|Unit|Dryden Vos|Offering No Escape|UNDERWORLD
+SHD-193|SHD|Upgrade|Frozen in Carbonite||CONDITION
+SHD-194|SHD|Event|Triple Dark Raid||TACTIC
+SHD-195|SHD|Unit|Cartel Turncoat||UNDERWORLD, VEHICLE, FIGHTER
+SHD-196|SHD|Unit|Grogu|Irresistible|FORCE
+SHD-197|SHD|Unit|L3-37|Droid Revolutionary|UNDERWORLD, DROID
+SHD-198|SHD|Unit|Omega|Part of the Squad|FRINGE, CLONE
+SHD-199|SHD|Unit|Coruscant Dissident||UNDERWORLD, TWI'LEK
+SHD-200|SHD|Unit|Liberated Slaves||FRINGE, DROID, TWI'LEK, WOOKIEE
+SHD-201|SHD|Unit|Principled Outlaw||UNDERWORLD
+SHD-202|SHD|Unit|Qi'ra|Playing Her Part|UNDERWORLD
+SHD-203|SHD|Unit|Zorii Bliss|Valiant Smuggler|UNDERWORLD
+SHD-204|SHD|Unit|Millennium Falcon|Lando's Pride|UNDERWORLD, VEHICLE, TRANSPORT
+SHD-205|SHD|Event|Let the Wookiee Win||TRICK
+SHD-206|SHD|Event|Spare the Target||TACTIC
+SHD-207|SHD|Event|A New Adventure||GAMBIT
+SHD-208|SHD|Event|Final Showdown||GAMBIT
+SHD-209|SHD|Unit|Criminal Muscle||UNDERWORLD
+SHD-210|SHD|Unit|Cloud-Rider||UNDERWORLD
+SHD-211|SHD|Unit|Fugitive Wookiee||WOOKIEE
+SHD-212|SHD|Unit|Privateer Scyk||FRINGE, VEHICLE, FIGHTER
+SHD-213|SHD|Unit|DJ|Blatant Thief|UNDERWORLD
+SHD-214|SHD|Unit|Frontier Trader||FRINGE, JAWA
+SHD-215|SHD|Unit|Smuggler's Starfighter||UNDERWORLD, VEHICLE, TRANSPORT
+SHD-216|SHD|Unit|Chain Code Collector||UNDERWORLD, BOUNTY HUNTER
+SHD-217|SHD|Unit|Tobias Beckett|I Trust No One|UNDERWORLD
+SHD-218|SHD|Unit|Resourceful Pursuers||BOUNTY HUNTER
+SHD-219|SHD|Unit|Enfys Nest|Marauder|UNDERWORLD
+SHD-220|SHD|Unit|Fennec Shand|Loyal Sharpshooter|UNDERWORLD
+SHD-221|SHD|Upgrade|Wanted||BOUNTY, CONDITION
+SHD-222|SHD|Upgrade|Enticing Reward||BOUNTY, CONDITION
+SHD-223|SHD|Upgrade|Snapshot Reflexes||LEARNED
+SHD-224|SHD|Upgrade|Boba Fett's Armor||ITEM, ARMOR
+SHD-225|SHD|Upgrade|Jetpack||ITEM, ARMOR
+SHD-226|SHD|Upgrade|Unrefusable Offer||BOUNTY, CONDITION
+SHD-227|SHD|Event|Look the Other Way||TRICK
+SHD-228|SHD|Event|Bounty Posting||PLAN
+SHD-229|SHD|Event|Ma Klounkee||UNDERWORLD, TRICK
+SHD-230|SHD|Event|Swoop Down||TACTIC
+SHD-231|SHD|Event|Surprise Strike||TACTIC
+SHD-232|SHD|Event|Relentless Pursuit||TACTIC
+SHD-233|SHD|Event|Evacuate||LAW
+SHD-234|SHD|Unit|Incinerator Trooper||IMPERIAL, TROOPER
+SHD-235|SHD|Unit|Ruthless Assassin||UNDERWORLD, BOUNTY HUNTER
+SHD-236|SHD|Unit|Snowtrooper Lieutenant||IMPERIAL, TROOPER
+SHD-237|SHD|Unit|Black Sun Starfighter||UNDERWORLD, VEHICLE, FIGHTER
+SHD-238|SHD|Unit|Cell Block Guard||IMPERIAL, TROOPER
+SHD-239|SHD|Unit|Toro Calican|Ambitious Upstart|BOUNTY HUNTER
+SHD-240|SHD|Unit|Hutt's Henchmen||UNDERWORLD
+SHD-241|SHD|Unit|Kragan Gorr|Warbird Captain|UNDERWORLD
+SHD-242|SHD|Unit|Gideon's Light Cruiser|Dark Troopers' Station|IMPERIAL, VEHICLE, CAPITAL SHIP
+SHD-243|SHD|Event|Altering the Deal||TRICK
+SHD-244|SHD|Event|No Bargain||TRICK
+SHD-245|SHD|Unit|Greef Karga|Affable Commissioner|FRINGE, OFFICIAL
+SHD-246|SHD|Unit|Grey Squadron Y-Wing||REBEL, VEHICLE, FIGHTER
+SHD-247|SHD|Unit|Protector of the Throne||MANDALORIAN
+SHD-248|SHD|Unit|Tech|Source of Insight|FRINGE, CLONE
+SHD-249|SHD|Unit|Wookiee Warrior||WOOKIEE
+SHD-250|SHD|Unit|Tarfful|Kashyyyk Chieftan|WOOKIEE
+SHD-251|SHD|Upgrade|The Mandalorian's Rifle||ITEM, WEAPON
+SHD-252|SHD|Event|Smuggler's Aid||SUPPLY
+SHD-253|SHD|Event|This Is The Way||MANDALORIAN
+SHD-254|SHD|Unit|Bounty Guild Initiate||BOUNTY HUNTER
+SHD-255|SHD|Unit|Lady Proxima|White Worm Matriarch|UNDERWORLD
+SHD-256|SHD|Unit|Mercenary Gunship||UNDERWORLD, VEHICLE, FIGHTER
+SHD-257|SHD|Unit|Underworld Thug||UNDERWORLD
+SHD-258|SHD|Unit|Mandalorian Warrior||MANDALORIAN
+SHD-259|SHD|Unit|Twin Pod Cloud Car||FRINGE, VEHICLE, FIGHTER
+SHD-260|SHD|Unit|Street Gang Recruiter||UNDERWORLD
+SHD-261|SHD|Upgrade|Rich Reward||BOUNTY, CONDITION
+SHD-262|SHD|Event|Confiscate||LAW
+TWI-T01|TWI|Token Unit|Battle Droid||SEPARATIST, DROID, TROOPER
+TWI-001|TWI|Leader|Nala Se|Clone Engineer|KAMINOAN
+TWI-T02|TWI|Token Unit|Clone Trooper||REPUBLIC, CLONE, TROOPER
+TWI-002|TWI|Leader|Nute Gunray|Vindictive Viceroy|SEPARATIST, OFFICIAL
+TWI-003|TWI|Leader|Obi-Wan Kenobi|Patient Mentor|FORCE, JEDI, REPUBLIC
+TWI-004|TWI|Leader|Yoda|Sensing Darkness|FORCE, JEDI, REPUBLIC
+TWI-005|TWI|Leader|Count Dooku|Face of the Confederacy|FORCE, SEPARATIST, SITH
+TWI-006|TWI|Leader|Wat Tambor|Techno Union Foreman|SEPARATIST, OFFICIAL
+TWI-007|TWI|Leader|Captain Rex|Fighting For His Brothers|REPUBLIC, CLONE, TROOPER
+TWI-008|TWI|Leader|Padmé Amidala|Serving the Republic|NABOO, REPUBLIC, OFFICIAL
+TWI-009|TWI|Leader|Maul|A Rival in Darkness|FORCE, UNDERWORLD
+TWI-010|TWI|Leader|Pre Vizsla|Pursuing the Throne|MANDALORIAN, TROOPER
+TWI-011|TWI|Leader|Ahsoka Tano|Snips|FORCE, JEDI, REPUBLIC
+TWI-012|TWI|Leader|Anakin Skywalker|What it Takes to Win|FORCE, JEDI, REPUBLIC
+TWI-013|TWI|Leader|Mace Windu|Vaapad Form Master|FORCE, JEDI, REPUBLIC
+TWI-014|TWI|Leader|Asajj Ventress|Unparalleled Adversary|FORCE, SEPARATIST, SITH
+TWI-015|TWI|Leader|General Grievous|General of the Droid Armies|SEPARATIST, OFFICIAL
+TWI-016|TWI|Leader|Jango Fett|Concealing the Conspiracy|UNDERWORLD, BOUNTY HUNTER
+TWI-017|TWI|Leader|Chancellor Palpatine // Darth Sidious|Playing Both Sides|FORCE, SEPARATIST, SITH, REPUBLIC, OFFICIAL
+TWI-018|TWI|Leader|Quinlan Vos|Sticking the Landing|FORCE, JEDI, REPUBLIC
+TWI-019|TWI|Base|Pau City|Utapau|
+TWI-020|TWI|Base|Sundari|Mandalore|
+TWI-021|TWI|Base|The Crystal City|Christophsis|
+TWI-022|TWI|Base|Droid Manufactory|Geonosis|
+TWI-023|TWI|Base|Lair of Grievous|Vassek|
+TWI-024|TWI|Base|Tipoca City|Kamino|
+TWI-025|TWI|Base|Shadow Collective Camp|Zanbar|
+TWI-026|TWI|Base|KCM Mining Facility|Mustafar|
+TWI-027|TWI|Base|The Nest|Onderon|
+TWI-028|TWI|Base|Petranaki Arena|Geonosis|
+TWI-029|TWI|Base|Level 1313|Coruscant|
+TWI-030|TWI|Base|Pyke Palace|Oba Diah|
+TWI-031|TWI|Unit|Rune Haako|Scheming Second|SEPARATIST, OFFICIAL
+TWI-032|TWI|Unit|Wartime Trade Official||SEPARATIST, OFFICIAL
+TWI-033|TWI|Unit|Calculating MagnaGuard||SEPARATIST, DROID
+TWI-034|TWI|Unit|General Grievous|Trophy Collector|SEPARATIST, OFFICIAL
+TWI-035|TWI|Unit|Morgan Elsbeth|Keeper of Many Secrets|FORCE, IMPERIAL, OFFICIAL
+TWI-036|TWI|Unit|Devastating Gunship||SEPARATIST, DROID, VEHICLE, TRANSPORT
+TWI-037|TWI|Unit|Droideka Security||SEPARATIST, DROID
+TWI-038|TWI|Unit|Providence Destroyer||SEPARATIST, VEHICLE, CAPITAL SHIP
+TWI-039|TWI|Unit|Malevolence|Grievous's Secret Weapon|SEPARATIST, VEHICLE, CAPITAL SHIP
+TWI-040|TWI|Event|A Fine Addition||SUPPLY
+TWI-041|TWI|Event|Lethal Crackdown||TACTIC
+TWI-042|TWI|Unit|Barriss Offee|Unassuming Apprentice|FORCE, JEDI, REPUBLIC
+TWI-043|TWI|Unit|Outspoken Representative||REPUBLIC, OFFICIAL
+TWI-044|TWI|Unit|Kashyyyk Defender||WOOKIEE
+TWI-045|TWI|Unit|41st Elite Corps||REPUBLIC, CLONE, TROOPER
+TWI-046|TWI|Unit|Captain Typho|Protecting the Senator|NABOO, REPUBLIC, TROOPER
+TWI-047|TWI|Unit|Satine Kryze|Committed to Peace|MANDALORIAN, OFFICIAL
+TWI-048|TWI|Unit|Obi-Wan's Aethersprite|This is Why I Hate Flying|JEDI, REPUBLIC, VEHICLE, FIGHTER
+TWI-049|TWI|Unit|Knight of the Republic||FORCE, JEDI, REPUBLIC
+TWI-050|TWI|Unit|Luminara Unduli|Soft-Spoken Master|FORCE, JEDI, REPUBLIC
+TWI-051|TWI|Upgrade|For The Republic||REPUBLIC
+TWI-052|TWI|Event|Hello There||TRICK
+TWI-053|TWI|Unit|Finn|On the Run|FRINGE, TROOPER
+TWI-054|TWI|Unit|Duchess's Champion||MANDALORIAN
+TWI-055|TWI|Event|Equalize||TACTIC
+TWI-056|TWI|Unit|Compassionate Senator||REPUBLIC, OFFICIAL
+TWI-057|TWI|Unit|Warrior Drone||SEPARATIST
+TWI-058|TWI|Unit|Padawan Starfighter||JEDI, REPUBLIC, VEHICLE, FIGHTER
+TWI-059|TWI|Unit|Royal Guard Attaché||NABOO, TROOPER
+TWI-060|TWI|Unit|Trade Federation Shuttle||SEPARATIST, VEHICLE, TRANSPORT
+TWI-061|TWI|Unit|Infantry of the 212th||REPUBLIC, CLONE, TROOPER
+TWI-062|TWI|Unit|Daughter of Dathomir||FORCE, NIGHT
+TWI-063|TWI|Unit|Vulture Interceptor Wing||SEPARATIST, DROID, VEHICLE, FIGHTER
+TWI-064|TWI|Unit|Ki-Adi-Mundi|Composed and Confident|FORCE, JEDI, REPUBLIC
+TWI-065|TWI|Unit|Falchion Ion Tank||REPUBLIC, VEHICLE, TANK
+TWI-066|TWI|Unit|Multi-Troop Transport||SEPARATIST, VEHICLE, TANK
+TWI-067|TWI|Unit|The Zillo Beast|Awoken From The Depths|CREATURE
+TWI-068|TWI|Upgrade|Foresight||LEARNED
+TWI-069|TWI|Upgrade|Roger Roger||LEARNED
+TWI-070|TWI|Upgrade|Perilous Position||CONDITION
+TWI-071|TWI|Upgrade|Unshakeable Will||INNATE
+TWI-072|TWI|Event|I Have the High Ground||TACTIC
+TWI-073|TWI|Event|Grievous Reassembly||SUPPLY
+TWI-074|TWI|Event|Guarding the Way||TACTIC
+TWI-075|TWI|Event|Disruptive Burst||TACTIC
+TWI-076|TWI|Event|Death by Droids||TACTIC
+TWI-077|TWI|Event|Vanquish||TACTIC
+TWI-078|TWI|Event|The Invasion of Christophsis||SEPARATIST, PLAN
+TWI-079|TWI|Unit|Confederate Courier||SEPARATIST, VEHICLE, FIGHTER
+TWI-080|TWI|Unit|Poggle the Lesser|Archduke of the Stalgasin Hive|SEPARATIST, OFFICIAL
+TWI-081|TWI|Unit|Droid Commando||SEPARATIST, DROID, TROOPER
+TWI-082|TWI|Unit|MagnaGuard Wing Leader||SEPARATIST, VEHICLE, FIGHTER
+TWI-083|TWI|Unit|General's Guardian||SEPARATIST, DROID
+TWI-084|TWI|Unit|Kraken|Confederate Tactician|SEPARATIST, DROID
+TWI-085|TWI|Unit|Kalani|Analytical General|SEPARATIST, DROID
+TWI-086|TWI|Unit|Admiral Trench|Holding the Line|SEPARATIST, OFFICIAL
+TWI-087|TWI|Unit|Separatist Super Tank||SEPARATIST, VEHICLE, TANK
+TWI-088|TWI|Event|Reprocess||SUPPLY
+TWI-089|TWI|Event|Consolidation of Power||PLAN
+TWI-090|TWI|Unit|Echo|Valiant ARC Trooper|REPUBLIC, CLONE, TROOPER
+TWI-091|TWI|Unit|Republic Tactical Officer||REPUBLIC, CLONE
+TWI-092|TWI|Unit|Admiral Yularen|Advising Caution|REPUBLIC, OFFICIAL
+TWI-093|TWI|Unit|Advanced Recon Commando||REPUBLIC, CLONE, TROOPER
+TWI-094|TWI|Unit|Shaak Ti|Unity Wins Wars|FORCE, JEDI, REPUBLIC
+TWI-095|TWI|Unit|Pelta Supply Frigate||REPUBLIC, VEHICLE, CAPITAL SHIP
+TWI-096|TWI|Unit|Aayla Secura|Master of the Blade|FORCE, JEDI, REPUBLIC
+TWI-097|TWI|Unit|Captain Rex|Lead by Example|REPUBLIC, CLONE, TROOPER
+TWI-098|TWI|Unit|Republic Defense Carrier||REPUBLIC, VEHICLE, CAPITAL SHIP
+TWI-099|TWI|Event|Synchronized Strike||TACTIC
+TWI-100|TWI|Event|Petition the Senate||TACTIC
+TWI-101|TWI|Unit|Mas Amedda|Vice Chair|REPUBLIC, OFFICIAL
+TWI-102|TWI|Event|Manufactured Soldiers||SUPPLY
+TWI-103|TWI|Event|Pyrrhic Assault||DISASTER
+TWI-104|TWI|Unit|Obedient Vanguard||SEPARATIST, DROID, TROOPER
+TWI-105|TWI|Unit|Steadfast Senator||REPUBLIC, OFFICIAL
+TWI-106|TWI|Unit|Coruscant Guard||REPUBLIC, CLONE, TROOPER
+TWI-107|TWI|Unit|Patrolling V-Wing||VEHICLE, FIGHTER
+TWI-108|TWI|Unit|Ryloth Militia||TWI'LEK, TROOPER
+TWI-109|TWI|Unit|501st Liberator||REPUBLIC, CLONE, TROOPER
+TWI-110|TWI|Unit|Huyang|Enduring Instructor|JEDI, DROID
+TWI-111|TWI|Unit|Republic ARC-170||REPUBLIC, VEHICLE, FIGHTER
+TWI-112|TWI|Unit|Subjugating Starfighter||SEPARATIST, VEHICLE, FIGHTER
+TWI-113|TWI|Unit|B2 Legionnaires||SEPARATIST, DROID, TROOPER
+TWI-114|TWI|Unit|Clone Commander Cody|Commanding the 212th|REPUBLIC, CLONE, TROOPER
+TWI-115|TWI|Unit|Osi Sobeck|Warden of the Citadel|SEPARATIST
+TWI-116|TWI|Unit|Clone||CLONE
+TWI-117|TWI|Unit|Baktoid Spider Droid||SEPARATIST, DROID, WALKER
+TWI-118|TWI|Unit|Gor|Grievous's Pet|SEPARATIST, CREATURE
+TWI-119|TWI|Upgrade|Nameless Valor||LEARNED
+TWI-120|TWI|Upgrade|Strategic Acumen||LEARNED
+TWI-121|TWI|Upgrade|General's Blade||ITEM, WEAPON, LIGHTSABER
+TWI-122|TWI|Upgrade|Squad Support||LEARNED
+TWI-123|TWI|Event|Outflank||TACTIC
+TWI-124|TWI|Event|Tactical Advantage||TACTIC
+TWI-125|TWI|Event|The Clone Wars||DISASTER
+TWI-126|TWI|Event|Encouraging Leadership||LEARNED
+TWI-127|TWI|Event|Resupply||SUPPLY
+TWI-128|TWI|Event|Take Captive||TACTIC
+TWI-129|TWI|Event|In Defense of Kamino||REPUBLIC
+TWI-130|TWI|Unit|Bo-Katan Kryze|Death Watch Lieutenant|MANDALORIAN, TROOPER
+TWI-131|TWI|Unit|OOM-Series Officer||SEPARATIST, DROID
+TWI-132|TWI|Unit|Confederate Tri-Fighter||SEPARATIST, DROID, VEHICLE, FIGHTER
+TWI-133|TWI|Unit|B1 Attack Platform||SEPARATIST, DROID, TROOPER
+TWI-134|TWI|Unit|Asajj Ventress|Count Dooku's Assassin|FORCE, SEPARATIST, SITH
+TWI-135|TWI|Unit|Darth Maul|Revenge At Last|FORCE, SITH
+TWI-136|TWI|Unit|Squadron of Vultures||SEPARATIST, DROID, VEHICLE, FIGHTER
+TWI-137|TWI|Unit|Savage Opress|Monster|FORCE, NIGHT, UNDERWORLD
+TWI-138|TWI|Unit|Count Dooku|Fallen Jedi|FORCE, SEPARATIST, SITH
+TWI-139|TWI|Event|Corner the Prey||TACTIC
+TWI-140|TWI|Event|Self-Destruct||TACTIC
+TWI-141|TWI|Unit|Soldier of the 501st||REPUBLIC, CLONE, TROOPER
+TWI-142|TWI|Unit|Anakin's Interceptor|Where the Fun Begins|JEDI, REPUBLIC, VEHICLE, FIGHTER
+TWI-143|TWI|Unit|Jyn Erso|Stardust|REBEL
+TWI-144|TWI|Unit|Batch Brothers||REPUBLIC, CLONE, TROOPER
+TWI-145|TWI|Unit|Jesse|Hard-Fighting Patriot|REPUBLIC, CLONE, TROOPER
+TWI-146|TWI|Unit|Steela Gerrera|Beloved Tactician|FRINGE
+TWI-147|TWI|Unit|Anakin Skywalker|Maverick Mentor|FORCE, JEDI, REPUBLIC
+TWI-148|TWI|Unit|Senatorial Corvette||REPUBLIC, VEHICLE, CAPITAL SHIP
+TWI-149|TWI|Unit|Low Altitude Gunship||REPUBLIC, VEHICLE, TRANSPORT
+TWI-150|TWI|Unit|Saw Gerrera|Resistance is Not Terrorism|FRINGE, TROOPER
+TWI-151|TWI|Unit|Resolute|Under Anakin's Command|REPUBLIC, VEHICLE, CAPITAL SHIP
+TWI-152|TWI|Upgrade|Mace Windu's Lightsaber||ITEM, WEAPON, LIGHTSABER
+TWI-153|TWI|Event|Bold Resistance||TACTIC
+TWI-154|TWI|Unit|Mister Bones|I Performed Violence|FRINGE, DROID
+TWI-155|TWI|Upgrade|Twice the Pride||INNATE
+TWI-156|TWI|Event|Unlimited Power||FORCE
+TWI-157|TWI|Unit|Disaffected Senator||SEPARATIST, OFFICIAL
+TWI-158|TWI|Unit|Clone Heavy Gunner||REPUBLIC, CLONE, TROOPER
+TWI-159|TWI|Unit|Dendup's Loyalist||FRINGE, TROOPER
+TWI-160|TWI|Unit|Vanguard Droid Bomber||SEPARATIST, DROID, VEHICLE, FIGHTER
+TWI-161|TWI|Unit|Bold Recon Commando||REPUBLIC, CLONE, TROOPER
+TWI-162|TWI|Unit|Reckless Torrent||REPUBLIC, VEHICLE, FIGHTER
+TWI-163|TWI|Unit|Relentless Rocket Droid||SEPARATIST, DROID, TROOPER
+TWI-164|TWI|Unit|Hevy|Staunch Martyr|REPUBLIC, CLONE, TROOPER
+TWI-165|TWI|Unit|Kit Fisto|The Smiling Jedi|FORCE, JEDI, REPUBLIC
+TWI-166|TWI|Unit|Aurra Sing|Crackshot Sniper|UNDERWORLD, BOUNTY HUNTER
+TWI-167|TWI|Unit|Heavy Persuader Tank||SEPARATIST, DROID, VEHICLE, TANK
+TWI-168|TWI|Upgrade|Old Access Codes||ITEM
+TWI-169|TWI|Upgrade|Clone Cohort||SUPPLY
+TWI-170|TWI|Event|Daring Raid||TACTIC
+TWI-171|TWI|Event|Grenade Strike||TACTIC
+TWI-172|TWI|Event|Grim Resolve||TACTIC
+TWI-173|TWI|Event|Blood Sport||FRINGE
+TWI-174|TWI|Event|Open Fire||TACTIC
+TWI-175|TWI|Event|Strategic Analysis||PLAN
+TWI-176|TWI|Event|Caught in the Crossfire||DISASTER
+TWI-177|TWI|Event|Guerilla Insurgency||TACTIC
+TWI-178|TWI|Event|Planetary Invasion||SEPARATIST, PLAN
+TWI-179|TWI|Unit|Soulless One|Customized for Grievous|SEPARATIST, VEHICLE, FIGHTER
+TWI-180|TWI|Unit|Separatist Commando||SEPARATIST, DROID, TROOPER
+TWI-181|TWI|Unit|Elite P-38 Starfighter||SEPARATIST, VEHICLE, FIGHTER
+TWI-182|TWI|Unit|Infiltrating Demolisher||SEPARATIST, DROID
+TWI-183|TWI|Unit|Rush Clovis|Banking Clan Scion|SEPARATIST, OFFICIAL
+TWI-184|TWI|Unit|Tactical Droid Commander||SEPARATIST, DROID
+TWI-185|TWI|Unit|Ziro the Hutt|Colorful Schemer|UNDERWORLD, HUTT
+TWI-186|TWI|Unit|San Hill|Chairman of the Banking Clan|SEPARATIST, OFFICIAL
+TWI-187|TWI|Unit|Cad Bane|Hostage Taker|UNDERWORLD, BOUNTY HUNTER
+TWI-188|TWI|Event|Wartime Profiteering||SUPPLY
+TWI-189|TWI|Event|Unnatural Life||FORCE
+TWI-190|TWI|Event|On the Doorstep||SUPPLY
+TWI-191|TWI|Unit|Wolf Pack Escort||REPUBLIC, VEHICLE, FIGHTER
+TWI-192|TWI|Unit|Padmé Amidala|Pursuing Peace|NABOO, REPUBLIC, OFFICIAL
+TWI-193|TWI|Unit|R2-D2|Full of Solutions|REPUBLIC, DROID
+TWI-194|TWI|Unit|Ahsoka Tano|Always Ready For Trouble|FORCE, JEDI, REPUBLIC
+TWI-195|TWI|Unit|Sabine Wren|You Can Count On Me|FRINGE, MANDALORIAN, SPECTRE
+TWI-196|TWI|Unit|Plo Koon|Koh-to-yah!|FORCE, JEDI, REPUBLIC
+TWI-197|TWI|Unit|Republic Attack Pod||REPUBLIC, VEHICLE, WALKER
+TWI-198|TWI|Unit|Enfys Nest|Champion of Justice|UNDERWORLD
+TWI-199|TWI|Event|Clear the Field||TACTIC
+TWI-200|TWI|Event|Creative Thinking||TRICK
+TWI-201|TWI|Event|Aid from the Innocent||GAMBIT
+TWI-202|TWI|Unit|Jar Jar Binks|Foolish Gungan|GUNGAN
+TWI-203|TWI|Unit|Chancellor Palpatine|Wartime Chancellor|REPUBLIC, OFFICIAL
+TWI-204|TWI|Event|Impropriety Among Thieves||TRICK
+TWI-205|TWI|Unit|Clone Dive Trooper||REPUBLIC, CLONE, TROOPER
+TWI-206|TWI|Unit|Independent Senator||SEPARATIST, OFFICIAL
+TWI-207|TWI|Unit|B1 Security Team||SEPARATIST, DROID, TROOPER
+TWI-208|TWI|Unit|Favorable Delegate||REPUBLIC, OFFICIAL
+TWI-209|TWI|Unit|Hotshot V-Wing||REPUBLIC, VEHICLE, FIGHTER
+TWI-210|TWI|Unit|Lux Bonteri|Renegade Separatist|SEPARATIST
+TWI-211|TWI|Unit|Sly Moore|Secretive Advisor|REPUBLIC, OFFICIAL
+TWI-212|TWI|Unit|Freelance Assassin||UNDERWORLD
+TWI-213|TWI|Unit|Sanctioner's Shuttle||REPUBLIC, VEHICLE, TRANSPORT
+TWI-214|TWI|Unit|Hidden Sharpshooter||REPUBLIC, CLONE, TROOPER
+TWI-215|TWI|Unit|Geonosis Patrol Fighter||SEPARATIST, VEHICLE, FIGHTER
+TWI-216|TWI|Unit|Fives|In Search of Truth|REPUBLIC, CLONE, TROOPER
+TWI-217|TWI|Unit|Tri-Droid Suppressor||SEPARATIST, DROID, VEHICLE, WALKER
+TWI-218|TWI|Upgrade|Droid Cohort||SUPPLY
+TWI-219|TWI|Upgrade|On Top of Things||TRICK
+TWI-220|TWI|Upgrade|Shadowed Intentions||INNATE
+TWI-221|TWI|Event|In Pursuit||TACTIC
+TWI-222|TWI|Event|Political Pressure||PLAN
+TWI-223|TWI|Event|Unmasking the Conspiracy||GAMBIT
+TWI-224|TWI|Event|Breaking In||TACTIC
+TWI-225|TWI|Event|Now There Are Two of Them||TRICK
+TWI-226|TWI|Event|Waylay||TRICK
+TWI-227|TWI|Event|Prisoner of War||TACTIC
+TWI-228|TWI|Unit|Droid Starfighter||SEPARATIST, DROID, VEHICLE, FIGHTER
+TWI-229|TWI|Unit|Battle Droid Escort||SEPARATIST, DROID, TROOPER
+TWI-230|TWI|Unit|Super Battle Droid||SEPARATIST, DROID, TROOPER

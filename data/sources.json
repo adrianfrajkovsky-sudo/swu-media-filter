@@ -1,0 +1,296 @@
+[
+  {
+    "id": "episode-1-phantom-menace",
+    "title": "Star Wars: Episode I – The Phantom Menace",
+    "category": "movies",
+    "era": "fall-of-the-jedi",
+    "release_year": 1999
+  },
+  {
+    "id": "episode-2-attack-of-the-clones",
+    "title": "Star Wars: Episode II – Attack of the Clones",
+    "category": "movies",
+    "era": "fall-of-the-jedi",
+    "release_year": 2002
+  },
+  {
+    "id": "the-clone-wars-movie",
+    "title": "Star Wars: The Clone Wars (Film)",
+    "category": "movies",
+    "era": "clone-wars",
+    "release_year": 2008
+  },
+  {
+    "id": "episode-3-revenge-of-the-sith",
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "category": "movies",
+    "era": "clone-wars",
+    "release_year": 2005
+  },
+  {
+    "id": "solo",
+    "title": "Solo: A Star Wars Story",
+    "category": "movies",
+    "era": "rebellion",
+    "release_year": 2018
+  },
+  {
+    "id": "rogue-one",
+    "title": "Rogue One: A Star Wars Story",
+    "category": "movies",
+    "era": "rebellion",
+    "release_year": 2016
+  },
+  {
+    "id": "episode-4-a-new-hope",
+    "title": "Star Wars: Episode IV – A New Hope",
+    "category": "movies",
+    "era": "rebellion",
+    "release_year": 1977
+  },
+  {
+    "id": "episode-5-empire-strikes-back",
+    "title": "Star Wars: Episode V – The Empire Strikes Back",
+    "category": "movies",
+    "era": "rebellion",
+    "release_year": 1980
+  },
+  {
+    "id": "episode-6-return-of-the-jedi",
+    "title": "Star Wars: Episode VI – Return of the Jedi",
+    "category": "movies",
+    "era": "rebellion",
+    "release_year": 1983
+  },
+  {
+    "id": "episode-7-force-awakens",
+    "title": "Star Wars: Episode VII – The Force Awakens",
+    "category": "movies",
+    "era": "rise-of-the-first-order",
+    "release_year": 2015
+  },
+  {
+    "id": "episode-8-last-jedi",
+    "title": "Star Wars: Episode VIII – The Last Jedi",
+    "category": "movies",
+    "era": "rise-of-the-first-order",
+    "release_year": 2017
+  },
+  {
+    "id": "episode-9-rise-of-skywalker",
+    "title": "Star Wars: Episode IX – The Rise of Skywalker",
+    "category": "movies",
+    "era": "rise-of-the-first-order",
+    "release_year": 2019
+  },
+  {
+    "id": "the-acolyte",
+    "title": "The Acolyte",
+    "category": "live-action-series",
+    "era": "high-republic",
+    "release_year": 2024
+  },
+  {
+    "id": "obi-wan-kenobi",
+    "title": "Obi-Wan Kenobi",
+    "category": "live-action-series",
+    "era": "rebellion",
+    "release_year": 2022
+  },
+  {
+    "id": "andor",
+    "title": "Andor",
+    "category": "live-action-series",
+    "era": "rebellion",
+    "release_year": 2022
+  },
+  {
+    "id": "the-mandalorian",
+    "title": "The Mandalorian",
+    "category": "live-action-series",
+    "era": "new-republic",
+    "release_year": 2019
+  },
+  {
+    "id": "the-book-of-boba-fett",
+    "title": "The Book of Boba Fett",
+    "category": "live-action-series",
+    "era": "new-republic",
+    "release_year": 2021
+  },
+  {
+    "id": "ahsoka",
+    "title": "Ahsoka",
+    "category": "live-action-series",
+    "era": "new-republic",
+    "release_year": 2023
+  },
+  {
+    "id": "skeleton-crew",
+    "title": "Skeleton Crew",
+    "category": "live-action-series",
+    "era": "new-republic",
+    "release_year": 2024
+  },
+  {
+    "id": "the-clone-wars",
+    "title": "Star Wars: The Clone Wars",
+    "category": "animated-series",
+    "era": "clone-wars",
+    "release_year": 2008
+  },
+  {
+    "id": "tales-of-the-jedi",
+    "title": "Star Wars: Tales of the Jedi",
+    "category": "animated-series",
+    "era": "fall-of-the-jedi",
+    "release_year": 2022
+  },
+  {
+    "id": "the-bad-batch",
+    "title": "Star Wars: The Bad Batch",
+    "category": "animated-series",
+    "era": "rebellion",
+    "release_year": 2021
+  },
+  {
+    "id": "tales-of-the-empire",
+    "title": "Star Wars: Tales of the Empire",
+    "category": "animated-series",
+    "era": "rebellion",
+    "release_year": 2024
+  },
+  {
+    "id": "tales-of-the-underworld",
+    "title": "Star Wars: Tales of the Underworld",
+    "category": "animated-series",
+    "era": "rebellion",
+    "release_year": 2025
+  },
+  {
+    "id": "rebels",
+    "title": "Star Wars Rebels",
+    "category": "animated-series",
+    "era": "rebellion",
+    "release_year": 2014
+  },
+  {
+    "id": "resistance",
+    "title": "Star Wars Resistance",
+    "category": "animated-series",
+    "era": "rise-of-the-first-order",
+    "release_year": 2018
+  },
+  {
+    "id": "visions",
+    "title": "Star Wars: Visions",
+    "category": "animated-series",
+    "era": "other",
+    "release_year": 2021
+  },
+  {
+    "id": "high-republic-books",
+    "title": "The High Republic (Novels & Comics)",
+    "category": "books-comics",
+    "era": "high-republic",
+    "release_year": 2021
+  },
+  {
+    "id": "crimson-climb",
+    "title": "Crimson Climb",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2023
+  },
+  {
+    "id": "thrawn-canon",
+    "title": "Thrawn (Novel Trilogy)",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2017
+  },
+  {
+    "id": "lost-stars",
+    "title": "Lost Stars",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2015
+  },
+  {
+    "id": "darth-vader-comics",
+    "title": "Star Wars: Darth Vader (Marvel Comics)",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2015
+  },
+  {
+    "id": "doctor-aphra-comics",
+    "title": "Star Wars: Doctor Aphra (Marvel Comics)",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2016
+  },
+  {
+    "id": "star-wars-main-comics",
+    "title": "Star Wars (Main Marvel Comic Series)",
+    "category": "books-comics",
+    "era": "rebellion",
+    "release_year": 2015
+  },
+  {
+    "id": "aftermath-trilogy",
+    "title": "Aftermath (Novel Trilogy)",
+    "category": "books-comics",
+    "era": "new-republic",
+    "release_year": 2015
+  },
+  {
+    "id": "alphabet-squadron",
+    "title": "Alphabet Squadron (Novel Trilogy)",
+    "category": "books-comics",
+    "era": "new-republic",
+    "release_year": 2019
+  },
+  {
+    "id": "knights-of-the-old-republic",
+    "title": "Star Wars: Knights of the Old Republic",
+    "category": "games",
+    "era": "old-republic",
+    "release_year": 2003
+  },
+  {
+    "id": "jedi-fallen-order",
+    "title": "Star Wars Jedi: Fallen Order",
+    "category": "games",
+    "era": "rebellion",
+    "release_year": 2019
+  },
+  {
+    "id": "jedi-survivor",
+    "title": "Star Wars Jedi: Survivor",
+    "category": "games",
+    "era": "rebellion",
+    "release_year": 2023
+  },
+  {
+    "id": "star-wars-outlaws",
+    "title": "Star Wars Outlaws",
+    "category": "games",
+    "era": "rebellion",
+    "release_year": 2024
+  },
+  {
+    "id": "battlefront-2",
+    "title": "Star Wars Battlefront II",
+    "category": "games",
+    "era": "new-republic",
+    "release_year": 2017
+  },
+  {
+    "id": "squadrons",
+    "title": "Star Wars: Squadrons",
+    "category": "games",
+    "era": "new-republic",
+    "release_year": 2020
+  }
+]
